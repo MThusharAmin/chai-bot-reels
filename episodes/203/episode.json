@@ -1,0 +1,58 @@
+{
+  "number": 203,
+  "format": "news",
+  "category": "tech",
+  "category_hi": "तकनीक और गैजेट्स",
+  "category_en": "Tech & Gadgets",
+  "title": "आज की प्रमुख तकनीक ख़बरें",
+  "title_en": "Today's Top Tech News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की तकनीक और गैजेट्स से जुड़ी बड़ी ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's top tech and gadget updates.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "फिच के अनुसार अमेरिकी चिप प्रतिबंधों से एशिया में डेटा सेंटर निवेश धीमा होगा। उधर एस एंड पी ने एनवीडिया की रेटिंग की निगरानी शुरू की है।",
+      "en": "According to Fitch, U.S. chip curbs will slow data center investment in Asia. Meanwhile, S&P has placed Nvidia's rating on watch.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "मेटा के प्रोजेक्ट ग्रिफ़िंडोर का उद्देश्य स्कूली बच्चों को इंस्टाग्राम से जोड़ना है। एक रिपोर्ट के अनुसार विशेषज्ञ इस पहल की आलोचना कर रहे हैं।",
+      "en": "Meta's Project Gryffindor aims to bring school students to Instagram. According to a report, experts are criticizing this initiative.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "एनवीडिया के जेनसन हुआंग ने कैलिफ़ोर्निया स्थित मुख्यालय लौटकर कर्मचारियों से माफ़ी मांगी है। उन्होंने भविष्य में एक बेहतर मुख्य कार्यकारी अधिकारी बनने का वादा किया।",
+      "en": "Jensen Huang returned to Nvidia's California headquarters and apologized to employees. He promised to be a better chief executive officer in the future.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "तकनीक जगत की ताज़ा ख़बरों के लिए हमारे साथ जुड़े रहिए। कल फिर मिलेंगे, धन्यवाद।",
+      "en": "Stay connected with us for the latest technology news. See you tomorrow, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "तकनीक और गैजेट्स ☕🤖\n\n🔹 अमेरिकी चिप प्रतिबंधों के कारण एशिया में डेटा सेंटर निवेश धीमा हो सकता है।\n🔹 मेटा के प्रोजेक्ट ग्रिफ़िंडोर को लेकर विशेषज्ञों ने आलोचना व्यक्त की है।\n🔹 एनवीडिया के जेनसन हुआंग ने मुख्यालय में कर्मचारियों से माफ़ी मांगी और बेहतर नेतृत्व का वादा किया।\nरोज़ाना ताज़ा समाचारों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #technews #gadgets #तकनीक #smartphone",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "U.S. chip curbs will slow Asia data-centre investment, Fitch says",
+      "link": "https://www.thehindu.com/sci-tech/technology/us-chip-curbs-will-slow-asia-data-centre-investment-fitch-says/article71749270.ece"
+    },
+    {
+      "title": "Why is Meta’s Project Gryffindor facing backlash? | Explained",
+      "link": "https://www.thehindu.com/sci-tech/technology/why-is-metas-project-gryffindor-facing-backlash-explained/article71749280.ece"
+    },
+    {
+      "title": "Jensen Huang needs a new playbook for his second innings at Nvidia",
+      "link": "https://www.thehindu.com/sci-tech/technology/jensen-huang-needs-a-new-playbook-for-his-second-innings-at-nvidia/article71745086.ece"
+    }
+  ]
+}
