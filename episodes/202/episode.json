@@ -1,0 +1,58 @@
+{
+  "number": 202,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "आज के मुख्य खेल समाचार",
+  "title_en": "Today's Top Sports News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की खेल ख़बरों में आपका स्वागत है। आइए आज के मुख्य समाचारों पर नज़र डालते हैं।",
+      "en": "Hello, welcome to Chai Bot's sports news. Let us take a look at today's top stories.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "विश्व शतरंज चैंपियनशिप का चौथा मुकाबला बराबरी पर समाप्त हुआ। इसके साथ ही गुकेश और सिंदारोव के बीच कुल अंक अब दो-दो से बराबर हो गए हैं।",
+      "en": "The fourth game of the World Chess Championship ended in a draw. With this, the score between Gukesh and Sindarov is now level at 2-2.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "न्यूजीलैंड के तीन सौ छप्पन रनों के सामने भारत ने एक सौ सोलह रन पर छह विकेट गंवा दिए। कोच साईराज बहुतुले के अनुसार बल्लेबाज बड़ी साझेदारियां नहीं बना सके।",
+      "en": "In reply to New Zealand's 356, India slipped to 116 for six. According to coach Sairaj Bahutule, the batters failed to build partnerships.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "ऑस्ट्रेलिया के अनुभवी गेंदबाज नाथन लायन को न्यूजीलैंड के खिलाफ आगामी चार टेस्ट मैचों की श्रृंखला से बाहर कर दिया गया है। इसके साथ ही उनका तेरह साल लंबा दौर समाप्त हुआ।",
+      "en": "Australia's veteran bowler Nathan Lyon has been dropped for the upcoming four-Test series against New Zealand. With this, his 13-year run has come to an end.",
+      "face": "shocked"
+    },
+    {
+      "who": "bot",
+      "text": "खेल जगत की ऐसी ही ताज़ा ख़बरों के लिए हमारे साथ जुड़े रहिए। आपका धन्यवाद।",
+      "en": "Stay tuned with us for more such fresh sports news. Thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n♟️ विश्व शतरंज चैंपियनशिप में गुकेश और सिंदारोव का चौथा मुकाबला बराबरी पर रहा और स्कोर दो-दो हो गया है।\n🏏 न्यूजीलैंड के खिलाफ दूसरे टेस्ट में भारतीय टीम की पहली पारी लड़खड़ाई, कोच बहुतुले ने साझेदारियों की कमी को मुख्य कारण बताया।\n🇦🇺 ऑस्ट्रेलिया के ऑफ स्पिनर नाथन लायन को न्यूजीलैंड के खिलाफ टेस्ट श्रृंखला से बाहर किया गया।\n\nरोजाना ताज़ा समाचारों के लिए हमें फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Gukesh vs Sindarov Game 4 highlights: Fourth successive draw leaves scores level at 2-2",
+      "link": "https://www.thehindu.com/sport/gukesh-sindarov-live-world-chess-championship-2026-geneva-game-4-live-score-latest-updates/article71754751.ece"
+    },
+    {
+      "title": "India failed to build partnerships in second Test, admits Bahutule",
+      "link": "https://www.thehindu.com/sport/cricket/india-failed-to-build-partnerships-in-second-test-admits-bahutule/article71754187.ece"
+    },
+    {
+      "title": "Nathan Lyon’s 13-year reign as Australia’s top-choice spinner ends",
+      "link": "https://www.thehindu.com/sport/cricket/nathan-lyons-13-year-reign-as-australias-top-choice-spinner-ends/article71753441.ece"
+    }
+  ]
+}
