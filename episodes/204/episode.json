@@ -1,0 +1,58 @@
+{
+  "number": 204,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "चाय बॉट की अनोखी और अच्छी ख़बरें",
+  "title_en": "Chai Bot Good and Unusual News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की अच्छी और अनोखी ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's good and unusual news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "चेन्नई के आईटीसी ग्रैंड चोला में शहर का पहला विनाइल बार खुल गया है। यहाँ आने वाले लोग संगीत के साथ कॉकटेल और समुद्री भोजन का आनंद ले सकते हैं।",
+      "en": "Chennai's first vinyl bar has opened at ITC Grand Chola. Here visitors can enjoy cocktails and seafood with music.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "इंडिया बिएनले दो हज़ार छब्बीस में एक विशेष वास्तुकला मंडप तैयार किया गया है। यह मंडप दिन के समय देखने के लिए है और रात में एक लालटेन की तरह चमकता है।",
+      "en": "A special architecture pavilion has been created at India Biennale 2026. This pavilion is for viewing by day and shines like a lantern at night.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "अमेरिका के ऊपरी मध्य पश्चिम क्षेत्र में एक शानदार सड़क यात्रा की जा सकती है। इस यात्रा के दौरान ऐतिहासिक शहर, ईगल अभयारण्य और विशाल झीलें देखने को मिलती हैं।",
+      "en": "A wonderful road trip can be taken through America's Upper Midwest. During this journey historic towns, eagle sanctuaries and vast lakes can be seen.",
+      "face": "love"
+    },
+    {
+      "who": "bot",
+      "text": "कल फिर मिलेंगे नई ख़बरों के साथ। कृपया हमारी इस दैनिक यात्रा से जुड़ने के लिए फॉलो करें।",
+      "en": "We will meet again tomorrow with new news. Please follow to join this daily journey.",
+      "face": "happy"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n☕ चेन्नई के आईटीसी ग्रैंड चोला में शहर का पहला विनाइल बार खुला\n🏛️ इंडिया बिएनले दो हज़ार छब्बीस में प्रदर्शित किया गया विशेष वास्तुकला मंडप\n🚗 अमेरिका के ऊपरी मध्य पश्चिम क्षेत्र की एक रोमांचक सड़क यात्रा\n✨ कल की ताज़ा ख़बरों के लिए फॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Chennai’s first vinyl bar, 63GC, opens at ITC Grand Chola with cocktails, seafood and rock music",
+      "link": "https://www.thehindu.com/food/dining/chennais-first-vinyl-bar-63gc-opens-at-itc-grand-chola-with-cocktails-seafood-and-rock-music/article71753697.ece"
+    },
+    {
+      "title": "Inside India Biennale 2026: Chennai design firm tracks winter sun",
+      "link": "https://www.thehindu.com/life-and-style/homes-and-gardens/inside-india-biennale-2026-chennai-design-firm-tracks-winter-sun/article71752207.ece"
+    },
+    {
+      "title": "A road trip along the Mississippi River through America’s Upper Midwest",
+      "link": "https://www.thehindu.com/life-and-style/travel/a-road-trip-along-the-mississippi-river-through-americas-upper-midwest/article71587258.ece"
+    }
+  ]
+}
