@@ -1,0 +1,58 @@
+{
+  "number": 205,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "मनोरंजन जगत की खास खबरें",
+  "title_en": "Special News from Entertainment World",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की खबरों में आपका स्वागत है। आज की मनोरंजन खबरें सुनिए।",
+      "en": "Namaste, welcome to Chai Bot news. Listen to today's entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "निर्माता स्वप्ना दत्त ने कहा है कि वर्ष सन दो हज़ार सत्ताईस में कुछ बड़ी तेलुगू फिल्मों की कुल बॉक्स ऑफिस क्षमता पांच हजार करोड़ रुपये है।",
+      "en": "Producer Swapna Dutt said that a few big Telugu films have a total box office potential of five thousand crore rupees in the year two thousand twenty-seven.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "गोवा में संपन्न हुए अंतर्राष्ट्रीय फिल्म महोत्सव में ऋषभ शेट्टी ने कांतारा के लिए सर्वश्रेष्ठ अभिनेता का पुरस्कार जीता है।",
+      "en": "In the International Film Festival concluded in Goa, Rishab Shetty has won the best actor award for Kantara.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "नितेश तिवारी द्वारा निर्देशित फिल्म रामायण महाकाव्य को मानवीय रूप देती है।",
+      "en": "The film Ramayana directed by Nitesh Tiwari humanises the epic.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल की खबरों के लिए हमारे साथ जुड़े रहिए। आपका दिन शुभ हो।",
+      "en": "Stay connected with us for tomorrow's news. Have a good day.",
+      "face": "love"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n☕ स्वप्ना दत्त ने सन दो हज़ार सत्ताईस में तेलुगू फिल्मों की पांच हजार करोड़ रुपये की बॉक्स ऑफिस क्षमता बताई\n🏆 गोवा के फिल्म महोत्सव में ऋषभ शेट्टी ने कांतारा के लिए सर्वश्रेष्ठ अभिनेता का पुरस्कार जीता\n🎬 नितेश तिवारी द्वारा निर्देशित फिल्म रामायण महाकाव्य को मानवीय रूप देती है\n✨ प्रतिदिन ऐसी ही खबरों के लिए हमें फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Producer Swapna Dutt: A few big Telugu films cumulatively have a ₹5,000-crore box office potential in 2027",
+      "link": "https://www.thehindu.com/entertainment/movies/producer-swapna-dutt-a-few-big-telugu-films-cumulatively-have-a-5000-crore-box-office-potential-in-2027/article71758224.ece"
+    },
+    {
+      "title": "IFFI 2026 Winners: Rishab Shetty wins Best Actor for ‘Kantara’, ‘Aquí’ takes Golden Peacock for Best Film",
+      "link": "https://www.thehindu.com/entertainment/movies/iffi-2026-winners-rishab-shetty-wins-best-actor-for-kantara-aqui-takes-golden-peacock-for-best-film/article71757072.ece"
+    },
+    {
+      "title": "How the new film Ramayana humanises the epic",
+      "link": "https://www.thehindu.com/entertainment/how-the-new-film-ramayana-humanises-the-epic/article71734441.ece"
+    }
+  ]
+}
