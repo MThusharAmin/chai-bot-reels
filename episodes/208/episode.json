@@ -1,0 +1,58 @@
+{
+  "number": 208,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "मनोरंजन और संगीत की मुख्य ख़बरें",
+  "title_en": "Main Entertainment and Music News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की मनोरंजन और संगीत जगत की ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's entertainment and music news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "संगीतकार जयन्ती कुमेश को संगीत कलानिधि सम्मान मिला है। पिछले चौंतीस वर्षों में यह उपलब्धि हासिल करने वाली वह पहली वीणा वादक हैं।",
+      "en": "Musician Jayanthi Kumaresh has received the Sangita Kalanidhi award. She is the first veena artiste to achieve this in thirty-four years.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "एक ग्रैमी विजेता अमेरिकी गायक समूह ने अन्नमाचार्य की रचना ब्रह्माम ओकाते को विश्व मंच पर प्रस्तुत किया है। इस प्रस्तुति से संगीत की सार्वभौमिकता का जश्न मनाया जा रहा है।",
+      "en": "A Grammy-winning American choir group has presented Annamacharya's composition Brahmam Okate on the global stage, celebrating the universality of music.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "गायिका नित्याश्री महादेवन की पहल क्रिएटर एक रसिक कर्नाटक संगीत के नए श्रोताओं को तैयार कर रही है। इस कार्यक्रम के तहत स्कूली बच्चों के लिए कार्यशालाएं आयोजित की जा रही हैं।",
+      "en": "Singer Nithyasree Mahadevan's initiative Create A Rasika is nurturing new listeners of Carnatic music through school workshops.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा ख़बरों के लिए हमारे साथ बने रहिए। अपना और अपनों का ध्यान रखिए।",
+      "en": "Stay tuned with us for tomorrow's fresh news. Take care of yourself and your loved ones.",
+      "face": "love"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\nवीणा वादक जयन्ती कुमेश को प्रतिष्ठित संगीत कलानिधि सम्मान से नवाजा गया है\nग्रैमी विजेता अमेरिकी कोरस समूह ने अन्नमाचार्य के प्रसिद्ध गीत ब्रह्माम ओकाते को वैश्विक स्तर पर गाया है\nनित्याश्री महादेवन की विशेष पहल कर्नाटक संगीत के प्रति नई पीढ़ी को जोड़ रही है\nदैनिक मनोरंजन और संगीत जगत की ख़बरों के लिए हमें फॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "‘It is the veena that will receive the Sangita Kalanidhi, not me’: Jayanthi Kumaresh",
+      "link": "https://www.thehindu.com/entertainment/music/it-is-the-veena-that-will-receive-the-sangita-kalanidhi-not-me-jayanthi-kumaresh/article71753932.ece"
+    },
+    {
+      "title": "A Grammy-winning American choir takes Annamacharya’s ‘Brahmam Okate’ to the world",
+      "link": "https://www.thehindu.com/entertainment/music/how-a-grammy-winning-american-choir-took-annamacharyas-brahmam-okate-to-the-world/article71755765.ece"
+    },
+    {
+      "title": "How Nithyasree Mahadevan’s ‘Create A Rasika’ initiative is nurturing a new generation of Carnatic music listeners",
+      "link": "https://www.thehindu.com/entertainment/music/how-nithyasree-mahadevans-create-a-rasika-initiative-is-nurturing-a-new-generation-of-carnatic-music-listeners/article71741608.ece"
+    }
+  ]
+}
