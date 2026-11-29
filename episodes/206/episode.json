@@ -1,0 +1,58 @@
+{
+  "number": 206,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "भारतीय क्रिकेट टीम के खेल की मुख्य बातें",
+  "title_en": "Key highlights of Indian cricket team play",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की खेल ख़बरें सुनिए।",
+      "en": "Namaste, welcome to Chai Bot news. Listen to today's sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "भारत और न्यू जीलैंड के बीच दूसरे टेस्ट मैच का तीसरा दिन समाप्त हुआ। न्यू जीलैंड की टीम ने अपनी बढ़त को दो सौ तेतालीस रन तक पहुँचा दिया है।",
+      "en": "The third day of the second Test between India and New Zealand concluded. New Zealand extended its lead to two hundred forty-three runs.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "ध्रुव जुरेल ने न्यू जीलैंड के खिलाफ शानदार बल्लेबाजी का प्रदर्शन किया। उन्होंने पहली पारी में अठासी रन बनाकर भारत को फॉलोऑन से बचाया।",
+      "en": "Dhruv Jurel showed brilliant batting against New Zealand. He scored eighty-eight runs in the first innings to save India from the follow-on.",
+      "face": "love"
+    },
+    {
+      "who": "bot",
+      "text": "ऋषभ पंत विश्व टेस्ट चैंपियनशिप के इतिहास में सबसे अधिक छक्के लगाने वाले खिलाड़ी बन गए हैं। उन्होंने बेन स्टोक्स को पीछे छोड़ दिया है।",
+      "en": "Rishabh Pant has become the player with the most sixes in the history of the World Test Championship. He surpassed Ben Stokes.",
+      "face": "shocked"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताजा खबरों के लिए हमारे साथ जुड़े रहिए।",
+      "en": "Stay connected with us for tomorrow's latest news.",
+      "face": "happy"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n☕ भारत और न्यू जीलैंड के बीच दूसरे टेस्ट मैच के तीसरे दिन का खेल समाप्त हुआ।\n☕ ध्रुव जुरेल ने अठासी रन की शानदार पारी खेलकर भारत को फॉलोऑन से बचाया।\n☕ ऋषभ पंत विश्व टेस्ट चैंपियनशिप इतिहास में सबसे ज्यादा छक्के लगाने वाले बल्लेबाज बने।\n☕ कल की ताजा खबरों के लिए हमें फॉलो करना न भूलें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "IND vs NZ, Second Test, Day 3: Jurel’s 88 helps India avoid follow-on, but New Zealand extends lead to 243",
+      "link": "https://www.thehindu.com/sport/cricket/india-vs-new-zealand-second-test-in-christchurch-day-2/article71753429.ece"
+    },
+    {
+      "title": "IND vs NZ Test series: Relishing his childhood dreams of playing in SENA countries, Jurel enjoys every moment",
+      "link": "https://www.thehindu.com/sport/cricket/india-vs-new-zealand-second-test-sena-countries-dhruv-jurel/article71757220.ece"
+    },
+    {
+      "title": "Rishabh Pant overtakes Stokes to become the highest six-hitter in WTC history",
+      "link": "https://www.thehindu.com/sport/cricket/rishabh-pant-overtakes-stokes-to-become-the-highest-six-hitter-in-wtc-history/article71755756.ece"
+    }
+  ]
+}
