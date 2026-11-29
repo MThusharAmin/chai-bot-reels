@@ -1,0 +1,58 @@
+{
+  "number": 207,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "चाय बॉट की अच्छी और अनोखी ख़बरें",
+  "title_en": "Chai Bot Good And Unusual News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की अच्छी और अनोखी ख़बरें सुनिए।",
+      "en": "Namaste, welcome to Chai Bot news. Listen to today's good and unusual news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "चेन्नई में रोटरी क्लब ने एक गुरुद्वारे के लिए लिफ्ट दान की है। यह सामाजिक सहयोग का एक सुंदर उदाहरण है।",
+      "en": "In Chennai, the Rotary Club has donated a lift for a Gurudwara. This is a beautiful example of social cooperation.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कोच्चि में एक महिला ने अस्पताल के बाहर कार में बच्चे को जन्म दिया। जच्चा और बच्चा दोनों पूरी तरह स्वस्थ हैं।",
+      "en": "In Kochi, a woman gave birth to a baby in a car outside the hospital. Both mother and newborn are completely healthy.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "प्रसिद्ध स्टाइलस्ट आमी पटेल ने बताया कि नौकरी से निकाला जाना उनके जीवन की सबसे अच्छी घटना थी। इसी वजह से उन्होंने अपना ब्रांड शुरू किया।",
+      "en": "Famous stylist Ami Patel shared that getting fired was the best thing to happen to her life. Because of this she started her own brand.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "रोज़ाना ऐसी ही ताज़ा और अच्छी ख़बरें पाने के लिए हमारे पेज को फ़ॉलो करें।",
+      "en": "Follow our page to get such fresh and good news daily.",
+      "face": "love"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n☕ चेन्नई में रोटरी क्लब ने गुरुद्वारे के लिए लिफ्ट दान की\n🚗 कोच्चि में अस्पताल के बाहर कार में हुआ स्वस्थ बच्चे का जन्म\n✨ आमी पटेल ने साझा किया कि नौकरी जाने से कैसे शुरू हुआ उनका नया सफ़र\n📲 रोज़ाना ऐसी अच्छी ख़बरों के लिए फ़ॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Rotary Club of Chennai Coastal donates lift for Gurudwara",
+      "link": "https://www.thehindu.com/news/cities/chennai/rotary-club-of-chennai-coastal-donates-lift-for-gurudwara/article71758433.ece"
+    },
+    {
+      "title": "Woman delivers baby in car outside Kochi hospital; mother, newborn stable",
+      "link": "https://www.thehindu.com/news/cities/Kochi/woman-delivers-baby-in-car-outside-kochi-hospital-mother-newborn-stable/article71758611.ece"
+    },
+    {
+      "title": "Priyanka Chopra Jonas’ stylist Ami Patel: ‘Getting fired was the best thing to have happened to me’",
+      "link": "https://www.thehindu.com/life-and-style/fashion/bollywoods-star-stylist-ami-patel-getting-fired-was-the-best-thing-to-have-happened-to-me/article71754144.ece"
+    }
+  ]
+}
