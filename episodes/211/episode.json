@@ -1,0 +1,58 @@
+{
+  "number": 211,
+  "format": "news",
+  "category": "science",
+  "category_hi": "विज्ञान और अंतरिक्ष",
+  "category_en": "Science & Space",
+  "title": "विज्ञान और अंतरिक्ष की बड़ी ख़बरें",
+  "title_en": "Major science and space news",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की विज्ञान और अंतरिक्ष ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's science and space news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "चीन का शेंझोउ तेईस अंतरिक्ष यान सुरक्षित धरती पर लौट आया है। इस अभियान में एक पाकिस्तानी अंतरिक्ष यात्री भी शामिल था और यह पूरी तरह सफल रहा।",
+      "en": "China's Shenzhou-23 spacecraft has returned safely to Earth. This mission included a Pakistani astronaut and was completely successful.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "चीन के वैज्ञानिकों ने ड्रीड नामक एक नए और साहसी मस्तिष्क उपचार का परीक्षण शुरू कर दिया है। यह चिकित्सा जीन थेरेपी और एक पुनः उपयोग की गई एंटीसाइकोटिक दवा का संयोजन है।",
+      "en": "Chinese scientists have started testing a daring new brain therapy called DREADD. This treatment is a combination of gene therapy and a repurposed antipsychotic drug.",
+      "face": "shocked"
+    },
+    {
+      "who": "bot",
+      "text": "डेढ़ सौ साल पहले कार्ल फर्डिनेंड ब्रॉन ने पॉइंट-कॉंटेक्ट रेक्टिफायर प्रभाव की खोज पर अपना शोध पत्र प्रकाशित किया था। वह एक नोबेल पुरस्कार विजेता जर्मन भौतिक विज्ञानी और आविष्कारक थे।",
+      "en": "One hundred and fifty years ago, Karl Ferdinand Braun published his research paper on the discovery of the point-contact rectifier effect. He was a Nobel Prize winning German physicist and inventor.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा ख़बरों के लिए हमारे साथ जुड़े रहिए। अपनी गरमा-गरम चाय का आनंद लें।",
+      "en": "Stay connected with us for tomorrow's latest news. Enjoy your piping hot chai.",
+      "face": "love"
+    }
+  ],
+  "caption": "विज्ञान और अंतरिक्ष ☕🤖\n\n☕ चीन का शेंझोउ तेईस अंतरिक्ष यान सुरक्षित धरती पर लौटा\n🧬 वैज्ञानिकों ने मस्तिष्क उपचार के लिए ड्रीड तकनीक का परीक्षण शुरू किया\n⚡ कार्ल फर्डिनेंड ब्रॉन के ऐतिहासिक शोध पत्र के डेढ़ सौ साल पूरे हुए\nकल की ताज़ा ख़बरों के लिए फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sciencenews #space #विज्ञान #isro",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "China’s Shenzhou-23 spacecraft with Pakistani astronaut returns safely: state media",
+      "link": "https://www.thehindu.com/sci-tech/science/chinas-shenzhou-23-spacecraft-with-pakistani-astronaut-returns-safely-state-media/article71759342.ece"
+    },
+    {
+      "title": "DREADD: Chinese scientists have started testing daring brain therapy",
+      "link": "https://www.thehindu.com/sci-tech/science/dreadd-chinese-scientists-have-started-testing-daring-brain-therapy/article71757188.ece"
+    },
+    {
+      "title": "Braun, the discoverer of the point-contact rectifier effect",
+      "link": "https://www.thehindu.com/sci-tech/science/braun-the-discoverer-of-the-point-contact-rectifier-effect/article71689263.ece"
+    }
+  ]
+}
