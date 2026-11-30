@@ -1,0 +1,58 @@
+{
+  "number": 212,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "चाय बॉट की अनोखी और अच्छी ख़बरें",
+  "title_en": "Chai Bot Good And Unusual News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की अच्छी और अनोखी ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's good and unusual news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कोयंबटूर के मर्लिस होटल में क्रिसमस उत्सव की तैयारियाँ शुरू हो गई हैं। बच्चों और परिवारों के लिए विशेष कार्यक्रम आयोजित किए जा रहे हैं।",
+      "en": "Christmas festivities have begun at Merlis Hotel in Coimbatore. Special programs are being organized for children and families.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "सोहन लाल द्वारा निर्देशित मलयालम वृत्तचित्र व्हील्स टू कुडाचाद्री रिलीज़ हुई है। यह फ़िल्म जीप चालकों के जीवन पर आधारित है।",
+      "en": "The Malayalam documentary Wheels to Kodachadri directed by Sohan Lal has been released. This film is based on the lives of jeep drivers.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "डॉक्टर अग्रवाल नेत्र चिकित्सालय ने एक प्रगतिशील नेत्र स्थिति पर शिखर सम्मेलन आयोजित किया है। इसमें एक हज़ार से अधिक रोगियों ने भाग लिया।",
+      "en": "Dr. Agarwals Eye Hospitals has held a summit on a progressive eye condition. Over one thousand patients participated in it.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा ख़बरों के लिए हमारे पृष्ठ को फ़ॉलो करें। धन्यवाद।",
+      "en": "Follow our page for tomorrow's fresh news. Thank you.",
+      "face": "love"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n🎄 कोयंबटूर के होटल में क्रिसमस उत्सव का आयोजन शुरू\n🚙 जीप चालकों के जीवन पर बनी नई मलयालम वृत्तचित्र\n👁️ नेत्र स्वास्थ्य को लेकर विशेष शिखर सम्मेलन आयोजित\nप्रतिदिन की ताज़ा ख़बरों के लिए हमें फ़ॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Christmas festivities: Gingerbread making, festive brunch and more at Merlis Hotel in Coimbatore",
+      "link": "https://www.thehindu.com/food/christmas-festivities-gingerbread-making-festive-brunch-and-more-at-merlis-hotel-in-coimbatore/article71749915.ece"
+    },
+    {
+      "title": "‘Wheels to Kodachadri’, a documentary on the jeep drivers who ferry passengers from Mookambika to Kodachadri",
+      "link": "https://www.thehindu.com/entertainment/movies/sohan-lal-directs-documentary-jeep-drivers-mookambika-kodachadri-route/article71120747.ece"
+    },
+    {
+      "title": "Dr. Agarwals Eye Hospitals holds summit on progressive eye condition",
+      "link": "https://www.thehindu.com/sci-tech/health/dr-agarwals-eye-hospitals-holds-summit-on-progressive-eye-condition/article71761035.ece"
+    }
+  ]
+}
