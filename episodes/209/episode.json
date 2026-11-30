@@ -1,0 +1,48 @@
+{
+  "number": 209,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "आज की प्रमुख खेल ख़बरें",
+  "title_en": "Major Sports News Today",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की खेल ख़बरें सुनिए।",
+      "en": "Greetings, welcome to Chai Bot news. Listen to today's sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "भारत और न्यूज़ीलैंड के दूसरे टेस्ट मैच में राहुल और पडिक्कल ने पारी संभाली। मेहमान टीम को जीत के लिए चार सौ अठारह रन का लक्ष्य मिला है।",
+      "en": "In the second Test between India and New Zealand, Rahul and Padikkal steadied the innings. The visiting team has a target of 418 runs to win.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "मुसेटी ने स्पेन को हराकर इटली को डेविस कप में शानदार जीत दिलाई। इस खिताबी मुकाबले में दोनों टीमों के बीच कड़ा मुकाबला देखने को मिला।",
+      "en": "Musetti guided Italy to a brilliant victory in the Davis Cup by defeating Spain. A tough contest was witnessed between both teams in this title match.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा खेल ख़बरों के लिए हमारे साथ जुड़े रहिए। धन्यवाद।",
+      "en": "Stay connected with us for tomorrow's fresh sports news. Thank you.",
+      "face": "love"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n🔹 भारत और न्यूज़ीलैंड के दूसरे टेस्ट मैच में राहुल और पडिक्कल ने पारी संभाली।\n🔹 मुसेटी ने स्पेन को हराकर इटली को डेविस कप में शानदार जीत दिलाई।\nरोज़ की ताज़ा ख़बरों के लिए फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "India vs New Zealand, 2nd Test: Rahul, Padikkal keep visitors afloat in chase of 418",
+      "link": "https://www.thehindu.com/sport/cricket/india-vs-new-zealand-second-test-in-christchurch-day-4-updates/article71759554.ece"
+    },
+    {
+      "title": "Musetti guides Italy past Alcaraz's Spain to Davis Cup glory",
+      "link": "https://www.thehindu.com/sport/tennis/musetti-guides-italy-past-alcarazs-spain-to-davis-cup-glory/article71759536.ece"
+    }
+  ]
+}
