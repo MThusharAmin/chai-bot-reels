@@ -1,0 +1,58 @@
+{
+  "number": 214,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "भारतीय क्रिकेट और खेल जगत की मुख्य खेल ख़बरें",
+  "title_en": "Main sports news from Indian cricket and world of sports",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की खेल ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "भारत और न्यूज़ीलैंड के बीच दूसरा टेस्ट मैच बारिश के कारण ड्रॉ पर समाप्त हुआ। इसके साथ ही दोनों मैचों की यह टेस्ट सीरीज़ शून्य पर बराबरी पर छूटी।",
+      "en": "The second Test match between India and New Zealand ended in a draw due to rain. With this, the two-match Test series ended in a zero-all tie.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "महिला टी-ट्वेंटी मुकाबले में भारत ए की टीम ने इंग्लैंड ए को उनहत्तर रनों से पराजित किया। तनीषा और वृन्दा ने शतकीय साझेदारी कर टीम का स्कोर दो सौ दस रन तक पहुँचाया।",
+      "en": "In the women's T20 match, India A defeated England A by 69 runs. Tanisha and Vrinda shared a century partnership to take the team score to 210 runs.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "दिग्गज खिलाड़ी रिचर्ड हैडली और सुनील गावस्कर ने पुरानी यादें ताज़ा कीं। दोनों ने अपने पुराने दिनों और क्रिकेट के बाद के जीवन पर लंबी चर्चा की।",
+      "en": "Legendary players Richard Hadlee and Sunil Gavaskar revisited old memories. Both had a long discussion about their playing days and life after cricket.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल फिर मिलेंगे नई खेल ख़बरों के साथ। कृपया पेज को फ़ॉलो करना न भूलें।",
+      "en": "We will meet again tomorrow with new sports news. Please do not forget to follow the page.",
+      "face": "love"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\nभारत और न्यूज़ीलैंड के बीच दूसरा टेस्ट मैच बारिश के कारण ड्रॉ रहा\nमहिला टी-ट्वेंटी मुकाबले में भारत ए ने इंग्लैंड ए को उनहत्तर रनों से हराया\nरिचर्ड हैडली और सुनील गावस्कर ने पुरानी खेल यादें ताज़ा कीं\nरोज़ाना ताज़ा खेल ख़बरों के लिए हमारे पेज को फ़ॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "IND vs NZ, second Test: Match ends in draw as rain stops proceedings, India drew Test series",
+      "link": "https://www.thehindu.com/sport/cricket/india-vs-new-zealand-second-test-day-5-updates/article71762924.ece"
+    },
+    {
+      "title": "Openers Tanisha, Vrinda fire as India-A beat England-A by 69 runs in women's unofficial T20",
+      "link": "https://www.thehindu.com/sport/cricket/openers-tanisha-vrinda-fire-as-india-a-beat-england-a-by-69-runs-in-womens-unofficial-t20/article71762886.ece"
+    },
+    {
+      "title": "Hadlee, Gavaskar revisit memorable battles, rekindle friendship",
+      "link": "https://www.thehindu.com/sport/cricket/hadlee-gavaskar-revisit-memorable-battles-rekindle-friendship/article71762177.ece"
+    }
+  ]
+}
