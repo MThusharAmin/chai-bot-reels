@@ -1,0 +1,58 @@
+{
+  "number": 215,
+  "format": "news",
+  "category": "tech",
+  "category_hi": "तकनीक और गैजेट्स",
+  "category_en": "Tech & Gadgets",
+  "title": "स्मार्टफ़ोन और तकनीक से जुड़ी मुख्य ख़बरें",
+  "title_en": "Main news related to smartphones and technology",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की तकनीक और गैजेट्स की ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's tech and gadgets news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "सैमसंग, मोटोरोला, वनप्लस और पोको ने स्मार्टफ़ोन की कीमतें दस हज़ार रुपये तक बढ़ा दी हैं। खुदरा संघ ने बाजार में बिना जानकारी के बिक रहे पुराने मेमोरी पुर्जों पर चिंता जताई है।",
+      "en": "Samsung, Motorola, OnePlus and Poco have increased smartphone prices. The retail association has expressed concern over old memory parts sold without disclosure.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "एंथ्रोपिक कंपनी का कहना है कि ऑनलाइन सुरक्षा को कोई तात्कालिक खतरा नहीं है। हालांकि क्वांटम कंप्यूटर भविष्य में सुरक्षित डेटा को तोड़ने में सक्षम हो सकते हैं।",
+      "en": "Anthropic company says there is no immediate threat to online security. However, quantum computers may be able to crack secure data in the future.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "गीगाबाइट कंपनी ने चीन में पाए गए कृत्रिम बुद्धिमत्ता वाले सर्वर एक मलेशियाई ग्राहक को बेचे थे। कंपनी के प्रवक्ता विंसेंट ल्यू ने एक प्रेस कॉन्फ्रेंस में यह जानकारी दी।",
+      "en": "Gigabyte company sold AI servers found in China to a Malaysian customer. Company spokesperson Vincent Liu gave this information in a press conference.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "आज की चाय की चुस्की के साथ इतना ही। कल की ताज़ा तकनीकी खबरों के लिए हमारे साथ जुड़े रहिए।",
+      "en": "That is all for today with your sip of tea. Stay connected with us for tomorrow's fresh tech news.",
+      "face": "happy"
+    }
+  ],
+  "caption": "तकनीक और गैजेट्स ☕🤖\n\n☕ सैमसंग, मोटोरोला, वनप्लस और पोको ने बढ़ाए स्मार्टफ़ोन के दाम\n💻 एंथ्रोपिक के अनुसार ऑनलाइन सुरक्षा पर नहीं है कोई तात्कालिक खतरा\n🌐 गीगाबाइट ने चीन में मिले एआई सर्वर को मलेशियाई ग्राहक से जोड़ा\nकल की ताज़ा खबरों के लिए हमें फॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #technews #gadgets #तकनीक #smartphone",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Samsung, Motorola, OnePlus and Poco hike smartphone prices by up to ₹10,000",
+      "link": "https://www.thehindu.com/sci-tech/technology/samsung-motorola-oneplus-and-poco-hike-smartphone-prices-by-up-to-10000/article71764169.ece"
+    },
+    {
+      "title": "Anthropic says no immediate threat to online security",
+      "link": "https://www.thehindu.com/sci-tech/technology/anthropic-says-no-immediate-threat-to-online-security/article71766539.ece"
+    },
+    {
+      "title": "Taiwan's Gigabyte traces AI servers reportedly found in China to Malaysian customer",
+      "link": "https://www.thehindu.com/sci-tech/technology/taiwans-gigabyte-traces-ai-servers-reportedly-found-in-china-to-malaysian-customer/article71760049.ece"
+    }
+  ]
+}
