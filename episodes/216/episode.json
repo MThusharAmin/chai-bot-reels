@@ -1,0 +1,58 @@
+{
+  "number": 216,
+  "format": "news",
+  "category": "science",
+  "category_hi": "विज्ञान और अंतरिक्ष",
+  "category_en": "Science & Space",
+  "title": "विज्ञान और तकनीक की मुख्य ख़बरें",
+  "title_en": "Top Science and Technology News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़ास ख़बरों में आपका स्वागत है। आज विज्ञान और तकनीक जगत के समाचार सुनिए।",
+      "en": "Hello and welcome to Chai Bot's news. Listen to today's science and technology updates.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "वैज्ञानिक जगन्नाथ नायक को डीआरडीओ का नया प्रमुख नियुक्त किया गया है। यह पद इस वर्ष मई के महीने से रिक्त था।",
+      "en": "Scientist Jagannath Nayak has been appointed as the new DRDO chief. This post had been vacant since May this year.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "निमहंस के एक अध्ययन के अनुसार मानसिक स्वास्थ्य से जुड़े दो तिहाई एआई चैटबॉट में सुरक्षा खामियां मिली हैं। इनका उपयोग मानसिक सलाह के लिए बढ़ रहा है।",
+      "en": "According to a NIMHANS study, nearly two-thirds of mental health AI chatbots have safety gaps. Their use for psychological support has been growing.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "हालिया शोध में यह सामने आया है कि पीएम दो दशमलव पांच वायु प्रदूषण मानसिक स्वास्थ्य को प्रभावित कर सकता है। इससे चिंता और तनाव जैसी समस्याएं हो सकती हैं।",
+      "en": "Recent research reveals that PM two point five air pollution can affect mental health. It can lead to issues like anxiety and depression.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "आज के लिए इतना ही, देश और दुनिया के विज्ञान समाचार जानने के लिए हमसे जुड़े रहिए।",
+      "en": "That is all for today, stay connected with us for science news from around the world.",
+      "face": "happy"
+    }
+  ],
+  "caption": "विज्ञान और अंतरिक्ष ☕🤖\n\n🔬 वैज्ञानिक जगन्नाथ नायक को डीआरडीओ का नया प्रमुख बनाया गया।\n🤖 निमहंस के शोध में दो तिहाई मानसिक स्वास्थ्य एआई चैटबॉट्स में सुरक्षा खामियां पाई गईं।\n💨 नए अध्ययन के अनुसार वायु प्रदूषण मानसिक स्वास्थ्य पर नकारात्मक असर डाल सकता है।\nताज़ा और सटीक दैनिक समाचारों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sciencenews #space #विज्ञान #isro",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Scientist Jagannath Nayak appointed new DRDO chief",
+      "link": "https://www.thehindu.com/news/national/scientist-jagannath-nayak-appointed-new-drdo-chief/article71766718.ece"
+    },
+    {
+      "title": "Nearly two-thirds of mental health AI chatbots have safety gaps: NIMHANS study",
+      "link": "https://www.thehindu.com/news/national/karnataka/nearly-two-thirds-of-mental-health-ai-chatbots-have-safety-gaps-nimhans-study/article71762131.ece"
+    },
+    {
+      "title": "Can air pollution affect our mental health? | In Focus Podcast",
+      "link": "https://www.thehindu.com/podcast/can-air-pollution-affect-our-mental-health-in-focus-podcast/article71761135.ece"
+    }
+  ]
+}
