@@ -1,0 +1,58 @@
+{
+  "number": 213,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "मनोरंजन जगत की खास खबरें",
+  "title_en": "Special news from the entertainment world",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की मनोरंजन ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "दस्तावेज़ी फ़िल्म यू कैन सी एवरीथिंग ने भारत में नया रिकॉर्ड बनाया है। इस फ़िल्म ने अपने पहले सप्ताह में एक करोड़ पंद्रह लाख रुपये की कमाई की है।",
+      "en": "Documentary film You Can See Everything set a new record in India. This film earned one crore fifteen lakh rupees in its opening week.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "सोहन लाल की दस्तावेज़ी फ़िल्म विंग्स ऑफ़ वॉटर को चुना गया है। यह फ़िल्म कोलकाता अंतरराष्ट्रीय फ़िल्म महोत्सव की प्रतियोगिता श्रेणी में दिखाई जाएगी।",
+      "en": "Sohan Lal's documentary film Wings of Water has been selected. This film will be screened in the competition category of the Kolkata International Film Festival.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "अहमदाबाद में अभिव्यक्ति सिटी आर्ट्स प्रोजेक्ट का आयोजन शुरू होने जा रहा है। कला का यह पखवाड़ा उत्सव कला को जनसाधारण तक पहुँचाने का प्रयास है।",
+      "en": "The Abhivyakti City Arts Project is set to begin in Ahmedabad. This fortnight-long celebration of art is an effort to bring art to the masses.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "रोज़ाना ऐसी ही ताज़ा ख़बरें जानने के लिए हमारे पेज को फ़ॉलो करें।",
+      "en": "Follow our page to know such fresh news daily.",
+      "face": "love"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 यू कैन सी एवरीथिंग बनी भारत की सबसे ज़्यादा कमाई करने वाली दस्तावेज़ी फ़िल्म\n📽️ कोलकाता अंतरराष्ट्रीय फ़िल्म महोत्सव में दिखाई जाएगी विंग्स ऑफ़ वॉटर\n🎨 अहमदाबाद में शुरू होने जा रहा है अभिव्यक्ति सिटी आर्ट्स प्रोजेक्ट\nरोज़ाना ऐसी ही ताज़ा ख़बरें जानने के लिए फ़ॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "‘You Can See Everything’ is India’s highest-grossing documentary of all time with ₹1.15 crore opening",
+      "link": "https://www.thehindu.com/entertainment/movies/you-can-see-everything-is-indias-highest-grossing-documentary-of-all-time-with-115-crore-opening/article71761670.ece"
+    },
+    {
+      "title": "‘Wings of Water’ by Sohan Lal zooms in on the indigenous Kuttanad duck and the need to save them",
+      "link": "https://www.thehindu.com/entertainment/movies/sohan-lal-new-documentary-kuttand-duck/article71760272.ece"
+    },
+    {
+      "title": "The eighth edition of Abhivyakti City Arts Project to kick off in Ahmedabad",
+      "link": "https://www.thehindu.com/entertainment/art/the-eighth-edition-of-abhivyakti-city-arts-project-to-kick-off-in-ahmedabad/article71745928.ece"
+    }
+  ]
+}
