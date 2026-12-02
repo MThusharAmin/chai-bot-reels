@@ -1,0 +1,58 @@
+{
+  "number": 219,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "खेल जगत की मुख्य और ताज़ा ख़बरें",
+  "title_en": "Main and fresh news of sports world",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की खेल ख़बरें सुनिए।",
+      "en": "Namaste, welcome to Chai Bot news. Listen to today's sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "खिलाड़ी रविचंद्रन अश्विन ने इंडियन प्रीमियर लीग के भुगतान मॉडल का समर्थन किया है। उनका कहना है कि खिलाड़ियों को बहुत अच्छा मुआवजा मिलता है।",
+      "en": "Player Ravichandran Ashwin has supported the IPL payment model.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "बॉर्डर गावस्कर ट्रॉफी श्रृंखला नागपुर में शुरू होगी। ऑस्ट्रेलियाई कप्तान कमिंस के अनुसार यह उनके लिए बहुत बड़ी बात है।",
+      "en": "Border Gavaskar Trophy series will start in Nagpur.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "आंध्र के गेंदबाज यशवंथ ने शानदार प्रदर्शन किया है। उनकी उंगली की चोट के बाद गेंदबाजी में तेजी और क्षमता बढ़ी है।",
+      "en": "Andhra bowler Yeswanth has performed brilliantly.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कल फिर मिलेंगे। कृपया कल की ख़बरों के लिए हमें फ़ॉलो करें।",
+      "en": "Will meet again tomorrow. Please follow us for tomorrow's news.",
+      "face": "love"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\nआईपीएल के भुगतान मॉडल पर रविचंद्रन अश्विन का समर्थन सामने आया है\nबॉर्डर गावस्कर ट्रॉफी श्रृंखला नागपुर में आयोजित की जाएगी\nआंध्र के गेंदबाज यशवंथ ने अपनी गेंदबाजी और क्षमता से प्रभावित किया है\nकल की ताजा खबरों के लिए हमें फॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Players are compensated very well: Ashwin backs IPL pay model",
+      "link": "https://www.thehindu.com/sport/cricket/players-are-compensated-very-well-ashwin-backs-ipl-pay-model/article71768049.ece"
+    },
+    {
+      "title": "Border Gavaskar Trophy: It’s probably the last big thing to tick off for a few of us, says Cummins",
+      "link": "https://www.thehindu.com/sport/cricket/border-gavaskar-trophy-india-vs-australia-test-series/article71767944.ece"
+    },
+    {
+      "title": "SMAT: How a finger injury ‘swelled’ leggie Yeswanth’s pace and potential",
+      "link": "https://www.thehindu.com/sport/cricket/smat-how-a-finger-injury-swelled-leggie-yeswanths-pace-and-potential/article71765297.ece"
+    }
+  ]
+}
