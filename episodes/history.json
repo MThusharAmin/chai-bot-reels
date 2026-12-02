@@ -2290,5 +2290,16 @@
       "https://www.thehindu.com/news/national/andhra-pradesh/google-to-assemble-the-hardware-behind-its-ai-in-visakhapatnam-train-andhra-teachers-on-gemini/article71768012.ece",
       "https://www.thehindu.com/sci-tech/technology/amazon-to-shut-india-kindle-store-move-e-book-sales-to-us-site/article71767703.ece"
     ]
+  },
+  {
+    "number": 221,
+    "format": "news",
+    "category": "science",
+    "title": "विज्ञान और अंतरिक्ष की ताज़ा ख़बरें",
+    "links": [
+      "https://www.thehindu.com/news/cities/bangalore/professor-k-vijayraghavan-becomes-first-indian-to-be-appointed-foreign-secretary-of-royal-society/article71768088.ece",
+      "https://www.thehindu.com/sci-tech/science/oddball-the-immense-neutron-star-refusing-to-collapse-into-a-black-hole/article71764487.ece",
+      "https://www.thehindu.com/sci-tech/science/visakhapatnam-students-showcase-innovative-cooling-solutions-at-brainybotz-aroha-2026/article71763868.ece"
+    ]
   }
 ]

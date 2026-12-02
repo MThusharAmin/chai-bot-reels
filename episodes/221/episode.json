@@ -1,0 +1,58 @@
+{
+  "number": 221,
+  "format": "news",
+  "category": "science",
+  "category_hi": "विज्ञान और अंतरिक्ष",
+  "category_en": "Science & Space",
+  "title": "विज्ञान और अंतरिक्ष की ताज़ा ख़बरें",
+  "title_en": "Latest Science and Space News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की चौपाल पर आपका स्वागत है। आज विज्ञान और अंतरिक्ष की मुख्य ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot's stall. Listen to today's top science and space news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "प्रोफ़ेसर के विजयराघवन रॉयल सोसाइटी के विदेश सचिव नियुक्त होने वाले पहले भारतीय बने हैं। उन्हें तंत्रिका तंत्र और मांसपेशियों के विकास पर शोध के लिए जाना जाता है।",
+      "en": "Professor K VijayRaghavan has become the first Indian appointed as foreign secretary of the Royal Society. He is recognized for his research on nervous system and muscle development.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "वैज्ञानिकों को एक विशाल न्यूट्रॉन तारे के बारे में नई जानकारी मिली है। यह खोज तारों के विस्फोट के बाद उनकी तेज़ गति को समझने में मदद करेगी।",
+      "en": "Scientists have gained new insights into an immense neutron star. This finding will help understand the rapid movement of stars after they explode.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "विशाखापट्टनम में आठ स्कूलों के विद्यार्थियों ने एक विज्ञान प्रदर्शनी में टिकाऊ कूलिंग मॉडल प्रस्तुत किए। इस कार्यक्रम में रोबोटिक्स और कृत्रिम बुद्धिमत्ता पर आधारित परियोजनाएं भी दिखाई गईं।",
+      "en": "Students from eight schools in Visakhapatnam showcased sustainable cooling models at a science expo. Robotics and artificial intelligence projects were also presented at the event.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "विज्ञान जगत की ताज़ा ख़बरों के लिए हमसे जुड़े रहें। कल फिर मिलेंगे, धन्यवाद।",
+      "en": "Stay tuned for the latest news from the science world. See you tomorrow, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "विज्ञान और अंतरिक्ष ☕🤖\n\n🔬 प्रोफ़ेसर के. विजयराघवन रॉयल सोसाइटी के विदेश सचिव बनने वाले पहले भारतीय बने।\n⭐ वैज्ञानिकों को एक विशाल न्यूट्रॉन तारे से सुपरनोवा के बाद तारों की गति समझने में नई दिशा मिली।\n🤖 विशाखापट्टनम में स्कूली छात्रों ने रोबोटिक्स और पर्यावरण अनुकूल कूलिंग तकनीक का प्रदर्शन किया।\nदैनिक समाचारों के लिए हमारे पेज को ज़रूर फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sciencenews #space #विज्ञान #isro",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Professor K. VijayRaghavan becomes first Indian to be appointed foreign secretary of Royal Society",
+      "link": "https://www.thehindu.com/news/cities/bangalore/professor-k-vijayraghavan-becomes-first-indian-to-be-appointed-foreign-secretary-of-royal-society/article71768088.ece"
+    },
+    {
+      "title": "Oddball: the immense neutron star refusing to collapse into a black hole",
+      "link": "https://www.thehindu.com/sci-tech/science/oddball-the-immense-neutron-star-refusing-to-collapse-into-a-black-hole/article71764487.ece"
+    },
+    {
+      "title": "Visakhapatnam students showcase innovative cooling solutions at BrainyBotz AROHA 2026",
+      "link": "https://www.thehindu.com/sci-tech/science/visakhapatnam-students-showcase-innovative-cooling-solutions-at-brainybotz-aroha-2026/article71763868.ece"
+    }
+  ]
+}
