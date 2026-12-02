@@ -1,0 +1,58 @@
+{
+  "number": 218,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "मनोरंजन जगत की ताज़ा और विशेष ख़बरें",
+  "title_en": "Fresh and special news from the entertainment world",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की मनोरंजन ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "सिक्किम की लोक कथाओं पर आधारित फ़िल्म बोक्शी चार दिसंबर को भारत में रिलीज़ होगी। यह इको फेमिनिस्ट हॉरर थ्रिलर एक किशोरी की कहानी है।",
+      "en": "Film Bokshi based on Sikkim folk tales will release in India on December fourth. This eco feminist horror thriller is the story of a teenager.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "गायक वैशाली सामंत और शरण्या श्रीनिवास ने मणिरत्नम और ए आर रहमान के गाने आची आची के निर्माण पर चर्चा की। इस गाने में सई पल्लवी नज़र आई हैं।",
+      "en": "Singers Vaishali Samant and Sharanya Srinivas discussed the making of song Aachi Aachi by Mani Ratnam and AR Rahman. Sai Pallavi features in this song.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "पोलैंड का जैज़ बैंड टोमास चाइला क्विंटेट भारत के आठ शहरों का दौरा करेगा। वायलिन वादक टोमास चाइला ने संगीत में प्रयोगों और अपनी कला के बारे में बात की।",
+      "en": "Poland jazz band Tomasz Chyla Quintet will tour eight cities in India. Violinist Tomasz Chyla talked about musical experiments and his art.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा ख़बरों के लिए चाय बॉट को ज़रूर फॉलो करें।",
+      "en": "Do follow Chai Bot for tomorrow's fresh news.",
+      "face": "love"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 सिक्किम की लोक कथाओं पर आधारित फ़िल्म बोक्शी चार दिसंबर को भारत में रिलीज़ होगी।\n🎵 गायक वैशाली सामंत और शरण्या श्रीनिवास ने गाने आची आची के निर्माण पर चर्चा की।\n🎷 पोलैंड का जैज़ बैंड टोमास चाइला क्विंटेट भारत के आठ शहरों का दौरा करेगा।\n☕ कल की ताज़ा ख़बरों के लिए चाय बॉट को फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "‘Bokshi’: How Bhargav Saikia and Harsh Vaibhav created a folk horror film rooted in Sikkim",
+      "link": "https://www.thehindu.com/entertainment/movies/bokshi-how-bhargav-saikia-and-harsh-vaibhav-created-a-folk-horror-film-rooted-in-sikkim/article71741789.ece"
+    },
+    {
+      "title": "‘Aachi Aachi’: Meet the singers behind Mani Ratnam-AR Rahman’s ‘Inji Vellam’ track",
+      "link": "https://www.thehindu.com/entertainment/movies/aachi-aachi-meet-the-singers-behind-mani-ratnam-ar-rahmans-inji-vellam-track/article71764106.ece"
+    },
+    {
+      "title": "Polish jazz band Tomasz Chyła Quintet to tour eight Indian cities",
+      "link": "https://www.thehindu.com/entertainment/music/polish-jazz-band-tomasz-chyla-quintet-to-tour-eight-indian-cities/article71760717.ece"
+    }
+  ]
+}
