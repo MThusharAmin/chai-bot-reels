@@ -1,0 +1,48 @@
+{
+  "number": 217,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "चाय बॉट की अच्छी और अनोखी ख़बरें",
+  "title_en": "Chai Bot Good and Unusual News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की अच्छी और अनोखी ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's good and unusual news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "हथकरघा विद्यालय के पांच स्नातक चेन्नई में पांच बुनकर समूहों की साड़ियों की प्रदर्शनी लगा रहे हैं। यह आयोजन कारीगरों के लिए नए अवसर खोल रहा है।",
+      "en": "Five graduates of The Handloom School are exhibiting saris from five weaver groups in Chennai. This event is opening new opportunities for artisans.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "उत्तराखंड हिमालयन रैली दिसंबर सन दो हज़ार छब्बीस में आयोजित की जाएगी। इस दो सौ बीस किलोमीटर लंबी रैली में पच्चीस कारें और तीस बाइक हिस्सा लेंगी।",
+      "en": "The Uttarakhand Himalayan Rally will be held in December 2026. This two hundred twenty kilometer rally will feature twenty five cars and thirty bikes.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कल फिर मिलेंगे। रोज़ाना ताज़ा ख़बरें सुनने के लिए हमारे साथ बने रहिए।",
+      "en": "We will meet again tomorrow. Stay with us to listen to daily fresh news.",
+      "face": "happy"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n🔹 हथकरघा विद्यालय के पांच स्नातक चेन्नई में पांच बुनकर समूहों की साड़ियों की प्रदर्शनी लगा रहे हैं।\n🔹 उत्तराखंड हिमालयन रैली दिसंबर सन दो हज़ार छब्बीस में आयोजित की जाएगी।\nरोज़ की ताज़ा ख़बरों के लिए फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "The Handloom School brings a new generation of weavers to Chennai",
+      "link": "https://www.thehindu.com/life-and-style/the-handloom-school-brings-a-new-generation-of-weavers-to-chennai/article71764453.ece"
+    },
+    {
+      "title": "Himalayan Rally to return in 2027, with Uttarakhand precursor in December 2026",
+      "link": "https://www.thehindu.com/sport/motorsport/himalayan-rally-to-return-in-2027-with-uttarakhand-precursor-in-december-2026/article71764806.ece"
+    }
+  ]
+}
