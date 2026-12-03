@@ -1,0 +1,58 @@
+{
+  "number": 222,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "बेंगलुरु की तीन विशेष और अच्छी ख़बरें",
+  "title_en": "Three special and good news from Bengaluru",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की अच्छी और अनोखी ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's good and unusual news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "बेंगलुरु में हरित साहित्य महोत्सव का छठा संस्करण आयोजित किया जाएगा। इस दिनभर चलने वाले महोत्सव में तीस से अधिक लेखक और पर्यावरण विचारक शामिल होंगे।",
+      "en": "The sixth edition of the Green Literature Festival will be held in Bengaluru. This day-long festival will feature over thirty authors and environmental thinkers.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "बेंगलुरु स्टूडियो पॉटर्स मार्केट फिर से लौट आया है। इस बाजार में देश भर के इकतीस स्टूडियो कुम्हार अपनी कला का प्रदर्शन करेंगे।",
+      "en": "The Bengaluru Studio Potters Market has returned. Thirty-one studio potters from across the country will showcase their art in this market.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "बेंगलुरु का उडुपी श्री कृष्ण भवन एक सौ साल पूरा कर चुका है। यह रेस्तरां एक ही प्रबंधन के तहत एक ही स्थान पर एक सदी से संचालित हो रहा है।",
+      "en": "Bengaluru's Udupi Sri Krishna Bhavan has completed one hundred years. This restaurant has been operating from the same location under the same management for a century.",
+      "face": "love"
+    },
+    {
+      "who": "bot",
+      "text": "कल की नई ख़बरों के लिए हमारे पेज को फॉलो करना न भूलें।",
+      "en": "Do not forget to follow our page for tomorrow's new news.",
+      "face": "happy"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n🍵 बेंगलुरु में हरित साहित्य महोत्सव का छठा संस्करण आयोजित होगा\n🏺 बेंगलुरु स्टूडियो पॉटर्स मार्केट में देश भर के कुम्हार अपनी कला दिखाएंगे\n🧆 बेंगलुरु का उडुपी श्री कृष्ण भवन एक सौ साल पूरा कर चुका है\nकल की ताज़ा ख़बरों के लिए हमें फॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Sixth edition of Green Literature Festival to be held in Bengaluru",
+      "link": "https://www.thehindu.com/life-and-style/sixth-edition-of-green-literature-festival-to-be-held-in-bengaluru/article71767790.ece"
+    },
+    {
+      "title": "Bengaluru Studio Potters Market returns with ceramics, sculptures and homeware",
+      "link": "https://www.thehindu.com/life-and-style/bengaluru-studio-potters-market-returns-with-ceramics-sculptures-and-homeware/article71767793.ece"
+    },
+    {
+      "title": "100 years of sagu dose, idli-vada, and dumroot: Inside Bengaluru’s Udupi Sri Krishna Bhavan",
+      "link": "https://www.thehindu.com/videos/100-years-of-sagu-dose-idly-vada-and-dumroot-inside-bengalurus-udupi-sri-krishna-bhavan/article71764210.ece"
+    }
+  ]
+}
