@@ -1,0 +1,58 @@
+{
+  "number": 226,
+  "format": "news",
+  "category": "science",
+  "category_hi": "विज्ञान और अंतरिक्ष",
+  "category_en": "Science & Space",
+  "title": "विज्ञान और प्रकृति की मुख्य ख़बरें",
+  "title_en": "Main science and nature news",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की विज्ञान और अंतरिक्ष ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's science and space news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "भारत में दिखने वाले काले तेंदुए चर्चा में रहते हैं। विशेषज्ञों के अनुसार ये जीव उतनी दुर्लभ नहीं हैं जितना लोग सोचते हैं।",
+      "en": "Black leopards seen in India stay in discussion. According to experts, these creatures are not as rare as people think.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "विज्ञान से जुड़े एक नए अध्ययन में यह बात सामने आई है। इस शोध में ब्रह्मांड के भीतर कम तारे बनने के कारणों को समझाया गया है।",
+      "en": "This fact has come to light in a new science study. This research explains the reasons for fewer star formations inside the universe.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "समुद्र का जलस्तर बढ़ने से तटों का स्वरूप बदल रहा है। इस बदलाव के कारण अंडमान और निकोबार द्वीप समूह की स्थानीय प्रजातियों पर खतरा मंडरा रहा है।",
+      "en": "Rising sea levels are changing the shape of coasts. Due to this change, local species of the Andaman and Nicobar Islands are facing danger.",
+      "face": "shocked"
+    },
+    {
+      "who": "bot",
+      "text": "कल फिर मिलेंगे। कल की ताज़ा ख़बरों के लिए हमारे पेज को फ़ॉलो अवश्य करें।",
+      "en": "We will meet again tomorrow. Please follow our page for tomorrow's fresh news.",
+      "face": "love"
+    }
+  ],
+  "caption": "विज्ञान और अंतरिक्ष ☕🤖\n\n☕ काले तेंदुओं की मौजूदगी और उनकी दुर्लभता पर नई जानकारी सामने आई है\n🌌 ब्रह्मांड में कम तारे बनने की प्रक्रिया को एक नए अध्ययन में समझाया गया है\n🌊 समुद्र का जलस्तर बढ़ने से तटों के जीवों पर बड़ा संकट आ रहा है\nकल की ताज़ा ख़बरों के लिए हमारे पेज को फ़ॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sciencenews #space #विज्ञान #isro",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "The overstated buzz for Bandipur’s melanistic leopard cubs",
+      "link": "https://www.thehindu.com/sci-tech/energy-and-environment/the-overstated-buzz-for-bandipurs-melanistic-leopard-cubs/article71771948.ece"
+    },
+    {
+      "title": "Why is the universe creating fewer stars?",
+      "link": "https://www.thehindu.com/sci-tech/science/science-newsletter-why-is-the-universe-creating-fewer-stars/article71764641.ece"
+    },
+    {
+      "title": "As rising seas redraw coasts, shoreline species are being squeezed off the map",
+      "link": "https://www.thehindu.com/sci-tech/energy-and-environment/as-rising-seas-redraw-coasts-shoreline-species-are-squeezed-off-the-map/article71764038.ece"
+    }
+  ]
+}
