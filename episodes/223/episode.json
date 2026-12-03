@@ -1,0 +1,58 @@
+{
+  "number": 223,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "मनोरंजन जगत की नई फ़िल्में और श्रृंखलाएँ",
+  "title_en": "New films and series in entertainment",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की मनोरंजन ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "मलयालम फ़िल्म बैंड ऑफ़ ब्रदर्स ग्यारह दिसंबर को सिनेमाघरों में रिलीज़ होगी। यह पारिवारिक ड्रामा फ़िल्म हथियारों के व्यापार पर आधारित है।",
+      "en": "Malayalam film Band of Brothers will release in theatres on December eleven. This family drama film is based on the gun trade.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "नेटफ़्लिक्स ने वान पीस एनीमे रीमेक के लिए सन दो हज़ार सत्ताईस के फ़रवरी महीने की घोषणा की है। यह मंकी डी लुफ़ी की शुरुआत की कहानी है।",
+      "en": "Netflix has announced February twenty twenty seven for the One Piece anime remake. This is the story of Monkey D Luffy's beginning.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "द स्टूडियो श्रृंखला का दूसरा सीज़न वापसी कर रहा है। इस हास्य व्यंग्य में मैडोना और एमा स्टोन जैसे कलाकार नज़र आएंगे।",
+      "en": "The second season of The Studio series is returning. Artists like Madonna and Emma Stone will appear in this satire.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा ख़बरों के लिए हमारे साथ बने रहिए। धन्यवाद।",
+      "en": "Stay with us for tomorrow's fresh news. Thank you.",
+      "face": "love"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 मलयालम फ़िल्म बैंड ऑफ़ ब्रदर्स ग्यारह दिसंबर को रिलीज़ होगी\n✨ नेटफ़्लिक्स ने वान पीस एनीमे के लिए सन दो हज़ार सत्ताईस की घोषणा की\n🎥 द स्टूडियो श्रृंखला के दूसरे सीज़न में कई प्रसिद्ध कलाकार नज़र आएंगे\n👉 कल की ख़बरों के लिए हमें फ़ॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Malayalam film ‘Band of Brothers’ by IT professional Bijoy PI is a family drama set against gun trade",
+      "link": "https://www.thehindu.com/entertainment/movies/bijoy-pi-film-band-of-brothers-gun-trade-kerala/article71770253.ece"
+    },
+    {
+      "title": "‘The One Piece’ trailer: Netflix sets February 2027 premiere for anime remake of Eiichiro Oda’s manga",
+      "link": "https://www.thehindu.com/entertainment/movies/the-one-piece-trailer-netflix-sets-february-2027-premiere-for-anime-remake-of-eiichiro-odas-manga/article71772106.ece"
+    },
+    {
+      "title": "‘The Studio’ Season 2 teaser: Seth Rogen returns with Madonna, Emma Stone, Michael Keaton and more",
+      "link": "https://www.thehindu.com/entertainment/movies/the-studio-season-2-teaser-seth-rogen-returns-with-madonna-emma-stone-michael-keaton-and-more/article71768486.ece"
+    }
+  ]
+}
