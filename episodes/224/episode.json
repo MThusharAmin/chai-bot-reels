@@ -1,0 +1,58 @@
+{
+  "number": 224,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "भारतीय महिला क्रिकेट टीम के महत्वपूर्ण मुकाबले",
+  "title_en": "Important matches for Indian women cricket team",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की खेल ख़बरें सुनिए।",
+      "en": "Namaste, welcome to Chai Bot news. Listen to today's sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "भारतीय महिला टीम चैंपियंस ट्रॉफी में अपना पहला अभियान इंग्लैंड के ख़िलाफ़ शुरू करेगी। इस दौरान नए सफ़ेद ब्लेज़र का अनावरण भी किया गया।",
+      "en": "The Indian women's team will begin its campaign against England in the Champions Trophy. During this, the new white blazer was also unveiled.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "दक्षिण अफ़्रीका का दौरा, महिला प्रीमियर लीग और चैंपियंस ट्रॉफी के कारण कार्यभार प्रबंधन पर विशेष ध्यान दिया जा रहा है।",
+      "en": "Due to the tour of South Africa, Women's Premier League and Champions Trophy, special attention is being given to workload management.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "सैयद मुश्ताक अली ट्रॉफ़ी में पंजाब ने मुंबई को हराया। इस मैच में कुल पांच सौ बानवे रन बने जो एक नया रिकॉर्ड है।",
+      "en": "Punjab defeated Mumbai in the Syed Mushtaq Ali Trophy. A total of 592 runs were scored in this match which is a new record.",
+      "face": "shocked"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा ख़बरों के लिए हमारे साथ बने रहिए और पेज को फ़ॉलो कीजिए।",
+      "en": "Stay tuned with us for tomorrow's fresh news and follow the page.",
+      "face": "love"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n🏏 भारतीय महिला टीम चैंपियंस ट्रॉफी में इंग्लैंड के ख़िलाफ़ अपना पहला मुकाबला खेलेगी।\n📅 दक्षिण अफ़्रीका दौरे और महिला प्रीमियर लीग को लेकर कार्यभार प्रबंधन पर चर्चा हो रही है।\n💥 सैयद मुश्ताक अली ट्रॉफ़ी में पंजाब ने मुंबई को हराया और रिकॉर्ड पांच सौ बानवे रन बने।\n✨ कल की ताज़ा खेल ख़बरों के लिए फ़ॉलो कीजिए।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "India to begin inaugural Champions Trophy campaign against England",
+      "link": "https://www.thehindu.com/sport/cricket/india-women-to-begin-inaugral-champions-trophy-campaign-against-england/article71770205.ece"
+    },
+    {
+      "title": "India captain Smriti juggles multiple challenges as women’s cricket team’s calendar features big ticket tournaments",
+      "link": "https://www.thehindu.com/sport/cricket/india-captain-smriti-juggles-multiple-challenges-as-womens-cricket-teams-calendar-features-big-ticket-tournaments/article71770642.ece"
+    },
+    {
+      "title": "SMAT: Punjab downs Mumbai in a batathon; Andhra on top",
+      "link": "https://www.thehindu.com/sport/cricket/smat-punjab-downs-mumbai-in-a-batathon-andhra-on-top/article71770374.ece"
+    }
+  ]
+}
