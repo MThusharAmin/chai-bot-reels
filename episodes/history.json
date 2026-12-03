@@ -2334,5 +2334,16 @@
       "https://www.thehindu.com/sport/cricket/india-captain-smriti-juggles-multiple-challenges-as-womens-cricket-teams-calendar-features-big-ticket-tournaments/article71770642.ece",
       "https://www.thehindu.com/sport/cricket/smat-punjab-downs-mumbai-in-a-batathon-andhra-on-top/article71770374.ece"
     ]
+  },
+  {
+    "number": 225,
+    "format": "news",
+    "category": "tech",
+    "title": "तकनीक और गैजेट्स की मुख्य ख़बरें",
+    "links": [
+      "https://www.thehindu.com/sci-tech/technology/anthropic-others-support-us-post-quantum-encryption-guidance/article71771892.ece",
+      "https://www.thehindu.com/sci-tech/technology/eu-ban-on-sexualised-ai-deepfakes-kicks-in/article71771770.ece",
+      "https://www.thehindu.com/sci-tech/technology/why-is-deepseek-the-low-cost-ai-challenger-that-shunned-outside-investors-raising-nearly-23-billion-explained/article71766017.ece"
+    ]
   }
 ]
