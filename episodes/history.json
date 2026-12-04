@@ -2400,5 +2400,16 @@
       "https://www.thehindu.com/sci-tech/technology/gadgets/vivo-watch-gt2-great-combo-of-crucial-features-and-battery-life/article71776039.ece",
       "https://www.thehindu.com/sci-tech/technology/apple-homeview-review-the-first-piece-of-an-apple-smart-home-ecosystem/article71775736.ece"
     ]
+  },
+  {
+    "number": 231,
+    "format": "news",
+    "category": "science",
+    "title": "विज्ञान और अंतरिक्ष की बड़ी ख़बरें",
+    "links": [
+      "https://www.thehindu.com/sci-tech/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece",
+      "https://www.thehindu.com/sci-tech/science/bastar-rocks-suggest-earth-earliest-crust-survived-melting-anew/article71772927.ece",
+      "https://www.thehindu.com/sci-tech/science/bhitardari-chert-oldest-directly-dated-traces-microbial-life-study/article71360173.ece"
+    ]
   }
 ]

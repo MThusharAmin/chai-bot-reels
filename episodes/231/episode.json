@@ -1,0 +1,58 @@
+{
+  "number": 231,
+  "format": "news",
+  "category": "science",
+  "category_hi": "विज्ञान और अंतरिक्ष",
+  "category_en": "Science & Space",
+  "title": "विज्ञान और अंतरिक्ष की बड़ी ख़बरें",
+  "title_en": "Major Science and Space News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की विज्ञान और अंतरिक्ष ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's science and space news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "भारतीय अंतरिक्ष अनुसंधान संगठन का नया उपग्रह एनवीएस शून्य तीन चालू हो गया है। इससे नेविक तारामंडल की स्थिति और नौवहन सेवाएं फिर से शुरू हो गई हैं।",
+      "en": "Indian Space Research Organisation's new satellite NVS-03 has become operational. This has restored the position and navigation services of the NavIC constellation.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "छत्तीसगढ़ के बस्तर क्षेत्र की चट्टानों के अध्ययन से नई जानकारी मिली है। शोधकर्ताओं का मानना है कि प्रारंभिक महाद्वीपीय भूपर्पटी नष्ट होने के बजाय बार-बार पिघलकर स्थिर हुई।",
+      "en": "Study of rocks in Chhattisgarh's Bastar region has provided new information. Researchers believe early continental crust stabilized by repeatedly melting rather than being destroyed.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "एक अध्ययन के अनुसार भारतीय चट्टान में सूक्ष्मजीव जीवन के सबसे पुराने सीधे दिनांकित निशान मिले हैं। लेखकों का कहना है कि यह निश्चित जैविक हस्ताक्षर वाली सबसे पुरानी चट्टान है।",
+      "en": "According to a study, an Indian rock has yielded the oldest directly dated traces of microbial life. The authors say this is the oldest rock with a confirmed biosignature.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा विज्ञान ख़बरों के लिए हमारे पेज को अवश्य फ़ॉलो करें।",
+      "en": "Be sure to follow our page for tomorrow's fresh science news.",
+      "face": "love"
+    }
+  ],
+  "caption": "विज्ञान और अंतरिक्ष ☕🤖\n\n🛰️ भारतीय अंतरिक्ष अनुसंधान संगठन का नया उपग्रह एनवीएस शून्य तीन चालू हो गया है जिससे नेविक सेवाएं फिर से शुरू हो गई हैं।\n🪨 छत्तीसगढ़ के बस्तर में चट्टानों के अध्ययन से पता चलता है कि शुरुआती भूपर्पटी बार-बार पिघलकर स्थिर हुई थी।\n🔬 एक भारतीय चट्टान में सूक्ष्मजीव जीवन के सबसे पुराने सीधे दिनांकित निशान मिले हैं।\nकल की विज्ञान ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sciencenews #space #विज्ञान #isro",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted",
+      "link": "https://www.thehindu.com/sci-tech/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece"
+    },
+    {
+      "title": "Bastar rocks suggest earth’s earliest crust survived by melting anew",
+      "link": "https://www.thehindu.com/sci-tech/science/bastar-rocks-suggest-earth-earliest-crust-survived-melting-anew/article71772927.ece"
+    },
+    {
+      "title": "Indian rock yields oldest directly dated traces of microbial life: study",
+      "link": "https://www.thehindu.com/sci-tech/science/bhitardari-chert-oldest-directly-dated-traces-microbial-life-study/article71360173.ece"
+    }
+  ]
+}
