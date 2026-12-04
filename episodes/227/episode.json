@@ -1,0 +1,58 @@
+{
+  "number": 227,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "आज की अच्छी और अनोखी ख़बरें",
+  "title_en": "Today's Good and Unusual News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की अच्छी और अनोखी ख़बरों में आपका स्वागत है। आइए आज के कुछ प्रेरणादायक और दिलचस्प समाचार सुनते हैं।",
+      "en": "Hello and welcome to Chai Bot's good and unusual news. Let us hear today's inspiring and interesting stories.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "तिरुवनंतपुरम में मालविका सुनील पक्षियों के प्रति जागरूकता बढ़ाने के लिए विशेष यात्राएं आयोजित कर रही हैं। वह अटावी बर्ड फाउंडेशन और खगम मंच के ज़रिये लोगों को जोड़ती हैं।",
+      "en": "In Thiruvananthapuram, Malavika Sunil is organising bird walks to raise awareness about birds. She connects people through the Ataavi Bird Foundation and the Khagam platform.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "पैंटोन ने वर्ष दो हज़ार सत्ताईस के लिए एक्वा स्प्लैश को अपना प्रमुख रंग चुना है। स्वच्छ सागर से प्रेरित यह रंग मन को शांति और संतुलन प्रदान करता है।",
+      "en": "Pantone has chosen Aqua Splash as its Color of the Year 2027. Inspired by a clear ocean, this hue represents calm and balance.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "चेन्नई में जैज़ संगीत समारोह का आयोजन किया जा रहा है, जिसमें पोलैंड का विख्यात बैंड भाग ले रहा है। इस उत्सव में स्थानीय संगीत समूह भी अपनी प्रस्तुतियां दे रहे हैं।",
+      "en": "A jazz music festival is being organised in Chennai, featuring a renowned band from Poland. Local musical groups are also performing at this festival.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "आज के बुलेटिन में बस इतना ही, कल के ताज़ा और सकारात्मक समाचारों के लिए हमसे जुड़े रहें।",
+      "en": "That is all for today's bulletin, stay connected with us for tomorrow's fresh and positive news.",
+      "face": "happy"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n🌿 तिरुवनंतपुरम में मालविका सुनील पक्षी अवलोकन कार्यक्रमों से लोगों को प्रकृति से जोड़ रही हैं।\n🌊 पैंटोन ने स्वच्छ सागर से प्रेरित एक्वा स्प्लैश को वर्ष दो हज़ार सत्ताईस का विशेष रंग चुना।\n🎷 चेन्नई जैज़ संगीत समारोह में पोलैंड और भारत के बेहतरीन संगीतकार अपनी कला प्रस्तुत कर रहे हैं।\nरोज़ाना ऐसी ही सकारात्मक और ज्ञानवर्धक ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Meet Malavika Sunil, who is working towards building a birding community in Thiruvananthapuram",
+      "link": "https://www.thehindu.com/news/cities/Thiruvananthapuram/malavika-sunil-bird-walks-thiruvananthapuram-birding-community/article71764811.ece"
+    },
+    {
+      "title": "Why Pantone chose ocean-inspired Aqua Splash as its Colour of the Year 2027",
+      "link": "https://www.thehindu.com/life-and-style/homes-and-gardens/why-pantone-chose-ocean-inspired-aqua-splash-as-its-colour-of-the-year-2027/article71768189.ece"
+    },
+    {
+      "title": "Chennai Jazz Festival 2026: Polish quintet, homegrown bands and a growing jazz scene take the stage",
+      "link": "https://www.thehindu.com/entertainment/music/the-madras-jazz-festival-brings-live-music-back-to-chennais-historic-victoria-public-hall/article71764566.ece"
+    }
+  ]
+}
