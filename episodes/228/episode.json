@@ -1,0 +1,58 @@
+{
+  "number": 228,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "मनोरंजन जगत की ताज़ा बड़ी ख़बरें",
+  "title_en": "Latest big entertainment world news",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की मनोरंजन ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "शशि थरूर डिस्कवरी इंडिया की चार भागों वाली वृत्तचित्र श्रृंखला इतिहास रामायण बियॉन्ड बॉर्डर्स की मेजबानी करेंगे। यह श्रृंखला विभिन्न भाषाओं में प्रसारित की जाएगी।",
+      "en": "Shashi Tharoor will host Discovery India's four-part docuseries Itihasa: Ramayana Beyond Borders. The series will be broadcast in various languages.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "प्राइम वीडियो की आगामी लाइव एक्शन फ़िल्म वोल्ट्रोन का ट्रेलर जारी हो गया है। इस फ़िल्म का निर्देशन रॉसन मार्शल थर्बर ने किया है।",
+      "en": "The trailer for Prime Video's upcoming live-action film Voltron has been released. The film is directed by Rawson Marshall Thurber.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "रॉबर्ट पैटिनसन और डेंज़ल वाशिंगटन नेटफ्लिक्स की नई थ्रिलर फ़िल्म द टेक में मुख्य भूमिका निभा रहे हैं। इस फ़िल्म का निर्देशन फर्नांडो मीरेलेस ने किया है।",
+      "en": "Robert Pattinson and Denzel Washington are starring in Netflix's new thriller film The Take. The film is directed by Fernando Meirelles.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल की मनोरंजन ख़बरों के लिए हमारे साथ जुड़े रहिए।",
+      "en": "Stay connected with us for tomorrow's entertainment news.",
+      "face": "love"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n☕ शशि थरूर डिस्कवरी इंडिया की नई वृत्तचित्र श्रृंखला रामायण बियॉन्ड बॉर्डर्स की मेजबानी करेंगे\n🎬 प्राइम वीडियो की लाइव एक्शन फ़िल्म वोल्ट्रोन का नया ट्रेलर सामने आया है\n🎥 रॉबर्ट पैटिनसन और डेंज़ल वाशिंगटन नेटफ्लिक्स की थ्रिलर फ़िल्म द टेक में नज़र आएंगे\n✨ मनोरंजन जगत की ऐसी ही ताज़ा ख़बरों के लिए रोज़ाना हमारे साथ जुड़े रहिए\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Shashi Tharoor to host Discovery India’s docuseries ‘Itihasa: Ramayana Beyond Borders’",
+      "link": "https://www.thehindu.com/entertainment/movies/shashi-tharoor-to-host-discovery-indias-docuseries-itihasa-ramayana-beyond-borders/article71775825.ece"
+    },
+    {
+      "title": "‘Voltron’ trailer: Henry Cavill leads a universal battle against evil in Prime Video’s live-action film adaptation",
+      "link": "https://www.thehindu.com/entertainment/movies/voltron-trailer-henry-cavill-prime-video-sterling-k-brown-daniel-quinn-toye-alba-baptista-rawson-marshall-thurber/article71772664.ece"
+    },
+    {
+      "title": "‘The Take’ trailer: Robert Pattinson and Denzel Washington headline Netflix’s new heist thriller",
+      "link": "https://www.thehindu.com/entertainment/movies/the-take-trailer-robert-pattinson-and-denzel-washington-headline-netflixs-new-heist-thriller/article71768889.ece"
+    }
+  ]
+}
