@@ -1,0 +1,58 @@
+{
+  "number": 232,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "विशेष प्रदर्शनियों और आयोजनों की मुख्य ख़बरें",
+  "title_en": "Key news on special exhibitions and events",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की अच्छी ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's good news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "तिरुवनंतपुरम पांच और छह दिसंबर को पेन प्रदर्शनी की मेज़बानी करेगा। इस आयोजन में चालीस से अधिक ब्रांड के पेन प्रदर्शित किए जाएंगे।",
+      "en": "Thiruvananthapuram will host a pen exhibition on December 5 and 6. Pens from over 40 brands will be displayed in this event.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "दिल्ली में हिमालय की यात्रा से जुड़ी एक विशेष प्रदर्शनी आयोजित की जा रही है। इसमें इस पर्वतीय क्षेत्र की कला, भोजन और संगीत का प्रदर्शन होगा।",
+      "en": "A special exhibition related to a journey across the Himalayas is being held in Delhi. It will showcase art, food and music of this mountainous region.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "दक्षिण भारत में पेपरएक्स प्रदर्शनी का उद्घाटन हो चुका है। यह आयोजन काग़ज़ उद्योग से जुड़ी विभिन्न जानकारियों और तकनीकों को सामने लाता है।",
+      "en": "The Paperex exhibition has been inaugurated in South India. This event brings forward various information and technologies related to the paper industry.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल की नई ख़बरों के लिए हमारे साथ बने रहें। आपका दिन शुभ हो।",
+      "en": "Stay tuned with us for tomorrow's new stories. Have a nice day.",
+      "face": "love"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n☕ तिरुवनंतपुरम में पेन प्रदर्शनी का आयोजन किया जाएगा।\n🏔️ दिल्ली में हिमालय की संस्कृति पर आधारित विशेष कार्यक्रम हो रहा है।\n📄 दक्षिण भारत में पेपरएक्स प्रदर्शनी का उद्घाटन हुआ है।\n✨ रोज़ाना ऐसी ही ताज़ा और अच्छी ख़बरों के लिए हमें फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Thiruvananthapuram to host pen exhibition on December 5 and 6",
+      "link": "https://www.thehindu.com/news/cities/Thiruvananthapuram/thiruvananthapuram-to-host-pen-exhibition-on-december-5-and-6/article71767880.ece"
+    },
+    {
+      "title": "Journeying Across the Himalayas 2026: Art, food and music in Delhi",
+      "link": "https://www.thehindu.com/life-and-style/journeying-across-the-himalayas-2026-art-food-and-music-in-delhi/article71775913.ece"
+    },
+    {
+      "title": "Paperex South India 2026 exhibition inaugurated",
+      "link": "https://www.thehindu.com/news/cities/chennai/paperex-south-india-2026-exhibition-inaugurated/article71772920.ece"
+    }
+  ]
+}
