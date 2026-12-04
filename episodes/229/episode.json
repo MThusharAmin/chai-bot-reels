@@ -1,0 +1,58 @@
+{
+  "number": 229,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "सैयद मुश्ताक अली और भारतीय फुटबॉल की खबरें",
+  "title_en": "Syed Mushtaq Ali and Indian football news",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की खेल ख़बरें सुनिए।",
+      "en": "Namaste, welcome to Chai Bot news. Listen to today's sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "सैयद मुश्ताक अली ट्रॉफी में आंध्र की टीम फाइनल में पहुंच गई है। रशीद और हेब्बर ने पांचवें विकेट के लिए एक सौ पंद्रह रन की साझेदारी की।",
+      "en": "Andhra has reached the final in the Syed Mushtaq Ali Trophy. Rasheed and Hebbar stitched a one hundred fifteen run partnership for the fifth wicket.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "बड़ौदा के विकेटकीपर बल्लेबाज जितेश ने शानदार प्रदर्शन जारी रखा है। उन्होंने केरल के खिलाफ लक्ष्य का पीछा करते हुए मैच जिताऊ पारी खेली।",
+      "en": "Baroda wicketkeeper-batter Jitesh has continued his impressive performance. He played a match-winning knock while chasing the target against Kerala.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "भारतीय सुपर लीग में बेंगलुरु फुटबॉल क्लब ने शानदार जीत दर्ज की है। इस मुकाबले में मार्टिनेज ने दो गोल दागे जिससे टीम अपराजित रही।",
+      "en": "Bengaluru Football Club has registered a brilliant win in the Indian Super League. Martinez scored two goals in this match keeping the team unbeaten.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कल फिर मिलेंगे नई खबरों के साथ। चाय बॉट को फॉलो करना न भूलें।",
+      "en": "We will meet again tomorrow with new news. Do not forget to follow Chai Bot.",
+      "face": "neutral"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n🏏 सैयद मुश्ताक अली ट्रॉफी में आंध्र की टीम फाइनल में पहुंची\n⭐ जितेश ने शानदार बल्लेबाजी करते हुए जिताऊ पारी खेली\n⚽ बेंगलुरु फुटबॉल क्लब ने मार्टिनेज के दम पर शानदार जीत दर्ज की\nकल की ताजा खेल खबरों के लिए चाय बॉट को फॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Syed Mushtaq Ali Trophy: Rasheed, Hebbar put Andhra in the final; Baroda awaits",
+      "link": "https://www.thehindu.com/sport/cricket/rasheed-hebbar-put-andhra-in-the-final-baroda-awaits/article71777487.ece"
+    },
+    {
+      "title": "SMAT 2026: Jitesh continues to impress at his happy hunting ground",
+      "link": "https://www.thehindu.com/sport/cricket/jitesh-continues-to-impress-at-his-happy-hunting-ground/article71773331.ece"
+    },
+    {
+      "title": "ISL: Unbeaten Bengaluru FC rides on Martinez’s brace",
+      "link": "https://www.thehindu.com/sport/football/isl-unbeaten-bengaluru-fc-rides-on-martinezs-brace/article71777799.ece"
+    }
+  ]
+}
