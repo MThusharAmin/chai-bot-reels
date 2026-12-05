@@ -1,0 +1,58 @@
+{
+  "number": 233,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "आज के मुख्य मनोरंजन समाचार",
+  "title_en": "Today's Top Entertainment News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़ास पेशकश में आपका स्वागत है। आइए सुनते हैं आज के मुख्य मनोरंजन समाचार।",
+      "en": "Hello, welcome to Chai Bot's special edition. Let us listen to today's top entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "वन्यजीव फ़िल्मकार बर्टी ग्रेगरी की नई फ़िल्म ‘वुल्व्स अप क्लोज़ विद बर्टी ग्रेगरी’ सामने आई है। इसे शून्य से चालीस डिग्री नीचे तापमान में सात वर्षों की मेहनत से बनाया गया है।",
+      "en": "Wildlife filmmaker Bertie Gregory's new film 'Wolves Up Close With Bertie Gregory' has arrived. It was made with seven years of work in temperatures forty degrees below zero.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "निर्देशक विश्वक खांडेराव की तेलुगु फ़िल्म ‘श्रीमती’ अब ज़ी फ़ाइव पर उपलब्ध है। निवेथा थॉमस के अभिनय से सजी यह फ़िल्म प्रसिद्ध मलयालम कृति पर आधारित है।",
+      "en": "Director Vishvak Khanderao's Telugu film 'Srimathi' is now available on Zee5. Starring Nivetha Thomas, this film is based on a famous Malayalam work.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "निर्देशक कार्तिक वर्मा डांडू की नई तेलुगु फ़िल्म ‘वृषकर्म’ दर्शकों के बीच आ गई है। इस अलौकिक थ्रिलर फ़िल्म में अभिनेता नागा चैतन्य और स्पर्श श्रीवास्तव ने अभिनय किया है।",
+      "en": "Director Karthik Varma Dandu's new Telugu film 'Vrushakarma' has arrived for audiences. Actor Naga Chaitanya and Sparsh Srivastava star in this supernatural thriller film.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "मनोरंजन जगत की ताज़ा जानकारियों के लिए हमें अवश्य फॉलो करें। कल फिर मिलेंगे, धन्यवाद।",
+      "en": "Be sure to follow us for fresh updates from the entertainment world. See you tomorrow, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 बर्टी ग्रेगरी की नई वन्यजीव फ़िल्म ‘वुल्व्स अप क्लोज़ विद बर्टी ग्रेगरी’ दर्शकों के सामने आई।\n📱 निवेथा थॉमस अभिनीत तेलुगु फ़िल्म ‘श्रीमती’ ज़ी फ़ाइव पर प्रसारित हो रही है।\n🎭 नागा चैतन्य की नई अलौकिक थ्रिलर फ़िल्म ‘वृषकर्म’ प्रदर्शित हुई।\nमनोरंजन जगत की दैनिक ख़बरों के लिए हमें फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Bertie Gregory interview: ‘Nature writes the script’",
+      "link": "https://www.thehindu.com/entertainment/movies/bertie-gregory-interview-nature-writes-the-script-wildlife-filmmaker-national-geographic-disney-hotstar/article71777367.ece"
+    },
+    {
+      "title": "‘Srimathi’ movie review: Nivetha Thomas sparkles in an effective adaptation",
+      "link": "https://www.thehindu.com/entertainment/movies/srimathi-movie-review-nivetha-thomas-sparkles-in-an-effective-adaptation/article71776027.ece"
+    },
+    {
+      "title": "‘Vrushakarma’ movie review: Naga Chaitanya’s supernatural thriller is engaging despite weak VFX",
+      "link": "https://www.thehindu.com/entertainment/movies/vrushakarma-movie-review-naga-chaitanyas-supernatural-thriller-is-engaging-despite-weak-vfx/article71776526.ece"
+    }
+  ]
+}
