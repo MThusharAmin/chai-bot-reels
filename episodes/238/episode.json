@@ -1,0 +1,58 @@
+{
+  "number": 238,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "मनोरंजन जगत की ताज़ा बड़ी ख़बरें",
+  "title_en": "Latest big entertainment world news",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की मनोरंजन ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "अभिनेत्री जूलिया रॉबर्ट्स आने वाली फिल्म पैनिक्स केयरफुली में नजर आएंगी। इस फिल्म में वह संघीय जांच ब्यूरो की एक एजेंट की भूमिका निभा रही हैं।",
+      "en": "Actress Julia Roberts will appear in the upcoming film Panic Carefully. In this film, she is playing the role of an FBI agent.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "स्पाइडर मैन बियॉन्ड द स्पाइडर वर्स फिल्म की एक झलक जारी की गई है। इस पहली झलक में माइल्स मोरालेस न्यू यॉर्क शहर में दिखाई दे रहे हैं।",
+      "en": "A teaser for the film Spider-Man: Beyond the Spider-Verse has been released. In this first glimpse, Miles Morales is seen in New York City.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "फिल्म एबव द बेलो में अभिनेता इद्रिस एल्बा मुख्य भूमिका में हैं। यह अंतरिक्ष यात्रियों के जीवित रहने पर आधारित एक थ्रिलर फिल्म है।",
+      "en": "Actor Idris Elba stars in the film Above the Below. This is a survival thriller film based on astronauts.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल की खबरों के लिए हमारे साथ बने रहें। आपका दिन शुभ हो।",
+      "en": "Stay tuned with us for tomorrow's news. Have a good day.",
+      "face": "love"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 अभिनेत्री जूलिया रॉबर्ट्स फिल्म पैनिक्स केयरफुली में संघीय जांच ब्यूरो की एजेंट के रूप में नजर आएंगी।\n🕷️ फिल्म स्पाइडर मैन बियॉन्ड द स्पाइडर वर्स की पहली झलक में माइल्स मोरालेस न्यू यॉर्क में दिखाई दिए।\n🚀 अभिनेता इद्रिस एल्बा अंतरिक्ष यात्रियों पर आधारित फिल्म एबव द बेलो में मुख्य भूमिका निभा रहे हैं।\n✨ रोज़ाना ऐसी ही ताज़ा मनोरंजन ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "‘Panic Carefully’: Julia Roberts leads FBI hunt for masked cyberterrorist",
+      "link": "https://www.thehindu.com/entertainment/movies/julia-roberts-panic-carefully-trailer-panic-carefully-release-date-sam-esmail-thriller-cyberterrorist-new-york/article71781182.ece"
+    },
+    {
+      "title": "‘Spider-Man: Beyond the Spider-Verse’ teaser: Prowler Miles takes over New York in first glimpse",
+      "link": "https://www.thehindu.com/entertainment/movies/spider-man-beyond-the-spider-verse-teaser-prowler-miles-new-york-spider-man-trailer-release-date/article71780904.ece"
+    },
+    {
+      "title": "‘Above the Below’ movie review: Idris Elba is at the helm of a trim, taut survival thriller",
+      "link": "https://www.thehindu.com/entertainment/movies/above-the-below-movie-review-idris-elba-taut-survival-thriller-martin-owen/article71777104.ece"
+    }
+  ]
+}
