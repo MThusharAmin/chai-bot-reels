@@ -1,0 +1,58 @@
+{
+  "number": 236,
+  "format": "news",
+  "category": "science",
+  "category_hi": "विज्ञान और अंतरिक्ष",
+  "category_en": "Science & Space",
+  "title": "आज की प्रमुख विज्ञान और अंतरिक्ष ख़बरें",
+  "title_en": "Today's Top Science and Space News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़ास ख़बरों में आपका स्वागत है। आज विज्ञान और अंतरिक्ष से जुड़ी अहम जानकारियाँ सुनिए।",
+      "en": "Hello, welcome to Chai Bot's special news. Listen to important updates from science and space today.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "भारत का एनवीएस शून्य तीन उपग्रह सक्रिय हो गया है। इसके साथ ही नाविक प्रणाली की स्थिति और नेविगेशन सेवाएँ फिर से बहाल कर दी गई हैं।",
+      "en": "India's NVS-03 satellite has become operational. With this, the positioning and navigation services of the NavIC constellation have been restored.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "वैज्ञानिकों ने चूहों और मानव कोशिकाओं पर एक नया अध्ययन किया है। इसमें तालहेसिन की मदद से अधिक उम्र के अंडों को गर्भधारण योग्य बनाने की संभावना दिखी है।",
+      "en": "Scientists conducted a new study on mice and human cells. It showed the potential of making older eggs viable for pregnancy using TALhesin.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "राजस्थान के झामरकोटड़ा में स्थित जीवाश्म पार्क और जावर के प्राचीन जस्ता प्रगलन केंद्र को बेहतर संरक्षण की आवश्यकता बताई गई है।",
+      "en": "The fossil park in Rajasthan's Jhamarkotra and the ancient zinc-smelting site in Zawar are reported to be in need of better protection.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "विज्ञान की ऐसी ही रोचक जानकारियों के लिए हमसे जुड़े रहें। कल फिर मिलेंगे, धन्यवाद।",
+      "en": "Stay connected with us for such interesting science updates. See you tomorrow, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "विज्ञान और अंतरिक्ष ☕🤖\n\n🛰️ भारत के एनवीएस शून्य तीन उपग्रह के सक्रिय होने से नाविक सेवाएँ फिर बहाल हुईं।\n🔬 एक नए वैज्ञानिक अध्ययन में अधिक उम्र के अंडों को पुनः गर्भधारण योग्य बनाने की संभावना सामने आई।\n🪨 राजस्थान के प्राचीन जीवाश्म पार्क और ऐतिहासिक जस्ता प्रगलन स्थल को संरक्षण की आवश्यकता है।\nदैनिक समाचारों के लिए हमें फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sciencenews #space #विज्ञान #isro",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted",
+      "link": "https://www.thehindu.com/sci-tech/science/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece"
+    },
+    {
+      "title": "Early study shows proof of concept for rendering older eggs viable for pregnancy",
+      "link": "https://www.thehindu.com/sci-tech/health/early-study-shows-proof-of-concept-for-rendering-older-eggs-viable-for-pregnancy/article71780174.ece"
+    },
+    {
+      "title": "Writ in stone: Do you know India’s geoheritage sites of Jhamarkotra and Zawar?",
+      "link": "https://www.thehindu.com/sci-tech/science/india-geoheritage-sites-jhamarkotra-and-zawar-protection/article66630686.ece"
+    }
+  ]
+}
