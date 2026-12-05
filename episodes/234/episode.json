@@ -1,0 +1,58 @@
+{
+  "number": 234,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "भारतीय क्रिकेट से जुड़ी बड़ी खेल ख़बरें",
+  "title_en": "Big sports news related to Indian cricket",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की खेल ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "भारतीय एक दिवसीय क्रिकेट टीम में बदलाव किया गया है। राहुल को नया उपकप्तान बनाया गया है और सिराज की टी ट्वेंटी टीम में वापसी हुई है।",
+      "en": "Changes have been made to the Indian One Day cricket team. Rahul has been made the new vice-captain and Siraj has returned to the T20 team.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "घरेलू ट्वेंटी प्रतियोगिता में आंध्र प्रदेश के तेज़ गेंदबाज़ सत्यनारायण ने शानदार प्रदर्शन किया है। वह इस प्रतियोगिता के सबसे सफल गेंदबाज़ रहे हैं।",
+      "en": "Andhra Pradesh fast bowler Satyanarayana has performed brilliantly in the domestic T20 competition. He has been the most successful bowler in this tournament.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "आगामी इंडियन प्रीमियर लीग दो हज़ार सत्ताईस की नीलामी के लिए खिलाड़ियों की सूची आ गई है। इस नीलामी में दो सौ बयासी खिलाड़ी शामिल होंगे।",
+      "en": "The list of players for the upcoming Indian Premier League twenty twenty-seven auction is out. Two hundred and eighty-two players will be included in this auction.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ातरीन ख़बरों के लिए हमारे पेज को फॉलो करना न भूलें।",
+      "en": "Do not forget to follow our page for tomorrow's latest news.",
+      "face": "love"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n🏏 भारतीय एक दिवसीय क्रिकेट टीम में राहुल नए उपकप्तान बने और सिराज की टी ट्वेंटी टीम में वापसी हुई\n🎯 घरेलू ट्वेंटी प्रतियोगिता में आंध्र प्रदेश के तेज़ गेंदबाज़ सत्यनारायण का शानदार प्रदर्शन रहा\n💰 इंडियन प्रीमियर लीग दो हज़ार सत्ताईस की नीलामी में दो सौ बयासी खिलाड़ी शामिल होंगे\n✨ प्रतिदिन ऐसी ही खेल ख़बरों के लिए हमारे पेज को फॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Rahul the new deputy to Gill",
+      "link": "https://www.thehindu.com/sport/cricket/rahul-the-new-deputy-to-gill/article71778605.ece"
+    },
+    {
+      "title": "For Andhra pacer Satyanarayana, self-belief is his biggest weapon",
+      "link": "https://www.thehindu.com/sport/cricket/for-andhra-pacer-satyanarayana-self-belief-is-his-biggest-weapon/article71773964.ece"
+    },
+    {
+      "title": "IPL 2027 auction: Stokes among 282 players in the fray",
+      "link": "https://www.thehindu.com/sport/cricket/ipl-2027-auction-stokes-among-282-players-in-the-fray/article71774415.ece"
+    }
+  ]
+}
