@@ -1,0 +1,58 @@
+{
+  "number": 237,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "कला, संस्कृति और विरासत की अनोखी ख़बरें",
+  "title_en": "Unique News of Art, Culture and Heritage",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की अच्छी और अनोखी ख़बरों में आपका स्वागत है।",
+      "en": "Hello, welcome to Chai Bot's good and unusual news bulletin.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "पुदुचेरी में एक सौ बीस साल पुरानी इमारत में एक विशेष हेरिटेज होटल खुला है। यहाँ मेहमान स्थानीय समुद्री भोजन और ऑरोविल के व्यंजनों का आनंद ले रहे हैं।",
+      "en": "A special heritage hotel has opened in a 120-year-old building in Puducherry. Here, guests are enjoying local seafood and delicacies from Auroville.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "शांतिनिकेतन के कला परिदृश्य को बंगाल बिनाले सन दो हज़ार छब्बीस से नया आकर्षण मिल रहा है। रवींद्रनाथ ठाकुर की विरासत से जुड़े विश्व भारती विश्वविद्यालय में विशेष कला प्रदर्शनियाँ आयोजित हो रही हैं।",
+      "en": "Shantiniketan's art scene is gaining fresh attention from the Bengal Biennale 2026. Special art exhibitions are being held at Visva-Bharati University, rooted in Tagore's legacy.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "चेन्नई की अश्विता दीर्घा में आधुनिक भारतीय कला की एक प्रमुख प्रदर्शनी शुरू हुई है। इसमें एम एफ हुसैन और एफ एन सूज़ा जैसे महान कलाकारों की कृतियाँ प्रदर्शित की गई हैं।",
+      "en": "A major exhibition of modern Indian art has opened at Chennai's Ashvita gallery. It showcases works by masters such as MF Husain and FN Souza.",
+      "face": "love"
+    },
+    {
+      "who": "bot",
+      "text": "आज के लिए इतना ही, ऐसी ही सुखद ख़बरों के लिए हमसे जुड़े रहिए।",
+      "en": "That is all for today, stay connected with us for more uplifting news.",
+      "face": "happy"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n🏨 पुदुचेरी की एक सौ बीस साल पुरानी ऐतिहासिक इमारत में हेरिटेज होटल का अनुभव।\n🎨 शांतिनिकेतन में बंगाल बिनाले सन दो हज़ार छब्बीस कला प्रेमियों को आकर्षित कर रहा है।\n🖼️ चेन्नई की दीर्घा में आधुनिक भारतीय कला के दिग्गजों की कृतियों की प्रदर्शनी शुरू हुई।\nऐसी ही सकारात्मक और प्रेरक ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Eat lobster on the roof of Petit Palais by Crossway in Puducherry, set in a 120-year-old French building",
+      "link": "https://www.thehindu.com/life-and-style/travel/eat-lobster-on-the-roof-of-petit-palais-by-crossway-in-puducherry-set-in-a-120-year-old-french-building/article71768709.ece"
+    },
+    {
+      "title": "Bengal Biennale 2026 brings new attention to Shantiniketan’s art scene",
+      "link": "https://www.thehindu.com/life-and-style/bengal-biennale-2026-brings-new-attention-to-shantiniketans-art-scene/article71772520.ece"
+    },
+    {
+      "title": "From MF Husain to FN Souza: Tracing Indian Modern Art at Ashvita’s Flagship exhibition at Chennai",
+      "link": "https://www.thehindu.com/entertainment/art/from-mf-husain-to-fn-souza-tracing-indian-modern-art-at-ashvitas-flagship-exhibition-at-chennai/article71768702.ece"
+    }
+  ]
+}
