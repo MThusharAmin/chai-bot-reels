@@ -1,0 +1,59 @@
+{
+  "number": 244,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "बड़ौदा की खिताबी जीत और खेल जगत की मुख्य ख़बरें",
+  "title_en": "Baroda title win and other major sports news",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की खेल ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "सैयद मुश्ताक अली ट्रॉफी के फाइनल मुकाबले में बड़ौदा ने शानदार प्रदर्शन करते हुए आंध्र की टीम को हरा दिया। बड़ौदा ने यह खिताब अपने नाम कर लिया है।",
+      "en": "In the Syed Mushtaq Ali Trophy final, Baroda defeated Andhra with a brilliant performance and won the title.",
+      "face": "happy"
+    },
+    {
+      "bot": "bot",
+      "text": "विश्व शतरंज चैंपियनशिप में गुकेश ने सिंदारोव के खिलाफ मुकाबला ड्रॉ खेला। इस परिणाम के बाद भी गुकेश दो अंकों से पीछे चल रहे हैं।",
+      "en": "In the World Chess Championship, Gukesh played a draw against Sindarov. Even after this result, Gukesh trails by two points.",
+      "face": "neutral",
+      "who": "bot"
+    },
+    {
+      "who": "bot",
+      "text": "इंडियन प्रीमियर लीग दो हज़ार सत्ताईस से पहले खिलाड़ियों की अदला-बदली की जाएगी। पंजाब किंग्स और गुजरात टाइटंस के बीच खिलाड़ियों का आदान-प्रदान होगा।",
+      "en": "Players will be exchanged ahead of the Indian Premier League twenty twenty-seven. Players will be traded between Punjab Kings and Gujarat Titans.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "आज की चाय और ख़बरें समाप्त हुई। कल की ताज़ा ख़बरों के लिए हमारे साथ बने रहिए।",
+      "en": "Today's tea and news are over. Stay connected with us for tomorrow's fresh news.",
+      "face": "love"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n☕ सैयद मुश्ताक अली ट्रॉफी में बड़ौदा की टीम ने शानदार जीत हासिल की\n♟️ विश्व शतरंज चैंपियनशिप में गुकेश और सिंदारोव का मुकाबला ड्रॉ रहा\n🏏 इंडियन प्रीमियर लीग से जुड़ी खिलाड़ियों की अदला-बदली की घोषणा जल्द होगी\n✨ ऐसी ही खेल जगत की ताज़ा ख़बरों के लिए हमें फ़ॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "SMAT 2026: Safvan and Rasikh do the star turn as Baroda ends title drought in style",
+      "link": "https://www.thehindu.com/sport/cricket/smat-2026-safvan-and-rasikh-do-the-star-turn-as-baroda-ends-title-drought-in-style/article71784630.ece"
+    },
+    {
+      "title": "World chess championship: Gukesh lets Sindarov off the hook, still trails by two points",
+      "link": "https://www.thehindu.com/sport/gukesh-lets-sindarov-off-the-hook-still-trails-by-two-points/article71784851.ece"
+    },
+    {
+      "title": "IPL 2027: Punjab Kings set to exchange Suryansh Shedge to Gujarat Titans in place of Gurnoor Brar",
+      "link": "https://www.thehindu.com/sport/cricket/ipl-2027-punjab-kings-gujarat-titans-suryansh-shedge-gurnoor-brar/article71783397.ece"
+    }
+  ]
+}
