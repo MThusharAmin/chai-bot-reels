@@ -1,0 +1,58 @@
+{
+  "number": 243,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "मनोरंजन जगत की खास और नई ख़बरें",
+  "title_en": "Special and new entertainment news",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की मनोरंजन ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "ममूटी की नई फ़िल्म पदयात्रा की रिलीज़ तारीख सामने आ गई है। इस फ़िल्म से निर्देशक अडूर गोपालकृष्णन दस साल बाद वापसी कर रहे हैं।",
+      "en": "The release date of Mammootty's new film Padayaatra is out. Director Adoor Gopalakrishnan is returning with this film after ten years.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "फहाद फासिल की आने वाली फ़िल्म असरीरी का पहला लुक जारी हो गया है। यह फ़िल्म सन दो हज़ार सत्ताईस की पहली जनवरी को सिनेमाघरों में आएगी।",
+      "en": "The first look of Fahadh Faasil's upcoming film Asareeri has been released. This film will come to theatres on January 1, 2027.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "प्रसिद्ध रेत कलाकार सुदर्शन पटनायक को स्विट्ज़रलैंड में लाइफटाइम अचीवमेंट पुरस्कार से सम्मानित किया जाएगा। उन्होंने इसे रेत कला के लिए बड़ा सम्मान बताया है।",
+      "en": "Renowned sand artist Sudarsan Pattnaik will be honoured with a lifetime achievement award in Switzerland. He called it a great honour for sand art.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा ख़बरों के लिए हमारे पेज को ज़रूर फॉलो करें।",
+      "en": "Be sure to follow our page for tomorrow's fresh news.",
+      "face": "love"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n☕ ममूटी की फ़िल्म पदयात्रा की रिलीज़ तारीख घोषित\n🎬 फहाद फासिल की असरीरी का पहला लुक आया सामने\n🏆 रेत कलाकार सुदर्शन पटनायक को स्विट्ज़रलैंड में मिलेगा पुरस्कार\nरोज़ाना ताज़ा ख़बरों के लिए हमें फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "‘Padayaatra’: Mammootty’s film with Adoor Gopalakrishnan gets a release date",
+      "link": "https://www.thehindu.com/entertainment/movies/padayaatra-mammootty-adoor-gopalakrishnan-release-date/article71783366.ece"
+    },
+    {
+      "title": "‘Asareeri’: First look of Fahadh Faasil’s next with C Prem Kumar out",
+      "link": "https://www.thehindu.com/entertainment/movies/asareeri-first-look-fahadh-faasil-c-prem-kumar-sshivada/article71783342.ece"
+    },
+    {
+      "title": "Renowned sand artist Sudarsan Pattnaik to be honoured with Lifetime Achievement Award in Switzerland",
+      "link": "https://www.thehindu.com/entertainment/art/renowned-sand-artist-sudarsan-pattnaik-to-be-honoured-with-lifetime-achievement-award-in-switzerland/article71780055.ece"
+    }
+  ]
+}
