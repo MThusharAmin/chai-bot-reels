@@ -1,0 +1,48 @@
+{
+  "number": 241,
+  "format": "news",
+  "category": "science",
+  "category_hi": "विज्ञान और अंतरिक्ष",
+  "category_en": "Science & Space",
+  "title": "विज्ञान और अंतरिक्ष की ताज़ा ख़बरें",
+  "title_en": "Latest Science and Space News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की विज्ञान और अंतरिक्ष ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's science and space news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "अमेरिका की राष्ट्रीय सुरक्षा एजेंसी ने पोस्ट क्वांटम क्रिप्टोग्राफ़ी अपनाने की सलाह दी है। यह कदम कृत्रिम बुद्धिमत्ता के विकास के बाद उठाया गया है।",
+      "en": "The US National Security Agency has advised adopting post-quantum cryptography. This step has been taken following artificial intelligence development.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "हाल के शोध में पेट के सूक्ष्मजीवों और कम उम्र में यौवन के बीच संबंध पाया गया है। असंतुलित सूक्ष्मजीव शरीर में इस प्रक्रिया को समय से पहले सक्रिय कर सकते हैं।",
+      "en": "Recent research has found a link between gut microbiota and early puberty. Imbalanced microbes can prematurely activate this process in the body.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा ख़बरों के लिए हमारे पृष्ठ को फ़ॉलो करें।",
+      "en": "Follow our page for tomorrow's latest news.",
+      "face": "love"
+    }
+  ],
+  "caption": "विज्ञान और अंतरिक्ष ☕🤖\n\n🔹 अमेरिका की राष्ट्रीय सुरक्षा एजेंसी ने पोस्ट क्वांटम क्रिप्टोग्राफ़ी अपनाने की सलाह दी है।\n🔹 हाल के शोध में पेट के सूक्ष्मजीवों और कम उम्र में यौवन के बीच संबंध पाया गया है।\nरोज़ की ताज़ा ख़बरों के लिए फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sciencenews #space #विज्ञान #isro",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Why has the U.S.’ National Security Agency advised adoption of ‘post quantum cryptography?’",
+      "link": "https://www.thehindu.com/sci-tech/why-has-the-us-national-security-agency-advised-adoption-of-post-quantum-cryptography/article71780061.ece"
+    },
+    {
+      "title": "Gut microbiota and early puberty: is there a link?",
+      "link": "https://www.thehindu.com/sci-tech/health/gut-microbiota-and-early-puberty-is-there-a-link/article71715307.ece"
+    }
+  ]
+}
