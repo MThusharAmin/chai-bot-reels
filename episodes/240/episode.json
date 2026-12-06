@@ -1,0 +1,58 @@
+{
+  "number": 240,
+  "format": "news",
+  "category": "tech",
+  "category_hi": "तकनीक और गैजेट्स",
+  "category_en": "Tech & Gadgets",
+  "title": "कृत्रिम बुद्धिमत्ता और तकनीकी जगत की मुख्य ख़बरें",
+  "title_en": "Main news from artificial intelligence and tech world",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की तकनीक और गैजेट्स से जुड़ी ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's technology and gadgets news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "सार्वजनिक कंपनी बनने की तैयारी के बीच ओपन एआई की वित्तीय स्थिति पर दबाव बढ़ रहा है। ओपेन एआई के अध्यक्ष ग्रेग ब्रुकमैन ने इस बात की जानकारी दी है।",
+      "en": "Financial pressure on OpenAI is increasing amid preparations to become a public company. OpenAI President Greg Brockman has given this information.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "एन्विकिया ने वित्तीय रिपोर्टिंग पर आंतरिक नियंत्रण में कमियों के कारण त्रैमासिक रिपोर्ट दाखिल करने की समय सीमा छोड़ दी है। कंपनी जेनसेन हुआंग के मामलों की जाँच कर रही है।",
+      "en": "Nvidia has missed the deadline to file a quarterly report due to weaknesses in internal controls over financial reporting. The company is investigating Jensen Huang's affairs.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "भारत एक प्रमुख वैश्विक कंप्यूटिंग केंद्र बन सकता है। हालाँकि यहाँ मिलने वाला मूल्य बिजली, पानी और सार्वजनिक सहायता की लागत पर निर्भर करेगा।",
+      "en": "India could become a major global computing hub. However, the value retained here will depend on the cost of power, water and public support.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा तकनीक और गैजेट्स ख़बरों के लिए हमारे साथ बने रहिए।",
+      "en": "Stay tuned with us for tomorrow's latest technology and gadgets news.",
+      "face": "love"
+    }
+  ],
+  "caption": "तकनीक और गैजेट्स ☕🤖\n\n🤖 ओपेन एआई की वित्तीय स्थिति पर दबाव बढ़ रहा है और कंपनी सार्वजनिक कंपनी बनने की तैयारी कर रही है\n💻 एन्विकिया ने वित्तीय रिपोर्टिंग में कमियों के कारण त्रैमासिक रिपोर्ट दाखिल करने की समय सीमा छोड़ दी है\n⚡ भारत एक प्रमुख वैश्विक कंप्यूटिंग केंद्र बन सकता है, जिसका मूल्य बिजली और पानी की लागत पर निर्भर करेगा\n📌 कल की मुख्य ख़बरों के लिए हमें फ़ॉलोज़ ज़रूर करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #technews #gadgets #तकनीक #smartphone",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "OpenAI finances under pressure ahead of planned IPO: reports",
+      "link": "https://www.thehindu.com/sci-tech/technology/openai-finances-under-pressure-ahead-of-planned-ipo-reports/article71779905.ece"
+    },
+    {
+      "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang’s affairs",
+      "link": "https://www.thehindu.com/sci-tech/technology/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/article71779859.ece"
+    },
+    {
+      "title": "The case for a better bargain on AI investments in India",
+      "link": "https://www.thehindu.com/opinion/op-ed/the-case-for-a-better-bargain-on-ai-investments-in-india/article71778344.ece"
+    }
+  ]
+}

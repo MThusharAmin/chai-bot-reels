@@ -2499,5 +2499,16 @@
       "https://www.thehindu.com/sport/football/concacaf-women-championship-canada-wins-third-title-with-3-1-defeat-of-jamaica/article71783009.ece",
       "https://www.thehindu.com/sport/tennis/tennis-premier-league-makes-its-foray-into-hyderabad/article71781610.ece"
     ]
+  },
+  {
+    "number": 240,
+    "format": "news",
+    "category": "tech",
+    "title": "कृत्रिम बुद्धिमत्ता और तकनीकी जगत की मुख्य ख़बरें",
+    "links": [
+      "https://www.thehindu.com/sci-tech/technology/openai-finances-under-pressure-ahead-of-planned-ipo-reports/article71779905.ece",
+      "https://www.thehindu.com/sci-tech/technology/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/article71779859.ece",
+      "https://www.thehindu.com/opinion/op-ed/the-case-for-a-better-bargain-on-ai-investments-in-india/article71778344.ece"
+    ]
   }
 ]
