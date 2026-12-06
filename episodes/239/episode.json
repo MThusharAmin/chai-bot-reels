@@ -1,0 +1,58 @@
+{
+  "number": 239,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "आज के मुख्य खेल समाचार",
+  "title_en": "Today's Top Sports News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की खेल ख़बरों में आपका स्वागत है। आज के मुख्य खेल समाचार सुनिए।",
+      "en": "Hello, welcome to Chai Bot's sports news. Listen to today's top sports updates.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "सैयद मुश्ताक़ अली ट्रॉफी के फाइनल में आंध्र और बड़ौदा की टीमें आमने-सामने होंगी। सुपर लीग चरण में दोनों ही टीमें अब तक अजेय रही हैं।",
+      "en": "Andhra and Baroda will face each other in the Syed Mushtaq Ali Trophy final. Both teams have remained unbeaten in the Super League stage.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कनाडा ने जमैका को तीन एक से हराकर कॉनकाकैफ़ महिला चैंपियनशिप का ख़िताब जीत लिया है। यह कनाडा का तीसरा ख़िताब है।",
+      "en": "Canada won the CONCACAF Women's Championship title by defeating Jamaica three-one. This is Canada's third title.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "टेनिस प्रीमियर लीग का आठवां संस्करण मंगलवार से हैदराबाद में शुरू हो रहा है। इस प्रतियोगिता का आयोजन पहली बार हैदराबाद में किया जा रहा है।",
+      "en": "The eighth edition of the Tennis Premier League begins in Hyderabad on Tuesday. The competition is making its foray into Hyderabad for the first time.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "ताज़ा ख़बरों के लिए हमारे साथ जुड़े रहिए और हमें फॉलो करना न भूलें।",
+      "en": "Stay tuned with us for the latest news and do not forget to follow.",
+      "face": "love"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n🏏 सैयद मुश्ताक़ अली ट्रॉफी के फाइनल में आंध्र और बड़ौदा की टीमें होंगी आमने-सामने।\n⚽ कनाडा ने जमैका को हराकर कॉनकाकैफ़ महिला चैंपियनशिप का ख़िताब अपने नाम किया।\n🎾 टेनिस प्रीमियर लीग का आठवां संस्करण मंगलवार से हैदराबाद में शुरू होगा।\n\nप्रतिदिन की प्रमुख ख़बरों के लिए हमें फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Syed Mushtaq Ali Trophy: Andhra eyes maiden title, Baroda hopes to end long wait",
+      "link": "https://www.thehindu.com/sport/cricket/syed-mushtaq-ali-trophy-andhra-eyes-maiden-title-baroda-hopes-to-end-long-wait/article71780750.ece"
+    },
+    {
+      "title": "CONCACAF women championship: Canada wins third title with 3-1 defeat of Jamaica",
+      "link": "https://www.thehindu.com/sport/football/concacaf-women-championship-canada-wins-third-title-with-3-1-defeat-of-jamaica/article71783009.ece"
+    },
+    {
+      "title": "Tennis Premier League makes its foray into Hyderabad",
+      "link": "https://www.thehindu.com/sport/tennis/tennis-premier-league-makes-its-foray-into-hyderabad/article71781610.ece"
+    }
+  ]
+}
