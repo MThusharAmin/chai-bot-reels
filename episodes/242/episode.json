@@ -1,0 +1,58 @@
+{
+  "number": 242,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "आज की प्रेरक और अनोखी ख़बरें",
+  "title_en": "Today's Inspiring and Unusual News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की अच्छी और अनोखी ख़बरों में आपका स्वागत है। आइए आज की सकारात्मक और प्रेरक ख़बरों पर नज़र डालते हैं।",
+      "en": "Hello, welcome to Chai Bot's good and unusual news. Let us take a look at today's positive and inspiring stories.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "बेंगलुरु की लेखिका तरवीन गिल ने इंडिया फ़िल्म प्रोजेक्ट की पचास घंटे की लेखन प्रतियोगिता में पहला स्थान हासिल किया है। उन्होंने इस सोलहवीं प्रतियोगिता में अपनी जीत का सफ़र साझा किया।",
+      "en": "Bengaluru-based writer Terveen Gill has won first place in the India Film Project's fifty-hour writing challenge. She shared her journey of winning this sixteenth edition of the contest.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "वर्ष दो हज़ार छब्बीस के हेलन केलर पुरस्कारों से शिक्षकों और विद्यार्थियों को सम्मानित किया गया है। यहाँ शैक्षणिक उपलब्धियों के साथ-साथ विद्यार्थियों की पाठ्येतर गतिविधियों को भी विशेष पहचान मिली।",
+      "en": "Teachers and students have been honoured with the Helen Keller Awards two thousand twenty-six. Along with academic achievements, students were also recognised for their extracurricular activities.",
+      "face": "love"
+    },
+    {
+      "who": "bot",
+      "text": "नीदरलैंड में आधुनिक कलाकार अमृता शेरगिल की कलाकृतियों की एक ऐतिहासिक प्रदर्शनी आयोजित की गई है। इसमें भारतीय महिलाओं और उनके अनूठे आधुनिक दृष्टिकोण को सुंदरता से प्रस्तुत किया गया है।",
+      "en": "A landmark exhibition of modern artist Amrita Sher-Gil's work has been held in the Netherlands. It showcased Indian women and her distinctive modernist vision.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "आज के बुलेटिन में बस इतना ही, रोज़ाना ऐसी ही प्रेरणादायक ख़बरों के लिए हमसे जुड़े रहें।",
+      "en": "That is all for today's bulletin, stay tuned with us for more such inspiring news every day.",
+      "face": "happy"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n✍️ बेंगलुरु की लेखिका तरवीन गिल ने पचास घंटे की लेखन प्रतियोगिता में पहला स्थान हासिल किया।\n🏆 हेलन केलर पुरस्कारों से सम्मानित हुए प्रतिभावान शिक्षक और विद्यार्थी।\n🎨 नीदरलैंड में अमृता शेरगिल की ऐतिहासिक कला प्रदर्शनी का आयोजन।\nताज़ा और प्रेरक ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Bengaluru-based writer wins first place in 50-hour writing challenge",
+      "link": "https://www.thehindu.com/life-and-style/bengaluru-based-writer-wins-first-place-in-50-hour-writing-challenge/article71780027.ece"
+    },
+    {
+      "title": "Teachers and students honoured with Helen Keller Awards 2026",
+      "link": "https://www.thehindu.com/news/cities/chennai/teachers-and-students-honoured-with-helen-keller-awards-2026/article71783907.ece"
+    },
+    {
+      "title": "Amrita Sher-Gil’s Dutch rendezvous: The artist who claimed India as her own",
+      "link": "https://www.thehindu.com/society/amrita-sher-gil-exhibition-netherlands-drents-museum/article71761005.ece"
+    }
+  ]
+}
