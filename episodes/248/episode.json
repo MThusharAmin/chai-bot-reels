@@ -1,0 +1,58 @@
+{
+  "number": 248,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "मनोरंजन जगत की प्रमुख और ताज़ा ख़बरें",
+  "title_en": "Major and fresh entertainment world news",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की मनोरंजन ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "फिल्म ओ एम में धनुष और साई पल्लवी ने बेहतरीन अभिनय किया है। हालांकि इस एक्शन थ्रिलर फिल्म की पटकथा और संपादन में कुछ कमियां भी हैं।",
+      "en": "Dhanush and Sai Pallavi have performed well in the film O.M. However, this action thriller film also has some shortcomings in writing and editing.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "अनन्या पांडे अपनी वेब सीरीज कॉल मी बे के दूसरे सीजन के साथ वापस आ रही हैं। इस शो में श्रुति हासन और वीर दास जैसे कलाकार भी नजर आएंगे।",
+      "en": "Ananya Panday is returning with the second season of her web series Call Me Bae. Artists like Shruti Haasan and Vir Das will also appear in this show.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "द ओडिसी फिल्म ने कुल नौ गोल्डन ग्लोब नामांकन हासिल किए हैं। पुरस्कार समारोह का आयोजन लॉस एंजिल्स में होगा।",
+      "en": "The film The Odyssey has secured a total of nine Golden Globe nominations. The awards ceremony will be held in Los Angeles.",
+      "face": "shocked"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा ख़बरों के लिए हमारे साथ जुड़े रहिए।",
+      "en": "Stay connected with us for tomorrow's fresh news.",
+      "face": "love"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 फिल्म ओ एम में धनुष और साई पल्लवी का शानदार अभिनय\n✨ वेब सीरीज कॉल मी बे के दूसरे सीजन का ट्रेलर जारी\n🏆 फिल्म द ओडिसी को मिले नौ गोल्डन ग्लोब नामांकन\nप्रतिदिन की ताज़ा ख़बरों के लिए हमें फॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "‘Call Me Bae’ season 2 trailer: Ananya Panday returns to glam with newer battles to fight",
+      "link": "https://www.thehindu.com/entertainment/movies/call-me-bae-season-2-trailer-ananya-panday-shruti-haasan-prime-video-vihaan-samat/article71786590.ece"
+    },
+    {
+      "title": "‘The Odyssey’ leads Golden Globe nominations with nine",
+      "link": "https://www.thehindu.com/entertainment/golden-globe-awards-film-nominations-for-january-10/article71787589.ece"
+    },
+    {
+      "title": "‘O.M’ movie review: Dhanush, Sai Pallavi score in an otherwise bloated, convenient action thriller",
+      "link": "https://www.thehindu.com/entertainment/movies/om-operation-mole-movie-review-dhanush-mammootty-sai-pallavi-rajkumar-periasamy-sai-abhyankkar/article71723539.ece"
+    }
+  ]
+}
