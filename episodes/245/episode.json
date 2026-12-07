@@ -1,0 +1,50 @@
+{
+  "number": 245,
+  "format": "news",
+  "category": "tech",
+  "category_hi": "तकनीक और गैजेट्स",
+  "category_en": "Tech & Gadgets",
+  "title": "नया लैपटॉप बाज़ार में आया",
+  "title_en": "New laptop launched in market",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की तकनीक और गैजेट्स की ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's tech and gadgets news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "एच पी ओमनीबुक पाँच लैपटॉप बाज़ार में उपलब्ध है। इसकी कीमत एक लाख नौ हज़ार नौ सौ নিরানब्बे रुपये है।",
+      "en": "HP OmniBook 5 laptop is available in the market. Its price is one lakh nine thousand nine hundred ninety nine rupees.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "यह लैपटॉप कॉलेज के विद्यार्थियों के लिए उपयुक्त है। यह पेशेवर लोगों के लिए भी एक समझदारी का विकल्प है।",
+      "en": "This laptop is suitable for college students. It is also a sensible option for professional people.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "पेशेवर लोग अपने दिन का अधिकांश समय लेखन और बैठकों में बिताते हैं। वे इसके माध्यम से प्रस्तुतियाँ भी तैयार कर सकते हैं।",
+      "en": "Professional people spend most of their day in writing and meetings. They can also prepare presentations through it.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "आज का यह बुलेटिन समाप्त होता है। कल की ताज़ा ख़बरों के लिए हमारे साथ बने रहिए।",
+      "en": "Today's bulletin ends here. Stay with us for tomorrow's fresh news.",
+      "face": "love"
+    }
+  ],
+  "caption": "तकनीक और गैजेट्स ☕🤖\n\n💻 एच पी ओमनीबुक पाँच लैपटॉप बाज़ार में एक लाख नौ हज़ार नौ सौ নিরানब्बे रुपये की कीमत पर उपलब्ध है।\n📚 यह विद्यार्थियों और पेशेवर लोगों के लिए लेखन और बैठकों के वास्ते एक उपयोगी विकल्प है।\n✨ कल की नई तकनीक और गैजेट्स की ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #technews #gadgets #तकनीक #smartphone",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "HP OmniBook 5 Review | Sensible budget-premium laptop for professionals",
+      "link": "https://www.thehindu.com/sci-tech/technology/gadgets/hp-omnibook-5-review-sensible-budget-premium-laptop-for-professionals/article71786145.ece"
+    }
+  ]
+}
