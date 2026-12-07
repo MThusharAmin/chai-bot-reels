@@ -1,0 +1,58 @@
+{
+  "number": 246,
+  "format": "news",
+  "category": "science",
+  "category_hi": "विज्ञान और अंतरिक्ष",
+  "category_en": "Science & Space",
+  "title": "विज्ञान और पर्यावरण की मुख्य ख़बरें",
+  "title_en": "Main science and environment news",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की विज्ञान और अंतरिक्ष ख़बरें सुनिए।",
+      "en": "Namaste, welcome to Chai Bot news. Listen to today's science and space news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "चीन ने क्षुद्रग्रह से धूल एकत्र करने में सफलता प्राप्त की है। यह अभियान अंतरिक्ष अनुसंधान की दिशा में एक नया कदम है।",
+      "en": "China has successfully collected dust from an asteroid. This mission is a new step towards space exploration.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "वैज्ञानिकों ने कैंसर की दवा बनाने के लिए तंबाकू के पौधे में बदलाव किया है। इससे इस महत्वपूर्ण औषधि का उत्पादन आसान हो सकेगा।",
+      "en": "Scientists have modified the tobacco plant to make a cancer drug. This will make the production of this important medicine easier.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "मेघालय में किसानों को पेड़ बचाए रखने के लिए भुगतान किया जा रहा है। यह अनूठी पहल वनों की कटाई को रोकने में मदद कर रही है।",
+      "en": "Farmers in Meghalaya are being paid to keep trees standing. This unique initiative is helping to stop deforestation.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा ख़बरों के लिए हमारे साथ जुड़े रहिए।",
+      "en": "Stay connected with us for tomorrow's fresh news.",
+      "face": "happy"
+    }
+  ],
+  "caption": "विज्ञान और अंतरिक्ष ☕🤖\n\nचीन ने क्षुद्रग्रह से धूल एकत्र करने में सफलता प्राप्त की है\nवैज्ञानिकों ने कैंसर की दवा बनाने के लिए तंबाकू के पौधे में बदलाव किया है\nमेघालय में किसानों को पेड़ बचाए रखने के लिए भुगतान किया जा रहा है\nप्रतिदिन की ताज़ा ख़बरों के लिए हमें फ़ॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sciencenews #space #विज्ञान #isro",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "China becomes third nation to collect dust from an asteroid",
+      "link": "https://www.thehindu.com/sci-tech/science/china-third-nation-tianwen-2-collect-dust-asteroid-space-exploration/article71786328.ece"
+    },
+    {
+      "title": "Scientists modify tobacco plant to make chemo drug",
+      "link": "https://www.thehindu.com/sci-tech/science/scientists-modify-tobacco-plant-to-make-chemo-drug/article71783347.ece"
+    },
+    {
+      "title": "Meghalaya is paying farmers to keep trees standing, as the world watches",
+      "link": "https://www.thehindu.com/sci-tech/energy-and-environment/meghalaya-is-paying-farmers-to-keep-trees-standing-as-the-world-watches/article71783218.ece"
+    }
+  ]
+}
