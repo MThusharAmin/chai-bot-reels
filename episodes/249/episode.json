@@ -1,0 +1,58 @@
+{
+  "number": 249,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "खेल जगत की मुख्य मुख्य खबरें",
+  "title_en": "Major sports news updates",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की खबरों में आपका स्वागत है। आज की खेल खबरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "प्रसन्ना का कहना है कि प्रबंधन कौशल एक कोच के पास होने वाला पहला गुण है। उन्होंने बड़ौदा को सैयद मुश्ताक अली ट्रॉफी का खिताब दिलाया है।",
+      "en": "Prasanna says management skill is the first quality a coach should possess. He has guided Baroda to the Syed Mushtaq Ali Trophy title.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "विश्व शतरंज चैंपियनशिप में गुकेश ने शानदार जीत दर्ज की है। उन्होंने अपनी चाल से मुकाबले में नया जीवन फूंक दिया है।",
+      "en": "Gukesh has registered a brilliant win in the World Chess Championship. He has breathed new life into the match with his move.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "जेफ बेजोस के संघ को लिवरपूल में हिस्सेदारी खरीदने की मंजूरी मिल गई है। इसे फुटबॉल नियामक और प्रीमियर लीग की अनुमति प्राप्त हुई है।",
+      "en": "Jeff Bezos's consortium has been given approval to buy a stake in Liverpool. It has received permission from the football regulator and the Premier League.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल फिर मिलेंगे नई खबरों के साथ। कृपया चाय बॉट को फॉलो करना ना भूलें।",
+      "en": "We will meet again tomorrow with new news. Please do not forget to follow Chai Bot.",
+      "face": "love"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n☕ कोच प्रसन्ना ने बड़ौदा को सैयद मुश्ताक अली ट्रॉफी का खिताब दिलाया है\n♟️ विश्व शतरंज चैंपियनशिप में गुकेश ने बेहतरीन जीत हासिल की है\n⚽ जेफ बेजोस के संघ को लिवरपूल में हिस्सेदारी खरीदने की मंजूरी मिल गई है\nरोज़ाना ताज़ा खबरों के लिए चाय बॉट को फॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Man-management is the first skill a coach should possess, says Prasanna",
+      "link": "https://www.thehindu.com/sport/cricket/man-management-is-the-first-skill-a-coach-should-possess-says-prasanna/article71784268.ece"
+    },
+    {
+      "title": "World chess championship: Gukesh finds the winning move",
+      "link": "https://www.thehindu.com/sport/gukesh-finds-the-winning-move/article71788870.ece"
+    },
+    {
+      "title": "Jeff Bezos consortium given green light over purchase of Liverpool stake",
+      "link": "https://www.thehindu.com/sport/jeff-bezos-consortium-given-green-light-over-purchase-of-liverpool-stake/article71787570.ece"
+    }
+  ]
+}
