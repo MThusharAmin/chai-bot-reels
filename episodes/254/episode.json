@@ -1,0 +1,58 @@
+{
+  "number": 254,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "आज की प्रमुख खेल ख़बरें",
+  "title_en": "Today's Top Sports News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट के समाचार बुलेटिन में आपका स्वागत है। आइए सुनते हैं आज की प्रमुख खेल ख़बरें।",
+      "en": "Hello, welcome to Chai Bot's news bulletin. Let us hear today's top sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "मुंबई में आयोजित सीएट क्रिकेट पुरस्कारों में रोहित शर्मा को एक दिवसीय मैचों में बारह हज़ार रन पूरे करने पर सम्मानित किया गया। उन्होंने एक दिवसीय विश्व कप को अपने लिए सबसे ख़ास बताया।",
+      "en": "Rohit Sharma was felicitated at the CEAT cricket awards in Mumbai for crossing twelve thousand runs in ODIs. He described the ODI World Cup as the most special for him.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "विश्व शतरंज प्रतियोगिता के बारहवें खेल में उज़्बेक ग्रैंडमास्टर सिंदारोव ने गुकेश को हरा दिया। ख़िताब जीतने के लिए अब सिंदारोव को मात्र आधे अंक की आवश्यकता है।",
+      "en": "In the twelfth game of the World Chess Championship, Uzbek Grandmaster Sindarov defeated Gukesh. Sindarov now needs just half a point to win the title.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "टेनिस प्रीमियर लीग में स्ट्राइकर्स ने रॉयल्स को हराया और पैंथर्स ने ब्लेजर्स पर जीत हासिल की। एक अन्य मुकाबले में रेंजर्स ने थंडर ब्लेड्स को मात दी।",
+      "en": "In the Tennis Premier League, Strikers edged Royals and Panthers defeated Blazers. In another tie, Rangers beat Thunder Blades.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "देश और दुनिया की ताज़ा ख़बरों के लिए हमसे जुड़े रहिए। कल फिर मिलेंगे, धन्यवाद।",
+      "en": "Stay connected with us for the latest national and international news. See you tomorrow, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n🏏 रोहित शर्मा को एक दिवसीय क्रिकेट में बारह हज़ार रन पूरे करने पर सीएट पुरस्कार से सम्मानित किया गया।\n♟️ विश्व शतरंज प्रतियोगिता के बारहवें मुकाबले में सिंदारोव ने गुकेश को मात दी।\n🎾 टेनिस प्रीमियर लीग में स्ट्राइकर्स, पैंथर्स और रेंजर्स ने अपने-अपने मुकाबले जीते।\nताज़ा ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "ODI World Cup is the real one for me, says Rohit Sharma",
+      "link": "https://www.thehindu.com/sport/cricket/odi-world-cup-is-the-real-one-for-me-says-rohit-sharma/article71792687.ece"
+    },
+    {
+      "title": "World Chess Championship HIGHLIGHTS: Sindarov beats Gukesh in Game 12, moves within reach of World Championship title",
+      "link": "https://www.thehindu.com/sport/world-chess-championship-game-12-live-updates-gukesh-vs-sindarov-december-8-2026/article71791149.ece"
+    },
+    {
+      "title": "Tennis Premier League: Strikers edge Royals, Panthers beat Blazers",
+      "link": "https://www.thehindu.com/sport/tennis/tennis-premier-league-strikers-edge-royals-panthers-beat-blazers/article71793061.ece"
+    }
+  ]
+}
