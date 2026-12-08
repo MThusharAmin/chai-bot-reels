@@ -1,0 +1,58 @@
+{
+  "number": 253,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "मनोरंजन की बड़ी फ़िल्मी खबरें",
+  "title_en": "Major Entertainment Movie News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की खबरों में आपका स्वागत है। आज की मनोरंजन खबरें सुनिए।",
+      "en": "Namaste, welcome to Chai Bot news. Listen to today's entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "जेक गिलेनहाल फिल्म रोड हाउस टू के टीज़र में जबरदस्त एक्शन करते नजर आ रहे हैं। इस फिल्म में कई पेशेवर लड़ाके भी शामिल हैं।",
+      "en": "Jake Gyllenhaal is seen doing intense action in the Road House 2 teaser. The film also features several professional fighters.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "नेटफ्लिक्स ने हिरायासुमी एनीमे का नया ट्रेलर जारी कर दिया है। यह शोकेस जनवरी सन दो हज़ार सत्ताईस में प्रसारित होगा।",
+      "en": "Netflix has released the new trailer for the Hirayasumi anime. This show will premiere in January 2027.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "सोनी पिक्चर्स ने स्पाइडर मैन बियॉन्ड द स्पाइडर वर्स का पहला ट्रेलर जारी कर दिया है। इसमें मुख्य नायक अपने वैकल्पिक रूप का सामना करता है।",
+      "en": "Sony Pictures has released the first trailer for Spider-Man Beyond the Spider-Verse. In this, the main hero confronts his alternate version.",
+      "face": "shocked"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताजा खबरों के लिए हमें फॉलो करना न भूलें।",
+      "en": "Do not forget to follow us for tomorrow's fresh news.",
+      "face": "love"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 जेक गिलेनहाल फिल्म रोड हाउस टू के टीज़र में एक्शन करते नजर आ रहे हैं\n🍿 नेटफ्लिक्स ने हिरायासुमी एनीमे का नया ट्रेलर जारी कर दिया है\n🕸️ सोनी पिक्चर्स ने स्पाइडर मैन बियॉन्ड द स्पाइडर वर्स का पहला ट्रेलर जारी किया है\n✨ प्रतिदिन मनोरंजन की खबरों के लिए हमें फॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "‘Road House 2’ teaser: Jake Gyllenhaal breaks bones in rugged return to brutal actioner",
+      "link": "https://www.thehindu.com/entertainment/movies/road-house-2-teaser-jake-gyllenhaal-breaks-bones-in-rugged-return-to-brutal-actioner/article71791176.ece"
+    },
+    {
+      "title": "‘Hirayasumi’ trailer: Netflix unveils first look at anime adaptation of Keigo Shinzo’s award-winning manga",
+      "link": "https://www.thehindu.com/entertainment/movies/hirayasumi-trailer-netflix-unveils-first-look-at-anime-adaptation-of-keigo-shinzos-award-winning-manga/article71790668.ece"
+    },
+    {
+      "title": "‘Spider-Man: Beyond the Spider-Verse’ trailer: Miles Morales faces his Prowler counterpart in final chapter of epic animated trilogy",
+      "link": "https://www.thehindu.com/entertainment/movies/spider-man-beyond-the-spider-verse-trailer-miles-morales-faces-his-prowler-counterpart-in-final-chapter-of-epic-animated-trilogy/article71790576.ece"
+    }
+  ]
+}
