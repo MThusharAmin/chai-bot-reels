@@ -2606,5 +2606,16 @@
       "https://www.thehindu.com/sport/gukesh-finds-the-winning-move/article71788870.ece",
       "https://www.thehindu.com/sport/jeff-bezos-consortium-given-green-light-over-purchase-of-liverpool-stake/article71787570.ece"
     ]
+  },
+  {
+    "number": 250,
+    "format": "news",
+    "category": "tech",
+    "title": "तकनीक और गैजेट्स की मुख्य ख़बरें",
+    "links": [
+      "https://www.thehindu.com/sci-tech/technology/gadgets/krafton-brings-bgmi-air-for-memory-constraint-smartphone-users-in-india/article71787340.ece",
+      "https://www.thehindu.com/children/how-do-google-maps-know-traffic-routes/article70084119.ece",
+      "https://www.thehindu.com/sci-tech/technology/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year/article71785661.ece"
+    ]
   }
 ]
