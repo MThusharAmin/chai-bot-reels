@@ -1,0 +1,58 @@
+{
+  "number": 255,
+  "format": "news",
+  "category": "tech",
+  "category_hi": "तकनीक और गैजेट्स",
+  "category_en": "Tech & Gadgets",
+  "title": "आज की प्रमुख तकनीकी ख़बरें",
+  "title_en": "Today's Top Tech News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की तकनीकी ख़बरों में आपका स्वागत है। आइए आज के मुख्य तकनीकी समाचारों पर नज़र डालते हैं।",
+      "en": "Hello, welcome to Chai Bot's tech news. Let us look at today's top tech headlines.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कैनवा ने कोरा नाम का नया कृत्रिम बुद्धिमत्ता सहायक पेश किया है। यह उपकरण अपने उपयोगकर्ताओं के लिए तेज़ी से डिज़ाइन तैयार करने में सक्षम है।",
+      "en": "Canva has unveiled a new AI assistant named Cora. This tool is capable of quickly generating designs for its users.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "एनवीडिया, ओपनएआई और माइक्रोसॉफ्ट ने कृत्रिम बुद्धिमत्ता एजेंटों को आपस में जोड़ने के लिए एक समूह बनाया है। कंपनियों ने अन्य संस्थानों को भी इसमें जुड़ने का न्योता दिया है।",
+      "en": "Nvidia, OpenAI, and Microsoft have formed a consortium to make AI agents interoperable. The companies have invited other organizations to join as well.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "स्पेसएक्स और टेस्ला ने आपस में विलय की चर्चा को समाप्त कर दिया है। एलन मस्क इन दोनों प्रमुख कंपनियों के मुख्य कार्यकारी अधिकारी हैं।",
+      "en": "SpaceX and Tesla have terminated their merger discussions. Elon Musk serves as the chief executive officer of both major companies.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "रोज़ाना ऐसी ही ताज़ा ख़बरें सुनने के लिए हमारे साथ जुड़े रहिए। धन्यवाद।",
+      "en": "Stay connected with us for daily fresh news like this. Thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "तकनीक और गैजेट्स ☕🤖\n\n🎨 कैनवा ने डिज़ाइन तैयार करने वाला नया एआई सहायक कोरा पेश किया।\n🤝 एनवीडिया, ओपनएआई और माइक्रोसॉफ्ट ने एआई एजेंटों के लिए नया समूह बनाया।\n🚀 स्पेसएक्स और टेस्ला ने संभावित विलय पर बातचीत समाप्त की।\n\nरोज़ाना ताज़ा तकनीकी ख़बरों के लिए हमें फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #technews #gadgets #तकनीक #smartphone",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Canva unveils design generating AI assistant Cora, to take on frontier rivals",
+      "link": "https://www.thehindu.com/sci-tech/technology/canva-unveils-design-generating-ai-assistant-cora-to-take-on-frontier-rivals/article71790096.ece"
+    },
+    {
+      "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable",
+      "link": "https://www.thehindu.com/sci-tech/technology/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable/article71789883.ece"
+    },
+    {
+      "title": "SpaceX, Tesla ‘terminated discussions’ on merger",
+      "link": "https://www.thehindu.com/news/international/spacex-tesla-terminated-discussions-on-merger/article71787106.ece"
+    }
+  ]
+}

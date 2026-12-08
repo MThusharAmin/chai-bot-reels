@@ -2659,5 +2659,16 @@
       "https://www.thehindu.com/sport/world-chess-championship-game-12-live-updates-gukesh-vs-sindarov-december-8-2026/article71791149.ece",
       "https://www.thehindu.com/sport/tennis/tennis-premier-league-strikers-edge-royals-panthers-beat-blazers/article71793061.ece"
     ]
+  },
+  {
+    "number": 255,
+    "format": "news",
+    "category": "tech",
+    "title": "आज की प्रमुख तकनीकी ख़बरें",
+    "links": [
+      "https://www.thehindu.com/sci-tech/technology/canva-unveils-design-generating-ai-assistant-cora-to-take-on-frontier-rivals/article71790096.ece",
+      "https://www.thehindu.com/sci-tech/technology/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable/article71789883.ece",
+      "https://www.thehindu.com/news/international/spacex-tesla-terminated-discussions-on-merger/article71787106.ece"
+    ]
   }
 ]
