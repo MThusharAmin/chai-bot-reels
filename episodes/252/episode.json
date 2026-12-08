@@ -1,0 +1,58 @@
+{
+  "number": 252,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "शानदार और अनोखी ख़बरें",
+  "title_en": "Good and Unusual News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की अच्छी और अनोखी ख़बरें सुनिए।",
+      "en": "Greetings, welcome to Chai Bot news. Listen to today's good and unusual news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "बेंगलुरु का एकान्न शांति रोड स्टूडियो और गैलरी अगले साल पच्चीस वर्ष का हो जाएगा। इस कला केंद्र ने पिछले दो दशकों से दुनिया भर के प्रसिद्ध कलाकारों का स्वागत किया है।",
+      "en": "Bengaluru's One Shanthi Road Studio and Gallery will turn twenty-five next year. This art center has welcomed famous artists from around the world for the past two decades.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "प्रकृतिविद् पश्चिमी घाट में तितलियों के प्रवास पर नज़र रख रहे हैं। यह एक आकर्षक और चमकीली घटना है जिसमें तितलियाँ एक साथ बड़े समूह में आगे बढ़ती हैं।",
+      "en": "Naturalists are tracking butterfly migration in the Western Ghats. This is a fascinating and bright phenomenon where butterflies move together in a large group.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "देश भर के आठ घरेलू बेकरी इस क्रिसमस पर विशेष पकवान भेज रहे हैं। इस सूची में मैसूर के पारंपरिक स्टोलेन और गोवा के बिस्कुट शामिल हैं।",
+      "en": "Eight homegrown bakeries across the country are sending special treats this Christmas. This list includes Mysore's traditional stollen and Goa's biscuits.",
+      "face": "love"
+    },
+    {
+      "who": "bot",
+      "text": "कल फिर मिलेंगे। रोज़ाना ऐसी ही ताज़ा ख़बरों के लिए हमारे पेज को अवश्य फॉलो करें।",
+      "en": "We will meet again tomorrow. Be sure to follow our page for daily fresh news like this.",
+      "face": "happy"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n☕ बेंगलुरु का शांति रोड स्टूडियो अगले साल पच्चीस वर्ष का हो रहा है।\n🦋 प्रकृतिविद् पश्चिमी घाट में तितलियों के प्रवास पर नज़र रख रहे हैं।\n🎄 देश भर के आठ बेकरी इस क्रिसमस पर विशेष पकवान भेज रहे हैं।\n✨ रोज़ाना ऐसी ही ताज़ा ख़बरों के लिए हमारे पेज को फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "1ShanthiRoad Studio/Gallery in Shanti Nagar to turn 25 next year",
+      "link": "https://www.thehindu.com/entertainment/art/1shanthiroad-studiogallery-in-shanti-nagar-to-turn-25-next-year/article71583602.ece"
+    },
+    {
+      "title": "Naturalists track the fascinating butterfly migration across the Western Ghats",
+      "link": "https://www.thehindu.com/sci-tech/energy-and-environment/naturalists-track-the-fascinating-butterfly-migration-across-the-western-ghats/article69798880.ece"
+    },
+    {
+      "title": "From Afghan cookies to German christstollen: eight homegrown bakeries shipping Christmas treats across India",
+      "link": "https://www.thehindu.com/food/features/from-afghan-cookies-to-german-christstollen-8-homegrown-bakeries-shipping-christmas-treats-across-india/article71786436.ece"
+    }
+  ]
+}
