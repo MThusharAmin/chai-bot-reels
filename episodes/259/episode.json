@@ -1,0 +1,58 @@
+{
+  "number": 259,
+  "format": "news",
+  "category": "tech",
+  "category_hi": "तकनीक और गैजेट्स",
+  "category_en": "Tech & Gadgets",
+  "title": "आज की प्रमुख तकनीकी और गैजेट ख़बरें",
+  "title_en": "Today's Top Tech and Gadget News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की तकनीक और गैजेट्स की मुख्य ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot's news. Listen to today's top tech and gadget news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "लावा ने भारत में बोल्ड एन चार फाइव जी स्मार्टफोन पेश किया है। इसमें पंद्रह हज़ार रुपये से कम में मल्टी एजेंट एआई और सात हज़ार एमएएच की बैटरी है।",
+      "en": "Lava has launched the Bold N4 5G smartphone in India. It offers multi-agent AI under fifteen thousand rupees and a seven thousand mAh battery.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "वनप्लस ने भारत में विद्यार्थियों के लिए पैड गो दो आर टैबलेट उतारा है। इसमें बॉक्स के साथ स्टाइलस और ग्यारह हज़ार एमएएच की बड़ी बैटरी दी गई है।",
+      "en": "OnePlus has introduced the Pad Go 2r tablet for students in India. It comes with an in-box stylus and an eleven thousand mAh battery.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "नथिंग ने नए ईयर नोट ईयरबड्स और एसेंशियल एआई मंच की शुरुआत की है। इसमें बेहतर सुपर माइक केस और बैठकों की बातचीत दर्ज करने की सुविधा मौजूद है।",
+      "en": "Nothing has launched the new Ear (note) earbuds and Essential AI platform. It features an upgraded Super Mic case and ambient meeting capture.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "रोज़ाना नई तकनीकी ख़बरें जानने के लिए हमारे साथ जुड़े रहिए। कल फिर मिलेंगे, धन्यवाद।",
+      "en": "Stay tuned with us for daily tech news. See you tomorrow, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "तकनीक और गैजेट्स ☕🤖\n\n📱 लावा ने भारत में बोल्ड एन चार फाइव जी फोन पेश किया, जिसमें सात हज़ार एमएएच की बैटरी दी गई है।\n💻 वनप्लस ने छात्रों के लिए पैड गो दो आर टैबलेट उतारा, जिसमें इन-बॉक्स स्टाइलस की सुविधा है।\n🎧 नथिंग ने नए ईयर नोट ईयरबड्स और एसेंशियल एआई प्लेटफॉर्म की शुरुआत की।\nताज़ा तकनीकी ख़बरों के लिए हमें ज़रूर फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #technews #gadgets #तकनीक #smartphone",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Lava launches Bold N4 5G with Vayu AI and Bold N4 Pro in India",
+      "link": "https://www.thehindu.com/sci-tech/technology/gadgets/lava-launches-bold-n4-5g-with-vayu-ai-and-bold-n4-pro-in-india/article71794617.ece"
+    },
+    {
+      "title": "OnePlus Pad Go 2r launched in India with in-box stylus",
+      "link": "https://www.thehindu.com/sci-tech/technology/gadgets/oneplus-pad-go-2r-launched-in-india-with-in-box-stylus/article71794510.ece"
+    },
+    {
+      "title": "Nothing launches Ear (note) earbuds and Essential AI platform",
+      "link": "https://www.thehindu.com/sci-tech/technology/gadgets/nothing-launches-ear-note-earbuds-and-essential-ai-platform/article71794379.ece"
+    }
+  ]
+}
