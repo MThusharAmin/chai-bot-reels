@@ -1,0 +1,58 @@
+{
+  "number": 258,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "विजय हजारे ट्रॉफी और आकाश दीप",
+  "title_en": "Vijay Hazare Trophy and Akash Deep",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की खेल ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "सरफराज खान विजय हजारे ट्रॉफी के शुरुआती चरण में मुंबई टीम की कप्तानी करेंगे। इस प्रतियोगिता के लिए आर्यवीर को दिल्ली की वरिष्ठ टीम में पहली बार चुना गया है।",
+      "en": "Sarfaraz Khan will captain the Mumbai team in the initial phase of the Vijay Hazare Trophy. Aaryavir has been selected for the Delhi senior team for the first time for this tournament.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "क्रिकेटर आकाश दीप ने डेढ़ साल की चोट के बाद वापसी की है। अपनी इस वापसी श्रृंखला में आठ विकेट लेकर उनका आत्मविश्वास बढ़ा है।",
+      "en": "Cricketer Akash Deep has returned after an injury lasting one and a half years. Taking eight wickets in this comeback series has boosted his confidence.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "खिलाड़ी अपनी कड़ी मेहनत और बेहतर प्रदर्शन पर ध्यान दे रहे हैं। घरेलू मैदान पर होने वाले मुकाबलों के लिए तैयारियां जारी हैं।",
+      "en": "Players are focusing on their hard work and better performance. Preparations are underway for matches to be held on home ground.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "रोज़ाना ऐसी ही ताज़ा खेल ख़बरें पाने के लिए चाय बॉट को फॉलो करना न भूलें।",
+      "en": "Do not forget to follow Chai Bot to get such fresh sports news daily.",
+      "face": "love"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n☕ सरफराज खान विजय हजारे ट्रॉफी के शुरुआती चरण में मुंबई की कप्तानी करेंगे।\n🏏 आर्यवीर को पहली बार दिल्ली की वरिष्ठ टीम में शामिल किया गया है।\n🎯 चोट के बाद वापसी करने वाले आकाश दीप ने आठ विकेट लेकर अपना आत्मविश्वास बढ़ाया है।\n✨ रोज़ाना ताज़ा खेल ख़बरें पाने के लिए चाय बॉट को फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Sarfaraz set to lead Mumbai in initial phase of Vijay Hazare Trophy",
+      "link": "https://www.thehindu.com/sport/cricket/sarfaraz-set-to-lead-mumbai-in-vijay-hazare-trophy/article71796485.ece"
+    },
+    {
+      "title": "‘Performance has boosted my confidence’: Akash Deep",
+      "link": "https://www.thehindu.com/sport/cricket/performance-has-boosted-my-confidence-akash-deep/article71792466.ece"
+    },
+    {
+      "title": "Vijay Hazare Trophy: Aaryavir earns maiden senior Delhi call-up",
+      "link": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-aaryavir-earns-maiden-senior-delhi-call-up/article71791324.ece"
+    }
+  ]
+}
