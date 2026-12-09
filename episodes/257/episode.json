@@ -1,0 +1,58 @@
+{
+  "number": 257,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "मनोरंजन की खास और ताज़ा ख़बरें",
+  "title_en": "Special and fresh entertainment news",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की मनोरंजन समाचार सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "अभिनेता नेपोलियन ने अमेरिका में अपनी नई हॉरर कॉमेडी फ़िल्म अमेरिका आवी की शूटिंग की है। यह उनकी अमेरिका में बनाई गई फ़िल्म है।",
+      "en": "Actor Nepoleon has shot his new horror comedy film America Aavi in America. This is his film made in America.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "एनीमेशन फ़िल्म द गाय शी वाज़ इंटरेस्टेड इन वसनट ए गाय एट ऑल का नया ट्रेलर जारी हो गया है। यह फ़िल्म सन दो हज़ार सत्ताईस के जनवरी महीने में प्रदर्शित होगी।",
+      "en": "The new trailer of the animation film The Guy She Was Interested In Wasn't a Guy at All has been released. This film will be released in January 2027.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "नवाजुद्दीन सिद्दीकी और दिया मिर्जा की मुख्य भूमिका वाली वेब सीरीज़ डॉक्टर हसन अब सन दो हज़ार सत्ताईस में आएगी। यह सीरीज़ पहले इसी साल दिसंबर में आनी थी।",
+      "en": "The web series Dr. Hassan starring Nawazuddin Siddiqui and Dia Mirza will now come in 2027. This series was earlier supposed to come in December this year.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल की बड़ी और ताज़ा खबरों के लिए हमारे साथ बने रहिए। धन्यवाद।",
+      "en": "Stay with us for tomorrow's big and fresh news. Thank you.",
+      "face": "love"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 अभिनेता नेपोलियन की नई हॉरर कॉमेडी फ़िल्म अमेरिका आवी की घोषणा हुई है\n🎌 एनीमेशन सीरीज़ द गाय शी वाज़ इंटरेस्टेड इन वसनट ए गाय एट ऑल जनवरी दो हज़ार सत्ताईस में आएगी\n📺 नवाजुद्दीन सिद्दीकी और दिया मिर्जा की वेब सीरीज़ डॉक्टर हसन अब सन दो हज़ार सत्ताईस में रिलीज़ होगी\n☕ रोज़ाना ऐसी ही ताज़ा मनोरंजन खबरों के लिए हमें फ़ॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "‘America Aavi’: How Nepoleon turned his new US home into a film idea",
+      "link": "https://www.thehindu.com/entertainment/movies/america-aavi-how-nepoleon-turned-his-new-us-home-into-a-film-idea/article71790813.ece"
+    },
+    {
+      "title": "‘The Guy She Was Interested In Wasn’t a Guy at All’ trailer: Anime adaptation of Sumiko Arai’s “green yuri” manga sets January 2027 premiere",
+      "link": "https://www.thehindu.com/entertainment/movies/the-guy-she-was-interested-in-wasnt-a-guy-at-all-trailer-anime-adaptation-of-sumiko-arais-green-yuri-manga-sets-january-2027-premiere/article71790635.ece"
+    },
+    {
+      "title": "‘Dr. Hassan’: Nawazuddin Siddiqui-Dia Mirza starrer series gets postponed to 2027",
+      "link": "https://www.thehindu.com/entertainment/movies/dr-hassan-nawazuddin-siddiqui-dia-mirza-starrer-series-gets-postponed-to-2027/article71790638.ece"
+    }
+  ]
+}
