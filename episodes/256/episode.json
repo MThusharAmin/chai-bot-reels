@@ -1,0 +1,58 @@
+{
+  "number": 256,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "चाय बॉट की अनोखी और अच्छी ख़बरें",
+  "title_en": "Chai Bot Good and Unusual News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की अच्छी और अनोखी ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's good and unusual news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "एडिलेट से आए चालीस लोगों के दल ने पोलाची की संस्कृति और कला का अनूठा अनुभव लिया। यह पैदल यात्रा उनकी मेहमाननवाज़ी को समझने का माध्यम बनी।",
+      "en": "A team of forty people from Adelaide experienced Pollachi's culture and arts. This walking trip became a medium to understand their hospitality.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "बेंगलुरु के बसवनगुड़ी में महालक्ष्मी टिफिन रूम ने अपने खाली डोसे और इडली वड़े के साथ सौ साल पूरे किए हैं। पीढ़ियों से लोग यहाँ नाश्ते के लिए आ रहे हैं।",
+      "en": "Mahalakshmi Tiffin Room in Basavanagudi, Bengaluru has completed a hundred years with its khali dose and idli-vada. People have been coming here for generations.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "मलेशिया की यात्रा में कुआलालापुर की गगनचुंबी इमारतों से लेकर लंकावी के वर्षावनों तक का अनोखा विरोधाभास देखने को मिलता है। पर्यटक यहाँ शहरी ऊर्जा और द्वीपीय शांति दोनों का आनंद ले सकते हैं।",
+      "en": "Malaysia travel offers a unique contrast from Kuala Lumpur skyscrapers to Langkawi rainforests. Tourists can enjoy both urban energy and island calm here.",
+      "face": "love"
+    },
+    {
+      "who": "bot",
+      "text": "चाय की चुस्की के साथ आज की ख़बरें समाप्त हुईं। कल की नई ख़बरों के लिए हमारे साथ बने रहिए।",
+      "en": "Today's news ends with a sip of chai. Stay tuned with us for tomorrow's new news.",
+      "face": "happy"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\nएडिलेट के दल ने पोलाची की संस्कृति और कला का अनूठा अनुभव लिया।\nबेंगलुरु के महालक्ष्मी टिफिन रूम ने अपने पारंपरिक नाश्ते के साथ सौ साल पूरे किए।\nमलेशिया की यात्रा में आधुनिक गगनचुंबी इमारतों और शांत वर्षावनों का विरोधाभास देखने को मिलता है।\nरोज़ाना ऐसी ही अनोखी ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Experiential tourism: An immersive journey into Pollachi’s culture, crafts and hospitality",
+      "link": "https://www.thehindu.com/life-and-style/experiential-tourism-an-immersive-journey-into-pollachis-culture-crafts-and-hospitality/article71776506.ece"
+    },
+    {
+      "title": "A century of khali dose and idli-vada: The enduring legacy of Bengaluru’s Mahalakshmi Tiffin Room",
+      "link": "https://www.thehindu.com/the-huddle/videos/a-century-of-khali-dose-and-idli-vada-the-enduring-legacy-of-bengalurus-mahalakshmi-tiffin-room/article71790393.ece"
+    },
+    {
+      "title": "Malaysia travel: From Kuala Lumpur’s skyscrapers to Langkawi’s wild side",
+      "link": "https://www.thehindu.com/life-and-style/travel/malaysia-travel-from-kuala-lumpurs-skyscrapers-to-langkawis-wild-side/article71339982.ece"
+    }
+  ]
+}
