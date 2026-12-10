@@ -1,0 +1,58 @@
+{
+  "number": 260,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "आज की अच्छी और अनोखी ख़बरें",
+  "title_en": "Today's Good and Unusual News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़ास पेशकश में आपका स्वागत है। आज की अच्छी और अनोखी ख़बरें सुनिए।",
+      "en": "Hello and welcome to Chai Bot's special edition. Listen to today's good and unusual news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "घायल तोतों के पुनर्वास के लिए एनिमल रेस्क्यूअर्स संस्था ने एक विशेष अभियान शुरू किया है। इस नेक पहल के तहत एक डाक आवरण भी जारी किया गया है।",
+      "en": "The organisation Animal Rescuers has launched a special campaign for the rehabilitation of injured parakeets. A special postal cover has also been released under this initiative.",
+      "face": "love"
+    },
+    {
+      "who": "bot",
+      "text": "कोयम्बटूर बंगाली एसोसिएशन ने सफलतापूर्वक अपने पच्चीस वर्ष पूरे कर लिए हैं। यह समुदाय दो दशकों से अधिक समय से आभूषण निर्माण और सांस्कृतिक परंपराओं को सहेजे हुए है।",
+      "en": "The Coimbatore Bengali Association has completed twenty-five years. This community has been preserving jewellery craftsmanship and cultural traditions for more than two decades.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कोयम्बटूर के कोंगनाडु राइफल क्लब ने ट्रैप शूटिंग के शौकीनों के लिए अपने द्वार खोल दिए हैं। इससे क्षेत्र भर के उत्साही निशानेबाज़ों को अभ्यास का नया अवसर मिलेगा।",
+      "en": "The Kongunadu Rifle Club in Coimbatore has opened its doors to trap shooting enthusiasts. This will provide enthusiasts across the region a new opportunity to practice.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "आज के लिए बस इतना ही, देश और दुनिया की रोचक ख़बरों के लिए हमें ज़रूर फ़ॉलो करें।",
+      "en": "That is all for today, be sure to follow us for interesting news from around the world.",
+      "face": "happy"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n🦜 घायल तोतों की मदद और पुनर्वास के लिए विशेष अभियान और डाक आवरण जारी किया गया।\n🎉 कोयम्बटूर बंगाली एसोसिएशन ने शहर में अपने पच्चीस वर्ष पूरे किए।\n🎯 कोंगनाडु राइफल क्लब ने ट्रैप शूटिंग के शौकीनों के लिए अपने दरवाज़े खोले।\nऐसी ही सकारात्मक और रोचक ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "A postal cover and a campaign for injured parakeets",
+      "link": "https://www.thehindu.com/life-and-style/a-postal-cover-and-a-campaign-for-injured-parakeets/article70068827.ece"
+    },
+    {
+      "title": "Coimbatore Bengali Association completes 25 years",
+      "link": "https://www.thehindu.com/life-and-style/coimbatore-bengali-association-completes-25-years/article71692900.ece"
+    },
+    {
+      "title": "Kongunadu Rifle Club in Coimbatore opens its doors to trap shooting enthusiasts",
+      "link": "https://www.thehindu.com/life-and-style/kongunadu-rifle-club-in-coimbatore-opens-its-doors-to-trap-shooting-enthusiasts/article70599070.ece"
+    }
+  ]
+}
