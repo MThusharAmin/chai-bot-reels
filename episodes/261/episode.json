@@ -1,0 +1,58 @@
+{
+  "number": 261,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "सिनेमा और मनोरंजन जगत की प्रमुख ख़बरें",
+  "title_en": "Major News from Cinema and Entertainment",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की मनोरंजन ख़बरों में आपका स्वागत है। आज के सिनेमा जगत के मुख्य समाचार सुनिए।",
+      "en": "Hello and welcome to Chai Bot's entertainment news. Listen to today's top stories from cinema.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "फ़िल्म डून के अंतिम भाग को लेकर निर्देशक डेनिस विलनूव और मुख्य कलाकारों ने चर्चा की। यह फ़िल्म फ्रैंक हर्बर्ट के उपन्यास डून मसीहा पर आधारित है।",
+      "en": "Director Denis Villeneuve and the lead cast discussed the final part of the Dune saga. The film is based on Frank Herbert's novel Dune Messiah.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "अभिनेत्री निवेथा थॉमस दो वर्ष के अंतराल के बाद लौटी हैं। उनकी फ़िल्म श्रीमती अब ज़ी फाइव मंच पर प्रसारित हो रही है।",
+      "en": "Actress Nivetha Thomas has returned after a two-year break. Her film Srimathi is now streaming on the Zee5 platform.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "द न्यूयॉर्क टाइम्स कंपनी ने सिनेमा प्रेमियों के मंच लेटरबॉक्सड को तैंतीस करोड़ डॉलर में खरीदने का समझौता किया है। इस मंच से साढ़े तीन करोड़ से अधिक प्रशंसक जुड़े हैं।",
+      "en": "The New York Times Company has agreed to acquire the film fans' platform Letterboxd for three hundred thirty million dollars. More than thirty-five million fans are part of this platform.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल के ताज़ा समाचार सुनने के लिए हमसे जुड़े रहें, धन्यवाद।",
+      "en": "Stay connected with us to hear tomorrow's latest news, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 फ़िल्म 'डून' के अंतिम भाग पर निर्देशक डेनिस विलनूव और कलाकारों ने अपने विचार साझा किए।\n📺 दो साल के अंतराल के बाद अभिनेत्री निवेथा थॉमस की फ़िल्म 'श्रीमती' ज़ी फाइव पर प्रसारित हुई।\n🌐 द न्यूयॉर्क टाइम्स कंपनी ने तैंतीस करोड़ डॉलर में सोशल नेटवर्क मंच लेटरबॉक्सड का अधिग्रहण किया।\nदैनिक समाचारों के लिए हमारे साथ जुड़े रहें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "‘Dune: Part Three’ | Denis Villeneuve, Timothée Chalamet, Zendaya, Anya Taylor-Joy and Jason Momoa on the end of an epic trilogy",
+      "link": "https://www.thehindu.com/entertainment/movies/dune-part-three-denis-villeneuve-frank-herbert-timothee-chalamet-paul-atreides-zendaya-anya-taylor-joy-jason-momoa-arrakis/article71795226.ece"
+    },
+    {
+      "title": "Nivetha Thomas interview: We need films like ‘35’ to stop being one-offs in Telugu cinema",
+      "link": "https://www.thehindu.com/entertainment/movies/nivetha-thomas-interview-we-need-films-like-35-to-stop-being-one-offs-in-telugu-cinema/article71786821.ece"
+    },
+    {
+      "title": "The New York Times acquires Letterboxd for $330 million in major expansion beyond news",
+      "link": "https://www.thehindu.com/entertainment/movies/the-new-york-times-acquires-letterboxd-for-330-million-in-major-expansion-beyond-news/article71790737.ece"
+    }
+  ]
+}
