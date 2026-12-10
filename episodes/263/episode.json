@@ -1,0 +1,58 @@
+{
+  "number": 263,
+  "format": "news",
+  "category": "tech",
+  "category_hi": "तकनीक और गैजेट्स",
+  "category_en": "Tech & Gadgets",
+  "title": "नई तकनीकी और गैजेट्स की ख़बरें",
+  "title_en": "New technology and gadgets news",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की तकनीक और गैजेट्स की ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's tech and gadgets news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "भारत में मोटोरोला ने सिग्नेचर सत्ताईस स्मार्टफोन पेश किया है। इसमें एजेंटिक एआई इंजन और बारह हज़ार निट डिस्प्ले है।",
+      "en": "Motorola has launched the Signature 27 smartphone in India. It features an agentic AI engine and a twelve thousand nit display.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "गूगल ने नैनो बनाना तीन इमेज मॉडल लॉन्च किया है। कंपनी का कहना है कि यह सबसे सटीक इमेज मॉडल है।",
+      "en": "Google has launched the Nano Banana 3 image model. The company says this is the most precise image model.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "अमेज़ॅन किंडल ईबुक रीडर में लेखकों के नोट्स मिलने वाले हैं। यह एक नया बीटा फीचर है जो पाठकों के लिए है।",
+      "en": "Amazon Kindle ebook readers are set to get author notes. This is a new beta feature for readers.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा तकनीक और गैजेट्स ख़बरों के लिए हमारे पेज को ज़रूर फॉलो करें। धन्यवाद।",
+      "en": "Be sure to follow our page for tomorrow's fresh tech and gadgets news. Thank you.",
+      "face": "love"
+    }
+  ],
+  "caption": "तकनीक और गैजेट्स ☕🤖\n\n☕ भारत में मोटोरोला सिग्नेचर सत्ताईस स्मार्टफोन लॉन्च हुआ।\n📱 गूगल ने नया नैनो बनाना तीन इमेज मॉडल पेश किया।\n📚 अमेज़ॅन किंडल ईबुक रीडर में लेखकों के नोट्स आएंगे।\n✨ रोज़ाना ऐसी ही ताज़ा ख़बरों के लिए हमें फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #technews #gadgets #तकनीक #smartphone",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Motorola launches Signature 27 with Snapdragon 8 Elite Extreme Gen 6 in India",
+      "link": "https://www.thehindu.com/sci-tech/technology/gadgets/motorola-launches-signature-27-with-snapdragon-8-elite-extreme-gen-6-in-india/article71794458.ece"
+    },
+    {
+      "title": "Google launches Nano Banana 3, touting “best and most precise” image model yet",
+      "link": "https://www.thehindu.com/sci-tech/technology/google-launches-nano-banana-3-touting-best-and-most-precise-image-model-yet/article71794406.ece"
+    },
+    {
+      "title": "Amazon Kindle ebook readers set to get behind-the-scenes notes from authors",
+      "link": "https://www.thehindu.com/sci-tech/technology/amazon-kindle-ebook-readers-set-to-get-behind-the-scenes-notes-from-authors/article71794195.ece"
+    }
+  ]
+}
