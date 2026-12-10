@@ -1,0 +1,58 @@
+{
+  "number": 262,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "आज के प्रमुख खेल समाचार",
+  "title_en": "Today's Top Sports News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट के खेल समाचार में आपका स्वागत है। आज की ताज़ा खेल ख़बरें सुनिए।",
+      "en": "Hello and welcome to Chai Bot's sports news. Listen to today's latest sports updates.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "विजय हज़ारे ट्रॉफी के लिए साई सुदर्शन को तमिलनाडु टीम का कप्तान बनाया गया है। इस दल में इंद्रजीत को जगह नहीं मिली है।",
+      "en": "Sai Sudharsan has been named captain of the Tamil Nadu team for the Vijay Hazare Trophy. Indrajith has not found a place in the squad.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "ऑस्ट्रेलिया के सलामी बल्लेबाज़ जेक फ़्रेज़र-मैकगर्क इंडियन प्रीमियर लीग में वापसी करने की उम्मीद कर रहे हैं। वे इस प्रतियोगिता के लिए उत्सुक हैं।",
+      "en": "Australian opener Jake Fraser-McGurk is eyeing a return to the Indian Premier League. He looks forward to the tournament.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "सलामी बल्लेबाज़ जायसवाल का मानना है कि बॉर्डर-गावस्कर ट्रॉफी में परिस्थितियों के अनुरूप ढलना बहुत महत्वपूर्ण होगा। वे कड़ा संघर्ष करने के लिए पूरी तरह तैयार हैं।",
+      "en": "Opener Jaiswal believes adapting to conditions will be crucial in the Border-Gavaskar Trophy. He is prepared to fight hard.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "खेल जगत की रोज़ाना ख़बरों के लिए हमारे साथ बने रहिए। धन्यवाद।",
+      "en": "Stay tuned with us for daily sports updates. Thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n🏏 विजय हज़ारे ट्रॉफी में साई सुदर्शन तमिलनाडु टीम की कप्तानी करेंगे।\n🏏 ऑस्ट्रेलियाई बल्लेबाज़ जेक फ़्रेज़र-मैकगर्क आईपीएल में वापसी पर नज़र बनाए हुए हैं।\n🏏 बल्लेबाज़ जायसवाल ने बॉर्डर-गावस्कर ट्रॉफी में परिस्थितियों के अनुसार ढलने को महत्वपूर्ण बताया।\nप्रतिदिन की प्रमुख खेल ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Sai Sudharsan to lead Tamil Nadu in Vijay Hazare Trophy; no place for Indrajith",
+      "link": "https://www.thehindu.com/sport/cricket/sai-sudharsan-to-lead-tamil-nadu-in-vijay-hazare-trophy-no-place-for-indrajith/article71797113.ece"
+    },
+    {
+      "title": "Australian opener Jake Fraser-McGurk eyes IPL return",
+      "link": "https://www.thehindu.com/sport/cricket/australian-opener-jake-fraser-mcgurk-eyes-ipl-return/article71795801.ece"
+    },
+    {
+      "title": "I want to enjoy myself, fight hard and find a way to come through: Jaiswal",
+      "link": "https://www.thehindu.com/sport/cricket/i-want-to-enjoy-myself-fight-hard-and-find-a-way-to-come-through-jaiswal/article71792121.ece"
+    }
+  ]
+}
