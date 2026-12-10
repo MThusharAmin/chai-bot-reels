@@ -1,0 +1,58 @@
+{
+  "number": 264,
+  "format": "news",
+  "category": "science",
+  "category_hi": "विज्ञान और अंतरिक्ष",
+  "category_en": "Science & Space",
+  "title": "आज की प्रमुख विज्ञान और अंतरिक्ष ख़बरें",
+  "title_en": "Today's Top Science and Space News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट के समाचारों में आपका स्वागत है। आइए जानते हैं आज की विज्ञान और अंतरिक्ष से जुड़ी बड़ी ख़बरें।",
+      "en": "Hello, welcome to Chai Bot's news. Let us explore today's top science and space stories.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "बेंगलुरु के एक नए उद्यम ने डीएनए और प्रोटीन डेटा को जोड़ने वाला एक विशाल डेटाबेस बनाया है। इससे प्लास्टिक नष्ट करने वाले एंजाइम और दवाएं तैयार करने में सहायता मिलेगी।",
+      "en": "A Bengaluru start-up has built a vast database linking DNA and protein data. This will aid in creating plastic-degrading enzymes and better medicines.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "वैज्ञानिकों के अनुसार सबसे घातक मलेरिया ने प्राचीन मानव आबादी की संरचना और उनके आवागमन को गहरे स्तर पर प्रभावित किया था। इसका असर सिर्फ स्वास्थ्य तक सीमित नहीं था।",
+      "en": "According to scientists, the deadliest form of malaria profoundly influenced ancient human population structure and movement, not just health.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "स्पेस-एक्स के दस लाख उपग्रहों वाले स्टारमाइंड समूह का विरोध बढ़ रहा है। अंतरराष्ट्रीय खगोलीय संघ ने चेतावनी दी है कि यह दुनिया भर की खगोलीय वेधशालाओं को प्रभावित कर सकता है।",
+      "en": "Opposition is growing against SpaceX's one-million-satellite Starmind constellation. The International Astronomical Union warned it could impact astronomical facilities worldwide.",
+      "face": "shocked"
+    },
+    {
+      "who": "bot",
+      "text": "ऐसी ही ताज़ा जानकारियों के लिए हमसे जुड़े रहिए। कल फिर मिलेंगे, धन्यवाद।",
+      "en": "Stay tuned for more updates like this. See you tomorrow, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "विज्ञान और अंतरिक्ष ☕🤖\n\n🔬 बेंगलुरु के एक नए उद्यम ने डीएनए और प्रोटीन का विशाल डेटाबेस तैयार किया है, जो दवाओं और एंजाइम निर्माण में सहायक होगा।\n🦟 एक अध्ययन के अनुसार घातक मलेरिया ने प्राचीन मानव आबादी की संरचना और आवाजाही को भी प्रभावित किया था।\n🛰️ अंतरराष्ट्रीय खगोलीय संघ ने स्पेस-एक्स के स्टारमाइंड उपग्रहों से खगोलीय सुविधाओं को नुकसान की चेतावनी दी है।\nरोज़ाना विज्ञान की ताज़ा ख़बरों के लिए हमें फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sciencenews #space #विज्ञान #isro",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Bengaluru start-up builds vast database linking DNA and protein data, open-sources key protein catalogues",
+      "link": "https://www.thehindu.com/news/cities/bangalore/bengaluru-start-up-builds-vast-database-linking-dna-and-protein-data-open-sources-key-protein-catalogues/article71799914.ece"
+    },
+    {
+      "title": "Malaria changed us more profoundly than we thought: impact of malaria on early human populations",
+      "link": "https://www.thehindu.com/sci-tech/science/malaria-changed-us-more-profoundly-than-we-thought-impact-of-malaria-on-early-human-populations/article71798538.ece"
+    },
+    {
+      "title": "Resistance mounts to SpaceX Starmind megaconstellation of 1M satellites",
+      "link": "https://www.thehindu.com/sci-tech/science/resistance-mounts-to-spacex-starmind-megaconstellation-of-1m-satellites/article71798431.ece"
+    }
+  ]
+}
