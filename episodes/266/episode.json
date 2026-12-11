@@ -1,0 +1,58 @@
+{
+  "number": 266,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "आज की बड़ी मनोरंजन ख़बरें",
+  "title_en": "Today's Top Entertainment News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज के मनोरंजन बुलेटिन पर नज़र डालते हैं।",
+      "en": "Hello, welcome to Chai Bot news. Let us take a look at today's entertainment bulletin.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "फ़िल्म 'स्पेस बॉल्स: द न्यू वन' का टीज़र जारी हो गया है। चालीस साल बाद मेल ब्रूक्स और रिक मोरैनिस 'ड्यून' और 'अवतार' की पैरोडी के साथ लौटे हैं।",
+      "en": "The teaser for the film 'Spaceballs: The New One' has been released. Forty years later, Mel Brooks and Rick Moranis have returned with a parody of 'Dune' and 'Avatar'.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "राजकुमार राव और कीर्ति सुरेश की फ़िल्म 'रफ़्तार' की नई रिलीज़ तारीख़ तय की गई है। यह फ़िल्म पहले सोलह अक्टूबर को रिलीज़ होने वाली थी।",
+      "en": "A new release date has been set for Rajkummar Rao and Keerthy Suresh's film 'Raftaar'. The film was previously scheduled for release on October sixteenth.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "सन दो हज़ार छब्बीस में हॉलीवुड ने बॉक्स ऑफ़िस पर ज़ोरदार वापसी की है। इसमें यूट्यूब से आई नई प्रतिभाओं और कलात्मक जोखिमों का बड़ा योगदान रहा है।",
+      "en": "Hollywood made a strong box-office rebound in the year two thousand twenty-six. New talent from YouTube and artistic risk-taking contributed significantly to this.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "मनोरंजन जगत की ताज़ा ख़बरों के लिए हमारे साथ जुड़े रहिए। कल फिर मिलेंगे, धन्यवाद।",
+      "en": "Stay connected with us for the latest entertainment news. See you tomorrow, thank you.",
+      "face": "love"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 'स्पेस बॉल्स: द न्यू वन' के टीज़र में मेल ब्रूक्स और रिक मोरैनिस की वापसी हुई है।\n📅 राजकुमार राव और कीर्ति सुरेश की फ़िल्म 'रफ़्तार' की रिलीज़ तारीख़ में बदलाव किया गया है।\n🍿 हॉलीवुड ने वर्ष दो हज़ार छब्बीस में बॉक्स ऑफ़िस पर ज़ोरदार वापसी दर्ज की है।\nरोज़ाना ताज़ा ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "‘Spaceballs: The New One’ teaser: Mel Brooks and Rick Moranis return to parody ‘Dune’ and ‘Avatar’ in hilarious sequel",
+      "link": "https://www.thehindu.com/entertainment/movies/spaceballs-the-new-one-teaser-mel-brooks-and-rick-moranis-return-to-parody-dune-and-avatar-in-hilarious-sequel/article71799504.ece"
+    },
+    {
+      "title": "‘Raftaar’: Rajkummar Rao-Keerthy Suresh starrer gets new release date",
+      "link": "https://www.thehindu.com/entertainment/movies/raftaar-rajkummar-rao-keerthy-suresh-starrer-gets-new-release-date/article71798428.ece"
+    },
+    {
+      "title": "Column | How Hollywood got its mojo back in 2026",
+      "link": "https://www.thehindu.com/entertainment/how-hollywood-got-its-mojo-back-in-2026/article71790788.ece"
+    }
+  ]
+}
