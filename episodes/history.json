@@ -2802,5 +2802,16 @@
       "https://www.thehindu.com/sport/cricket/shahbaz-ahmed-to-lead-bengal-in-vijay-hazare-trophy/article71798903.ece",
       "https://www.thehindu.com/data/champions-in-blue-strangers-in-white-womens-cricket-at-50/article71801133.ece"
     ]
+  },
+  {
+    "number": 268,
+    "format": "news",
+    "category": "tech",
+    "title": "आज के प्रमुख तकनीक समाचार",
+    "links": [
+      "https://www.thehindu.com/sci-tech/technology/microsoft-issues-emergency-fix-for-critical-flaw-under-active-attack/article71802617.ece",
+      "https://www.thehindu.com/news/international/time-names-anthropic-ceo-dario-amodei-as-person-of-the-year/article71801291.ece",
+      "https://www.thehindu.com/news/international/nvidia-boss-jensen-huang-agrees-to-1-salary-forfeits-189-million-in-stock/article71798143.ece"
+    ]
   }
 ]
