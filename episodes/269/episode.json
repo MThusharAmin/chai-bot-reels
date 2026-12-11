@@ -1,0 +1,58 @@
+{
+  "number": 269,
+  "format": "news",
+  "category": "science",
+  "category_hi": "विज्ञान और अंतरिक्ष",
+  "category_en": "Science & Space",
+  "title": "विज्ञान और अंतरिक्ष की प्रमुख ख़बरें",
+  "title_en": "Major Science and Space Updates",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की चौपाल पर आपका स्वागत है। आज विज्ञान और अंतरिक्ष से जुड़ी प्रमुख ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot's stall. Listen to today's top science and space stories.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "जेमिनीड उल्कापात तेरह और चौदह दिसंबर को अपने चरम पर होगा। विशाखापट्टनम के पास इस आकाशीय दृश्य को देखने के लिए रात्रि शिविर आयोजित किए जा रहे हैं।",
+      "en": "The Geminid meteor shower will peak on December 13 and 14. Overnight camping trips are being organized near Visakhapatnam to watch this celestial spectacle.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "ग्यारह दिसंबर सन उन्नीस सौ बहत्तर को अपोलो सत्रह टॉरस-लिट्रो घाटी में उतरा था। यह अपोलो कार्यक्रम का अंतिम मानवयुक्त चंद्र अभियान था।",
+      "en": "On December 11, 1972, Apollo 17 landed in the Taurus-Littrow valley. This marked the final crewed lunar landing of the Apollo programme.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "हिम तेंदुए के संरक्षण के प्रयासों को लेकर भारत नेपाल से सीख ले सकता है। विज्ञान पर आधारित एक नए लेख में इस विषय पर चर्चा की गई है।",
+      "en": "India can learn from Nepal regarding snow leopard conservation efforts. This topic has been highlighted in a new science-based feature.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "देश और दुनिया की ऐसी ही रोचक ख़बरें सुनने के लिए हमसे जुड़े रहिए। आपका दिन शुभ हो, धन्यवाद।",
+      "en": "Stay tuned with us to hear more such interesting news from around the world. Have a great day, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "विज्ञान और अंतरिक्ष ☕🤖\n\n🌠 तेरह और चौदह दिसंबर को दिखेगा जेमिनीड उल्कापात का अद्भुत नज़ारा।\n🌕 ग्यारह दिसंबर सन उन्नीस सौ बहत्तर को अपोलो सत्रह का ऐतिहासिक चंद्र अभियान पूरा हुआ था।\n🐾 हिम तेंदुए के संरक्षण को लेकर भारत और नेपाल के प्रयासों पर महत्वपूर्ण विश्लेषण।\n\nप्रतिदिन ताज़ा और प्रामाणिक ख़बरें सुनने के लिए हमें अवश्य फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sciencenews #space #विज्ञान #isro",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Geminid meteor shower: Best camping and stargazing spots near Visakhapatnam",
+      "link": "https://www.thehindu.com/life-and-style/travel/geminid-meteor-shower-best-camping-and-stargazing-spots-near-visakhapatnam/article71798332.ece"
+    },
+    {
+      "title": "Daily Quiz: On Apollo 17 mission",
+      "link": "https://www.thehindu.com/sci-tech/science/daily-quiz-on-apollo-17-mission/article71802884.ece"
+    },
+    {
+      "title": "What India can learn from Nepal about snow leopard conservation",
+      "link": "https://www.thehindu.com/sci-tech/science/science-newsletter-what-india-can-learn-from-nepal-about-snow-leopard-conservation/article71790694.ece"
+    }
+  ]
+}
