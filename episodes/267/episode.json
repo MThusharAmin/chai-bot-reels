@@ -1,0 +1,58 @@
+{
+  "number": 267,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "आज के मुख्य खेल समाचार",
+  "title_en": "Today's Top Sports News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट के खेल बुलेटिन में आप सभी का स्वागत है। आइए आज की बड़ी खेल ख़बरें सुनते हैं।",
+      "en": "Hello, welcome to Chai Bot's sports bulletin. Let us hear today's top sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "श्रीलंका के खिलाफ आगामी घरेलू एकदिवसीय श्रृंखला के लिए रवींद्र जडेजा को चुना गया है। तीन मैचों की इस श्रृंखला में उन्होंने अक्षर पटेल का स्थान लिया है।",
+      "en": "Ravindra Jadeja has been selected for the upcoming home ODI series against Sri Lanka. He has taken the place of Axar Patel in this three-match series.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "विजय हजारे ट्रॉफी प्रतियोगिता में बंगाल की कप्तानी शाहबाज़ अहमद संभालेंगे। उनकी अनुपस्थिति के दौरान मोहम्मद शमी इस टीम का नेतृत्व करेंगे।",
+      "en": "Shahbaz Ahmed will lead Bengal in the Vijay Hazare Trophy tournament. In his absence, Mohammed Shami will captain the team.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "भारतीय महिला क्रिकेट टीम के पहले टेस्ट मैच को पचास वर्ष पूरे हो चुके हैं। एकदिवसीय विश्व चैंपियन बनने के बाद अब उनकी नज़र टेस्ट क्रिकेट पर है।",
+      "en": "Fifty years have passed since the Indian women's cricket team played their first Test match. After becoming ODI world champions, their focus is now on Test cricket.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "खेल जगत की अन्य ख़बरों के लिए कल फिर मिलते हैं, धन्यवाद।",
+      "en": "See you again tomorrow for more sports news, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n🏏 श्रीलंका के खिलाफ एकदिवसीय श्रृंखला के लिए रवींद्र जडेजा भारतीय टीम में शामिल।\n🏆 विजय हजारे ट्रॉफी में शाहबाज़ अहमद और मोहम्मद शमी बंगाल की कमान संभालेंगे।\n🇮🇳 भारतीय महिला क्रिकेट टीम ने पहले टेस्ट मैच के पचास वर्ष पूरे किए।\nरोज़ाना ताज़ा खेल समाचारों के लिए हमें फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "IND vs SL: Jadeja in focus in bid to nail down ODI World Cup spot",
+      "link": "https://www.thehindu.com/sport/cricket/ind-vs-sl-jadeja-in-focus-in-bid-to-nail-down-odi-world-cup-spot/article71798977.ece"
+    },
+    {
+      "title": "Shahbaz Ahmed to lead Bengal in Vijay Hazare Trophy",
+      "link": "https://www.thehindu.com/sport/cricket/shahbaz-ahmed-to-lead-bengal-in-vijay-hazare-trophy/article71798903.ece"
+    },
+    {
+      "title": "Champions in blue, strangers in white: women’s cricket at 50",
+      "link": "https://www.thehindu.com/data/champions-in-blue-strangers-in-white-womens-cricket-at-50/article71801133.ece"
+    }
+  ]
+}
