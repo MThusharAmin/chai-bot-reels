@@ -1,0 +1,58 @@
+{
+  "number": 265,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "खानपान, संगीत और कला की अनोखी ख़बरें",
+  "title_en": "Unique News on Food, Music and Art",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की अच्छी और अनोखी ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot's news. Listen to today's good and unusual stories.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "दिल्ली के एक वैज्ञानिक कंप्यूटर तकनीक और कृत्रिम बुद्धिमत्ता की मदद से भारतीय खानपान और सेहतमंद व्यंजनों को नया रूप दे रहे हैं।",
+      "en": "A scientist in Delhi is using computer technology and artificial intelligence to reimagine Indian cuisine and healthy recipes.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "चेन्नई में संगीत का एक अनोखा कार्यक्रम आयोजित हुआ, जहाँ दर्शकों ने आँखों पर पट्टी बाँधकर पियानो वादन का आनंद लिया।",
+      "en": "A unique music event was organized in Chennai, where the audience enjoyed a piano performance while blindfolded.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "गोवा में साठ स्थानीय शिल्पकारों के हुनर को मिलाकर बीस फुट ऊँचा एक पारंपरिक क्रिसमस क्रॉस तैयार किया गया है।",
+      "en": "In Goa, a twenty-foot traditional Christmas cross has been created showcasing the skills of sixty local artisans.",
+      "face": "love"
+    },
+    {
+      "who": "bot",
+      "text": "ऐसी ही सकारात्मक और रोचक जानकारियों के लिए हमारे साथ जुड़े रहिए, धन्यवाद।",
+      "en": "Stay connected with us for more such positive and interesting updates, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n🍲 दिल्ली के वैज्ञानिक ने एआई तकनीक से भारतीय व्यंजनों को नया रूप देने की पहल की।\n🎹 चेन्नई में दर्शकों ने आँखों पर पट्टी बाँधकर पियानो संगीत का अनूठा अनुभव लिया।\n🎄 गोवा में साठ स्थानीय शिल्पकारों ने मिलकर बीस फुट ऊँचा भव्य क्रिसमस क्रॉस बनाया।\nऐसी ही रोचक और सकारात्मक ख़बरों के लिए रोज़ाना हमसे जुड़ें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Decoding the kitchen with data: How an IIIT-Delhi scientist is teaching AI to decode Indian flavours and invent healthier recipes",
+      "link": "https://www.thehindu.com/life-and-style/decoding-the-kitchen-with-data-how-an-iiit-delhi-scientist-is-teaching-ai-to-decode-indian-flavours-and-invent-healthier-recipes/article71794163.ece"
+    },
+    {
+      "title": "Ears Wide Open: A blindfolded piano concert in Chennai",
+      "link": "https://www.thehindu.com/news/cities/chennai/ears-wide-open-a-blindfolded-piano-concert-in-chennai/article71790491.ece"
+    },
+    {
+      "title": "Goa's 20-foot woven Christmas Cross celebrates 45 traditional crafts and 60 artisans",
+      "link": "https://www.thehindu.com/news/national/goa/goas-20-foot-woven-christmas-cross-celebrates-45-traditional-crafts-and-60-artisans/article71790339.ece"
+    }
+  ]
+}
