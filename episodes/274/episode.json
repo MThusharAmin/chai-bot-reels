@@ -1,0 +1,58 @@
+{
+  "number": 274,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "आज की अच्छी और अनोखी ख़बरें",
+  "title_en": "Today's Good and Unusual News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट के समाचार बुलेटिन में आपका स्वागत है। आज की अच्छी और अनोखी ख़बरें सुनिए।",
+      "en": "Hello and welcome to Chai Bot's news bulletin. Listen to today's good and unusual news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "वर्ष दो हज़ार छब्बीस में कुर्सियाँ कला संग्रह का हिस्सा बन रही हैं। ठुकराल और टागरा तथा अकु जेलियांग के बनाए डिज़ाइन अंतरराष्ट्रीय कला प्रदर्शनियों में शामिल हुए हैं।",
+      "en": "In 2026, chairs are becoming collectible art items. Designs by Thukral & Tagra and Aku Zeliang have reached international art exhibitions.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "दक्षिण भारत में चेन्नई और कोझिकोड के दो संगीत केंद्रों में वास्तुकला को ध्वनि के अनुसार ढाला गया है। यहाँ सुनने और सीखने के स्थानों को विशेष रूप दिया गया है।",
+      "en": "In South India, two music centres in Chennai and Kozhikode have shaped architecture around sound. Spaces for listening and learning have been specially crafted here.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "पैंटोन ने वर्ष दो हज़ार सत्ताईस के लिए एक्वा स्प्लैश यानी फ़िरोज़ी को मुख्य रंग घोषित किया है। यह रंग पुरानी यादों और तकनीकी बदलावों को दर्शाता है।",
+      "en": "Pantone has announced Aqua Splash, or turquoise, as the Colour of the Year for 2027. This colour reflects nostalgia and technological changes.",
+      "face": "love"
+    },
+    {
+      "who": "bot",
+      "text": "ताज़ा और दिलचस्प जानकारियों के लिए हमसे जुड़े रहें, धन्यवाद।",
+      "en": "Stay connected with us for fresh and interesting updates, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n🎨 भारतीय कलाकारों द्वारा बनाई गई अनूठी कुर्सियाँ अंतरराष्ट्रीय कला प्रदर्शनियों का हिस्सा बनीं।\n🏛️ चेन्नई और कोझिकोड के दो संगीत केंद्रों में ध्वनि के आधार पर तैयार की गई विशेष वास्तुकला।\n✨ पैंटोन ने वर्ष दो हज़ार सत्ताईस के लिए फ़िरोज़ी रंग को 'कलर ऑफ़ द ईयर' चुना।\nहर दिन ऐसी ही रोचक और सकारात्मक ख़बरों के लिए हमें फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "How the chair stole the spotlight in 2026",
+      "link": "https://www.thehindu.com/life-and-style/best-50-indian-chairs-kursi-collectible-2026-special-the-chairs-between-us/article71791343.ece"
+    },
+    {
+      "title": "How sound shapes architecture: Two music centres in South India",
+      "link": "https://www.thehindu.com/life-and-style/homes-and-gardens/how-sound-shapes-architecture-two-music-centres-in-south-india/article71745837.ece"
+    },
+    {
+      "title": "Pantone’s Colour Of The Year 2027: Firozi, or the future according to Pantone",
+      "link": "https://www.thehindu.com/life-and-style/pantones-colour-of-the-year-2027-firozi-or-the-future-according-to-pantone/article71779923.ece"
+    }
+  ]
+}
