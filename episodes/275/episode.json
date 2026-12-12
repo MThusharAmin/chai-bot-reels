@@ -1,0 +1,58 @@
+{
+  "number": 275,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "आज के मुख्य मनोरंजन समाचार",
+  "title_en": "Today's Top Entertainment News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़ास ख़बरों में आपका स्वागत है। आइए, आज के प्रमुख मनोरंजन समाचार सुनते हैं।",
+      "en": "Hello, welcome to Chai Bot's news bulletin. Let us hear today's top entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "गेम ऑफ थ्रोन्स की प्रीक्वल श्रृंखला ए नाइट ऑफ द सेवन किंगडम्स का टीज़र जारी कर दिया गया है। इसके साथ ही दूसरे सीज़न के प्रदर्शन की तारीख भी तय हो गई है।",
+      "en": "The teaser for the second season of the Game of Thrones prequel series A Knight of the Seven Kingdoms has been released. Along with this, the release date has also been set.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कोलकाता अंतरराष्ट्रीय फ़िल्म महोत्सव सोलह से तेईस दिसंबर तक आयोजित किया जा रहा है। इस आठ दिवसीय समारोह में पुरानी कालजयी फ़िल्मों के साथ वैश्विक सिनेमा भी दिखाया जाएगा।",
+      "en": "The Kolkata International Film Festival is being held from December sixteenth to twenty-third. In this eight-day event, world cinema will be showcased alongside restored classics.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "अभिनेता रजनीकांत के छिहत्तरवें जन्मदिन के अवसर पर उनकी कुछ पुरानी लोकप्रिय फ़िल्में दोबारा सिनेमाघरों में लौट रही हैं। इसे लेकर उनके प्रशंसकों में भारी उत्साह देखा जा रहा है।",
+      "en": "On the occasion of actor Rajinikanth's seventy-sixth birthday, a few of his popular classic films are returning to theatres. Immense excitement is being witnessed among his fans.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "सिनेमा और कला जगत की ताज़ा जानकारियों के लिए हमसे जुड़े रहिए। कल फिर मिलेंगे, धन्यवाद।",
+      "en": "Stay tuned for the latest updates from cinema and the arts. See you tomorrow, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 'ए नाइट ऑफ द सेवन किंगडम्स' के दूसरे सीज़न का टीज़र और प्रदर्शन तिथि घोषित।\n📽️ कोलकाता अंतरराष्ट्रीय फ़िल्म महोत्सव सोलह से तेईस दिसंबर तक आयोजित होगा।\n🌟 अभिनेता रजनीकांत के छिहत्तरवें जन्मदिन पर उनकी प्रसिद्ध फ़िल्में दोबारा प्रदर्शित होंगी।\nप्रतिदिन की ताज़ा ख़बरों के लिए हमारे पेज को ज़रूर फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "‘A Knight Of The Seven Kingdoms’ season 2: ‘Game of Thrones’ prequel sets release date; teaser unveiled",
+      "link": "https://www.thehindu.com/entertainment/movies/a-knight-of-the-seven-kingdoms-season-2-game-of-thrones-prequel-sets-release-date-teaser-unveiled/article71807670.ece"
+    },
+    {
+      "title": "From Farhadi to Ray, Kolkata International Film Festival (KIFF) 2026 brings a world of cinema to Kolkata",
+      "link": "https://www.thehindu.com/entertainment/movies/from-farhadi-to-ray-kolkata-international-film-festival-kiff-2026-brings-a-world-of-cinema-to-kolkata/article71802729.ece"
+    },
+    {
+      "title": "Rajinikanth at 76: It’s time to get Rajini-fied",
+      "link": "https://www.thehindu.com/entertainment/movies/rajinikanth-birthday-coolie-thalaivar-jailer-2/article69931726.ece"
+    }
+  ]
+}
