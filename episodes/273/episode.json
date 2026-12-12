@@ -1,0 +1,58 @@
+{
+  "number": 273,
+  "format": "news",
+  "category": "tech",
+  "category_hi": "तकनीक और गैजेट्स",
+  "category_en": "Tech & Gadgets",
+  "title": "आज के मुख्य तकनीकी समाचार",
+  "title_en": "Today's Top Tech News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की चौपाल में आपका स्वागत है। आइए सुनते हैं आज की तकनीक से जुड़ी मुख्य ख़बरें।",
+      "en": "Hello, welcome to Chai Bot's stall. Let us hear today's top technology news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "गूगल ने एंड्रॉइड ऑपरेटिंग सिस्टम के लिए एक नया अपडेट तैयार किया है। इसके माध्यम से स्मार्टफोन अधिक तेज़ी से काम करेंगे और उपयोगकर्ताओं का डेटा भी सुरक्षित रहेगा।",
+      "en": "Google has developed a new update for the Android operating system. Through this, smartphones will run faster and user data will remain secure.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "स्मार्टफोन निर्माता रियलमी ने स्पष्ट किया है कि भारत में उसके साझेदारों के साथ संबंध पहले जैसे बने रहेंगे। कंपनी ने ब्रांड के विकास में उनके योगदान की सराहना की है।",
+      "en": "Smartphone maker Realme clarified that its relationships with partners in India will remain unchanged. The company appreciated their contribution to the brand's growth.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "एनवीडिया के प्रमुख जेन्सन हुआंग ने कृत्रिम बुद्धिमत्ता चिप्स के लिए नई निगरानी प्रणाली की घोषणा की है। इसके तहत उपकरणों के स्थान की जांच और उपयोगकर्ताओं की पहचान की जाएगी।",
+      "en": "Nvidia chief Jensen Huang announced a new monitoring system for AI chips. Under this, equipment locations will be inspected and users will be identified.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "तकनीक जगत की ताज़ा जानकारी के लिए हमारे साथ जुड़े रहिए। कल फिर मिलेंगे, धन्यवाद।",
+      "en": "Stay connected with us for the latest tech updates. See you tomorrow, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "तकनीक और गैजेट्स ☕🤖\n\n📱 गूगल के नए एंड्रॉइड अपडेट से स्मार्टफोन अधिक तेज़ और सुरक्षित बनेंगे।\n🤝 रियलमी ने भारत में अपने चैनल साझेदारों के साथ मजबूत रिश्ते बनाए रखने की पुष्टि की।\n💻 एनवीडिया ने कृत्रिम बुद्धिमत्ता चिप्स की बिक्री की निगरानी के लिए नए नियमों की घोषणा की।\nदैनिक तकनीकी ख़बरों के लिए हमें फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #technews #gadgets #तकनीक #smartphone",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "How Android’s newest OS update can change your smartphone",
+      "link": "https://www.thehindu.com/sci-tech/technology/how-androids-newest-os-update-can-change-your-smartphone/article71803103.ece"
+    },
+    {
+      "title": "Why Realme is making its Indian distribution partners anxious",
+      "link": "https://www.thehindu.com/sci-tech/technology/why-realme-is-making-its-indian-distribution-partners-anxious/article71807054.ece"
+    },
+    {
+      "title": "Nvidia boss pledges overhaul of AI chip sales to stop China diversion",
+      "link": "https://www.thehindu.com/news/international/nvidia-boss-pledges-overhaul-of-ai-chip-sales-to-stop-china-diversion/article71802540.ece"
+    }
+  ]
+}
