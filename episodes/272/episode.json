@@ -1,0 +1,58 @@
+{
+  "number": 272,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "आज की प्रमुख खेल खबरें",
+  "title_en": "Today's Top Sports News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की खबरों में आपका स्वागत है। आज के खेल समाचार सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "श्रीलंका के खिलाफ एकदिवसीय श्रृंखला के लिए जसप्रीत बुमराह की भारतीय टीम में वापसी हुई है। इस श्रृंखला में मोहम्मद सिराज और कुलदीप यादव अपनी लय हासिल करने का प्रयास करेंगे।",
+      "en": "Jasprit Bumrah returns to the Indian team for the ODI series against Sri Lanka. Mohammed Siraj and Kuldeep Yadav will look to find their rhythm in this series.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "ऑस्ट्रेलियाई क्रिकेटर मिचेल मार्श ने बिग बैश लीग के पहले विदेशी मुकाबले पर बातचीत की है। वह पर्थ स्कॉर्चर्स टीम की ओर से चेन्नई के चेपॉक मैदान पर यह मुकाबला खेलेंगे।",
+      "en": "Australian cricketer Mitchell Marsh discussed Big Bash League's first overseas fixture. He will play this match for Perth Scorchers at the Chepauk ground in Chennai.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "दक्षिण अफ्रीका के छब्बीस वर्षीय ऑलराउंडर मार्को यानसेन ने इंडियन प्रीमियर लीग से संन्यास लेने की घोषणा की है। उन्होंने मानसिक स्वास्थ्य और अंतरराष्ट्रीय क्रिकेट को प्राथमिकता देते हुए यह कदम उठाया।",
+      "en": "South African twenty-six-year-old all-rounder Marco Jansen has announced his retirement from the Indian Premier League. He made this move prioritizing mental health and international cricket.",
+      "face": "shocked"
+    },
+    {
+      "who": "bot",
+      "text": "खेल जगत की ताजा जानकारियों के लिए हमारे साथ जुड़े रहिए। कल फिर मिलेंगे, धन्यवाद।",
+      "en": "Stay connected with us for the latest sports updates. See you tomorrow, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n🏏 श्रीलंका के खिलाफ एकदिवसीय श्रृंखला में जसप्रीत बुमराह की वापसी।\n🏟️ बिग बैश लीग में मिचेल मार्श चेपॉक में खेलेंगे पहला विदेशी मुकाबला।\n⚡ दक्षिण अफ्रीका के मार्को यानसेन ने आईपीएल से लिया संन्यास।\nरोजाना ताजा खबरों के लिए हमें फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Men In Blue look to solve their World Cup puzzle",
+      "link": "https://www.thehindu.com/sport/cricket/men-in-blue-look-to-solve-their-world-cup-puzzle/article71801312.ece"
+    },
+    {
+      "title": "Big Bash League in Chennai: Mitchell Marsh on BBL’s historic Chepauk debut",
+      "link": "https://www.thehindu.com/sport/cricket/big-bash-league-in-chennai-mitchell-marsh-on-bbls-historic-chepauk-debut/article71802816.ece"
+    },
+    {
+      "title": "Bucking the trend: examining Marco Jansen’s IPL retirement",
+      "link": "https://www.thehindu.com/sport/cricket/bucking-the-trend-examining-marco-jansens-ipl-retirement/article71804148.ece"
+    }
+  ]
+}
