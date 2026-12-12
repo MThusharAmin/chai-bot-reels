@@ -1,0 +1,58 @@
+{
+  "number": 271,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "मनोरंजन जगत की ताज़ा बड़ी ख़बरें",
+  "title_en": "Latest Big News From Entertainment World",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट के समाचार बुलेटिन में आपका स्वागत है। आज की मनोरंजन ख़बरें सुनिए।",
+      "en": "Hello and welcome to Chai Bot's news bulletin. Listen to today's entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "फ़िल्म हाउ टू ट्रेन योर ड्रैगन दो का पहला ट्रेलर जारी कर दिया गया है। इसमें केट ब्लैंचेट हिकप की माँ वाल्का के किरदार में नज़र आएंगी।",
+      "en": "The first trailer for the film How to Train Your Dragon 2 has been released. Cate Blanchett will appear as Hiccup's mother, Valka.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "फ़िल्म सोनिक द हेजहॉग चार का भी पहला ट्रेलर सामने आया है। इस समय यात्रा की कहानी में अभिनेत्री क्रिस्टन बेल एमी रोज़ के रूप में जुड़ी हैं।",
+      "en": "The first trailer for Sonic the Hedgehog 4 has also arrived. Actress Kristen Bell joins this time-travel story as Amy Rose.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "अभिनेता रजनीकांत के छिहत्तरवें जन्मदिन के अवसर पर उनकी पुरानी फ़िल्में फिर से रिलीज़ की जा रही हैं। यह उनके वार्षिक जन्मदिन उत्सव का एक अभिन्न अंग बन चुका है।",
+      "en": "On superstar Rajinikanth's seventy-sixth birthday, his classic films are being re-released. This has become an integral part of his annual birthday celebrations.",
+      "face": "love"
+    },
+    {
+      "who": "bot",
+      "text": "देश और दुनिया की ताज़ा ख़बरों के लिए हमारे साथ बने रहें। कल फिर मिलेंगे, धन्यवाद।",
+      "en": "Stay tuned with us for the latest news from around the world. See you tomorrow, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 'हाउ टू ट्रेन योर ड्रैगन दो' का पहला ट्रेलर जारी हुआ, जिसमें केट ब्लैंचेट वाल्का के रूप में नज़र आएंगी।\n🦔 'सोनिक द हेजहॉग चार' के नए ट्रेलर में अभिनेत्री क्रिस्टन बेल एमी रोज़ के रूप में शामिल हुई हैं।\n🌟 सुपरस्टार रजनीकांत के छिहत्तरवें जन्मदिन पर उनकी पुरानी फ़िल्में पुनः रिलीज़ की जा रही हैं।\nदैनिक समाचारों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "‘How to Train Your Dragon 2’ trailer: Cate Blanchett returns as Hiccup’s mother Valka in live-action sequel",
+      "link": "https://www.thehindu.com/entertainment/movies/how-to-train-your-dragon-2-trailer-cate-blanchett-returns-as-hiccups-mother-valka-in-live-action-sequel/article71805392.ece"
+    },
+    {
+      "title": "‘Sonic the Hedgehog 4’ trailer: Kristen Bell’s Amy Rose joins Sonic and Shadow to battle Metal Sonic in time-travel adventure",
+      "link": "https://www.thehindu.com/entertainment/movies/sonic-the-hedgehog-4-trailer-kristen-bells-amy-rose-joins-sonic-and-shadow-to-battle-metal-sonic-in-time-travel-adventure/article71805316.ece"
+    },
+    {
+      "title": "Rajinikanth turns 76: Rajini re-releases to watch on superstar’s birthday",
+      "link": "https://www.thehindu.com/entertainment/movies/superstar-rajinikanth-birthday-rajini-rereleases-sivaji-the-boss-thalapathi-murattu-kaalai/article71803468.ece"
+    }
+  ]
+}
