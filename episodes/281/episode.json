@@ -1,0 +1,58 @@
+{
+  "number": 281,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "आज की अच्छी और अनोखी ख़बरें",
+  "title_en": "Today's Good and Unusual News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की चौपाल पर आपका स्वागत है। आज की अच्छी और अनोखी ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot's stall. Listen to today's good and unusual news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "बेंगलुरु में पहले बेंगलुरु जात्रे का समापन हो गया है। इस आयोजन में पुरानी कारों की रैली और संगीतमय कार्यक्रम शामिल थे।",
+      "en": "The first Bengaluru Jatre has concluded in Bengaluru. The event featured a vintage car rally and a musical extravaganza.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "नारद गान सभा ने गायिका सुधा रघुनाथन को नादब्रह्मम की उपाधि प्रदान की है। यह सम्मान सभा द्वारा गायिका को दिया गया है।",
+      "en": "Narada Gana Sabha has conferred the Nadhabrahmam title on vocalist Sudha Ragunathan. This honour was bestowed upon the singer by the Sabha.",
+      "face": "love"
+    },
+    {
+      "who": "bot",
+      "text": "मेट्रो रेल स्टेशन को गिंडी उपनगरीय ट्रेन स्टेशन से जोड़ने वाला पैदल पारगामी पुल जल्द खोला जाएगा। यह पुल दोनों प्रमुख स्टेशनों को आपस में जोड़ेगा।",
+      "en": "A foot over bridge linking the Metro Rail station with the Guindy suburban train station will be opened soon. This bridge will connect both stations.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "आज के लिए बस इतना ही, रोज़ाना ऐसी ही ख़बरों के लिए हमसे जुड़े रहिए।",
+      "en": "That is all for today, stay tuned with us for daily news.",
+      "face": "happy"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n🎉 पहले बेंगलुरु जात्रे का पुरानी कारों की रैली और संगीत कार्यक्रम के साथ समापन हुआ।\n🎶 नारद गान सभा ने गायिका सुधा रघुनाथन को नादब्रह्मम उपाधि से सम्मानित किया।\n🌉 गिंडी उपनगरीय स्टेशन और मेट्रो रेल स्टेशन को जोड़ने वाला पैदल पुल जल्द खुलेगा।\n\nप्रतिदिन की ताज़ा ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "First Bengaluru Jatre concludes with vintage car rally, musical extravaganza",
+      "link": "https://www.thehindu.com/news/national/karnataka/first-bengaluru-jatre-concludes-with-musical-extravaganza/article71811558.ece"
+    },
+    {
+      "title": "Narada Gana Sabha confers ‘Nadhabrahmam’ title on vocalist Sudha Ragunathan",
+      "link": "https://www.thehindu.com/news/cities/chennai/narada-gana-sabha-confers-nadhabrahmam-title-on-vocalist-sudha-ragunathan/article71811387.ece"
+    },
+    {
+      "title": "Foot over bridge linking Metro Rail station with Guindy suburban train station to be opened soon",
+      "link": "https://www.thehindu.com/news/cities/chennai/foot-over-bridge-linking-metro-rail-station-with-guindy-suburban-train-station-to-be-opened-soon/article71811074.ece"
+    }
+  ]
+}
