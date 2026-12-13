@@ -1,0 +1,58 @@
+{
+  "number": 278,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "आज के मुख्य मनोरंजन समाचार",
+  "title_en": "Today's Top Entertainment News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट के मंच पर आपका स्वागत है। आज के ताज़ा मनोरंजन समाचार सुनिए।",
+      "en": "Hello, welcome to Chai Bot's platform. Listen to today's latest entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "निर्देशक काइल एडवर्ड बॉल की नई हॉरर फ़िल्म 'द लैंड ऑफ़ नोड' का पहला टीज़र जारी हो गया है। यह फ़िल्म सन दो हज़ार सत्ताईस के सनडांस फ़िल्म महोत्सव में दिखाई जाएगी।",
+      "en": "The first teaser for director Kyle Edward Ball's new horror film 'The Land of Nod' has been released. This film will be screened at the 2027 Sundance Film Festival.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "फ़िल्म निर्माता विनी एन बोस की स्टॉप-मोशन लघु फ़िल्म 'सुलेमानी' ऑस्कर के लिए योग्य घोषित हुई है। यह फ़्रेंच और मलयालम भाषा की फ़िल्म दो प्रवासी महिलाओं के जीवन पर आधारित है।",
+      "en": "Filmmaker Vinnie Ann Bose's stop-motion short film 'Sulaimani' has qualified for the Oscars. This French and Malayalam film is based on the lives of two migrant women.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "चेन्नई में द जापान फ़ाउंडेशन के जापानी फ़िल्म महोत्सव में दर्शकों का भारी उत्साह देखा गया। भारतीय दर्शकों की रुचि अब सामान्य जापानी सिनेमा में भी तेज़ी से बढ़ रही है।",
+      "en": "Tremendous enthusiasm among viewers was witnessed at The Japan Foundation's Japanese Film Festival in Chennai. Indian audiences' interest in Japanese cinema is growing rapidly.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल के ताज़ा समाचारों के लिए हमारे साथ जुड़े रहिए, धन्यवाद।",
+      "en": "Stay tuned with us for tomorrow's latest news, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 हॉरर फ़िल्म 'द लैंड ऑफ़ नोड' का टीज़र जारी, सन दो हज़ार सत्ताईस के सनडांस फ़िल्म महोत्सव में होगा प्रदर्शन।\n🏆 विनी एन बोस की स्टॉप-मोशन लघु फ़िल्म 'सुलेमानी' ऑस्कर के लिए योग्य घोषित हुई।\n🎥 चेन्नई में आयोजित जापानी फ़िल्म महोत्सव में भारतीय दर्शकों का भरपूर उत्साह देखने को मिला।\nप्रतिदिन की ताज़ा ख़बरों के लिए हमारे पेज को फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "‘The Land of Nod’ teaser: ‘Skinamarink’ director Kyle Edward Ball unleashes a shared nightmare on an Arctic town",
+      "link": "https://www.thehindu.com/entertainment/movies/the-land-of-nod-trailer-skinamarink-director-kyle-edward-ball-unleashes-a-shared-nightmare-on-an-arctic-town/article71805475.ece"
+    },
+    {
+      "title": "‘Sulaimani’: Filmmaker Vinnie Ann Bose on her Oscar-qualified stop-motion short film about migration",
+      "link": "https://www.thehindu.com/entertainment/movies/sulaimani-filmmaker-vinnie-ann-bose-on-her-oscar-qualified-stop-motion-short-film-about-migration/article71802738.ece"
+    },
+    {
+      "title": "From ‘Ramayana’ to ‘Suzume’: How Indian cinephiles are embracing Japanese cinema",
+      "link": "https://www.thehindu.com/entertainment/movies/ramayana-suzume-japanese-film-festival-japan-foundation-chennai-jff-2026/article71734816.ece"
+    }
+  ]
+}
