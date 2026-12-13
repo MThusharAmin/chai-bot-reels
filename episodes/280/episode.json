@@ -1,0 +1,58 @@
+{
+  "number": 280,
+  "format": "news",
+  "category": "science",
+  "category_hi": "विज्ञान और अंतरिक्ष",
+  "category_en": "Science & Space",
+  "title": "विज्ञान और अंतरिक्ष की बड़ी ख़बरें",
+  "title_en": "Top Science and Space News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट के विशेष बुलेटिन में आपका स्वागत है। आज की विज्ञान और अंतरिक्ष ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot's special bulletin. Listen to today's science and space news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "आई आई ए के अध्ययन ने सूर्य के वायुमंडल में तेज़ी से घूमने वाली जेट संरचनाओं का कारण खोजा है। यह क्रोमोस्फीयर से निकलने वाले चुंबकीय प्लाज्मा के पतले जेट हैं।",
+      "en": "An IIA study has found why jet-like structures in the sun's atmosphere appear to spin rapidly. These are narrow jets of magnetised plasma from the chromosphere.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कर्नाटक में एक कछुए का जीवाश्म मिला है, जो भारत के एशिया से जुड़ने से पहले का है। वैज्ञानिकों के अनुसार यह कुर्माडेमिडिनी नामक विलुप्त समूह की चौथी ज्ञात प्रजाति है।",
+      "en": "A turtle fossil found in Karnataka dates back to before India was part of Asia. According to scientists, this is the fourth known member of the extinct Kurmademydini group.",
+      "face": "shocked"
+    },
+    {
+      "who": "bot",
+      "text": "मूडबिद्री में आयोजित एक ओलंपियाड में के एस पी सी बी के अधिकारी ने विचार रखे। उन्होंने कहा कि वैज्ञानिक अन्वेषण को प्रकृति के संरक्षण में योगदान देना चाहिए।",
+      "en": "At an Olympiad held in Moodbidri, a KSPCB officer shared his thoughts. He stated that scientific exploration should contribute to nature conservation.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "विज्ञान और नवाचार से जुड़े दैनिक समाचारों के लिए हमारे साथ बने रहें। कल फिर मिलेंगे, धन्यवाद।",
+      "en": "Stay connected with us for daily news on science and innovation. See you tomorrow, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "विज्ञान और अंतरिक्ष ☕🤖\n\n☀️ वैज्ञानिकों ने सूर्य के वायुमंडल में तीव्र गति से घूमने वाली चुंबकीय प्लाज्मा संरचनाओं का रहस्य सुलझाया।\n🐢 कर्नाटक में एशिया से पूर्व काल के कछुए का दुर्लभ जीवाश्म मिला, जो विलुप्त समूह से संबंधित है।\n🌿 मूडबिद्री में आयोजित कार्यक्रम में अधिकारी ने वैज्ञानिक अन्वेषण को प्रकृति संरक्षण से जोड़ने पर बल दिया।\nताज़ा वैज्ञानिक ख़बरों के लिए हमारे पेज को फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sciencenews #space #विज्ञान #isro",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "IIA study finds why jet-like structures in the sun’s atmosphere often appear to spin rapidly",
+      "link": "https://www.thehindu.com/todays-paper/tp-national/tp-karnataka/iia-study-finds-why-jet-like-structures-in-the-suns-atmosphere-often-appear-to-spin-rapidly/article71810871.ece"
+    },
+    {
+      "title": "Turtle fossil found in Karnataka is from before India was part of Asia",
+      "link": "https://www.thehindu.com/sci-tech/science/turtle-fossil-found-in-karnataka-is-from-before-india-was-part-of-asia/article71810417.ece"
+    },
+    {
+      "title": "Scientific exploration should contribute to protection of nature, says KSPCB officer",
+      "link": "https://www.thehindu.com/news/cities/Mangalore/scientific-exploration-should-contribute-to-protection-of-nature-says-kspcb-officer/article71807881.ece"
+    }
+  ]
+}
