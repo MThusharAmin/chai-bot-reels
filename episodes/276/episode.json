@@ -1,0 +1,58 @@
+{
+  "number": 276,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "आज के मुख्य खेल समाचार",
+  "title_en": "Today's Top Sports News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट के मंच पर आपका स्वागत है। आज के मुख्य खेल समाचार सुनिए।",
+      "en": "Greetings, welcome to Chai Bot's platform. Listen to today's top sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "बिग बैश लीग क्रिकेट में पर्थ स्कॉर्चर्स ने मेलबर्न रेनेगेड्स को पराजित किया। इस जीत के साथ इस पूरी प्रतियोगिता को भी बड़ी सफलता मिली है।",
+      "en": "In Big Bash League cricket, Perth Scorchers defeated Melbourne Renegades. With this win, the tournament itself emerged as a major winner.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "श्रीलंका के विरुद्ध पहले एकदिवसीय मैच में ईशान किशन चौथे क्रम पर बल्लेबाज़ी करेंगे। शुभमन गिल ने बताया कि किशन इस समय बेहतरीन फ़ॉर्म में हैं।",
+      "en": "In the first ODI against Sri Lanka, Ishan Kishan will bat at number four. Shubman Gill stated that Kishan is currently in great form.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "विशाखापट्टनम में भारत और श्रीलंका के मुकाबले के लिए प्रशंसकों में भारी उत्साह देखा गया। रोहित और कोहली के प्रभाव से सभी टिकट बहुत तेज़ी से बिक गए।",
+      "en": "Huge excitement was seen among fans in Visakhapatnam for the India-Sri Lanka clash. Driven by Rohit and Kohli, tickets sold out rapidly.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "प्रतिदिन ऐसी ही ताज़ा ख़बरें सुनने के लिए हमें ज़रूर फ़ॉलो करें। कल फिर मिलेंगे, धन्यवाद।",
+      "en": "Be sure to follow us to hear fresh news like this every day. See you tomorrow, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n🏏 बिग बैश लीग में पर्थ स्कॉर्चर्स ने मेलबर्न रेनेगेड्स को शिकस्त दी।\n🇮🇳 श्रीलंका के ख़िलाफ़ पहले एकदिवसीय मैच में ईशान किशन चौथे नंबर पर बल्लेबाज़ी करेंगे।\n🎟️ विशाखापट्टनम में होने वाले मैच के लिए रोहित और कोहली के प्रशंसकों में ज़बरदस्त उत्साह रहा।\nताज़ा खेल समाचारों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Perth Scorchers defeats Melbourne Renegades, but Big Bash League the bigger winner",
+      "link": "https://www.thehindu.com/sport/cricket/perth-scorchers-defeats-melbourne-renegades-but-big-bash-league-the-bigger-winner/article71808393.ece"
+    },
+    {
+      "title": "India vs. Sri Lanka first ODI: Kishan is in a purple patch, will bat at No. 4: Gill",
+      "link": "https://www.thehindu.com/sport/cricket/kishan-is-in-a-purple-patch-will-bat-at-no-4-gill/article71807648.ece"
+    },
+    {
+      "title": "Vizag braces for a star-studded India-Sri Lanka ODI cricket showdown",
+      "link": "https://www.thehindu.com/news/cities/Visakhapatnam/vizag-braces-for-a-star-studded-india-sri-lanka-odi-cricket-showdown/article71807595.ece"
+    }
+  ]
+}
