@@ -1,0 +1,58 @@
+{
+  "number": 277,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "आज की अच्छी और अनोखी ख़बरें",
+  "title_en": "Today's Good and Unusual News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की अच्छी और अनोखी ख़बरों में आपका स्वागत है।",
+      "en": "Hello, welcome to Chai Bot's good and unusual news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "तमिलनाडु के वंडालूर स्थित अरिग्नार अन्ना प्राणी उद्यान से भागे बारह वर्षीय बाघ को आठ दिनों की खोज के बाद जीवित पकड़ लिया गया है।",
+      "en": "A twelve-year-old tiger that escaped from the Arignar Anna Zoological Park in Vandalur, Tamil Nadu, was recaptured alive after an eight-day search.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "बेंगलुरु के एनजीएमए में कर्नाटक के हस्तनिर्मित वस्त्रों की विशेष प्रदर्शनी चल रही है। यहाँ एक दुर्लभ रामायण वस्त्र भी प्रदर्शित किया गया है।",
+      "en": "A special exhibition of Karnataka's handmade textiles is underway at NGMA Bengaluru, featuring a rare Ramayana textile.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "संगीत समारोह रोलिंग लाउड अपने दूसरे संस्करण के लिए भारत लौट रहा है। इसके सह-संस्थापक मैट ज़िंगलर ने पाँच चुनिंदा भारतीय कलाकारों के नाम साझा किए हैं।",
+      "en": "The music festival Rolling Loud is returning to India for its second edition, and its co-founder Matt Zingler has shared five select Indian artists to watch.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "ऐसी ही सकारात्मक और रोचक जानकारियों के लिए हमसे जुड़े रहें, धन्यवाद।",
+      "en": "Stay connected with us for more such positive and interesting updates, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n🐅 वंडालूर चिड़ियाघर से भागे बारह वर्षीय बाघ को आठ दिनों के अभियान के बाद सुरक्षित पकड़ा गया।\n🎨 बेंगलुरु के एनजीएमए में कर्नाटक के पारंपरिक वस्त्रों और दुर्लभ रामायण कपड़े की प्रदर्शनी।\n🎤 संगीत समारोह रोलिंग लाउड के दूसरे संस्करण के लिए पाँच भारतीय कलाकारों का चयन।\n\nरोज़ाना की ताज़ा और सकारात्मक ख़बरों के लिए हमें फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Vandalur tiger captured alive after massive 8-day search | Timeline",
+      "link": "https://www.thehindu.com/news/cities/chennai/vandalur-tiger-escaped-key-day-wise-updates-massive-search-gfd-22-chennai/article71794899.ece"
+    },
+    {
+      "title": "Rare Ramayana and four other must-see textiles at Pampa, Bengaluru",
+      "link": "https://www.thehindu.com/life-and-style/pampa-bengaluru-five-must-see-textiles-rare-ramayana/article71795120.ece"
+    },
+    {
+      "title": "Matt Zingler on five Indian rap artists you shouldn’t miss at Rolling Loud 2026",
+      "link": "https://www.thehindu.com/entertainment/matt-zingler-on-five-indian-rap-artists-you-shouldnt-miss-at-rolling-loud-2026/article71802814.ece"
+    }
+  ]
+}
