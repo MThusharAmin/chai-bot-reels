@@ -1,0 +1,58 @@
+{
+  "number": 279,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "आज की प्रमुख खेल ख़बरें",
+  "title_en": "Today's Major Sports News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट के समाचार बुलेटिन में आपका स्वागत है। आइए सुनते हैं आज की मुख्य खेल ख़बरें।",
+      "en": "Hello, welcome to Chai Bot's news bulletin. Let us hear today's top sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "विराट कोहली ने एकदिवसीय क्रिकेट में अपना छप्पनवां शतक बनाकर सचिन तेंदुलकर का रिकॉर्ड पीछे छोड़ दिया है। अंतरराष्ट्रीय क्रिकेट में यह उनका सत्तासीवां शतक है।",
+      "en": "Virat Kohli has surpassed Sachin Tendulkar's record by scoring his fifty-sixth ODI century. This is his eighty-seventh century in international cricket.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "पहले एकदिवसीय मुकाबले में श्रीलंका ने भारत को पहले बल्लेबाजी करने का न्योता दिया है। इस मैच में श्रेयस अय्यर के स्थान पर ईशान किशन चौथे नंबर पर खेल रहे हैं।",
+      "en": "In the first ODI, Sri Lanka invited India to bat first. Ishan Kishan is playing at number four in place of Shreyas Iyer in this match.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "विजय हजारे ट्रॉफी में दिल्ली की टीम कप्तान ऋषभ पंत की अगुवाई में गोवा के खिलाफ उतरेगी। इस मुकाबले में आर्यवीर के पदार्पण करने की उम्मीद है।",
+      "en": "In the Vijay Hazare Trophy, the Delhi team will take on Goa under captain Rishabh Pant. Aaryavir is expected to make his debut in this match.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "खेल और दुनिया की ऐसी ही महत्वपूर्ण ख़बरों के लिए हमारे साथ जुड़े रहिए। आपका दिन शुभ हो।",
+      "en": "Stay connected with us for more such important sports and world news. Have a great day.",
+      "face": "happy"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n🏏 विराट कोहली ने एकदिवसीय क्रिकेट में अपना छप्पनवां शतक लगाया।\n🏏 भारत-श्रीलंका के पहले एकदिवसीय मैच में ईशान किशन को चौथे क्रम पर अवसर मिला।\n🏏 विजय हजारे ट्रॉफी में ऋषभ पंत के नेतृत्व में दिल्ली की टीम गोवा के खिलाफ खेलेगी।\nदैनिक समाचारों के लिए हमारे पेज को फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Kohli scores 56th ODI hundred, surpasses Tendulkar’s record",
+      "link": "https://www.thehindu.com/sport/cricket/kohli-scores-56th-odi-hundred-surpasses-tendulkars-record/article71810621.ece"
+    },
+    {
+      "title": "Sri Lanka invite India to bat in 1st ODI",
+      "link": "https://www.thehindu.com/sport/cricket/india-vs-sri-lanka-first-odi-visakhapatnam-december-13-2026/article71810372.ece"
+    },
+    {
+      "title": "Vijay Hazare Trophy: Delhi looks to skipper Pant for inspiration",
+      "link": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-delhi-looks-to-skipper-pant-for-inspiration/article71810747.ece"
+    }
+  ]
+}
