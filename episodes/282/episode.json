@@ -1,0 +1,58 @@
+{
+  "number": 282,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "सिनेमा और फ़िल्म जगत के ताज़ा समाचार",
+  "title_en": "Latest News From The Film World",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज के मुख्य मनोरंजन समाचार सुनिए।",
+      "en": "Hello, welcome to Chai Bot's news. Listen to today's top entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "मलयालम निर्देशक डॉन पलथरा की नई फ़िल्म एकादेशम में रोशन मैथ्यू और दिव्या प्रभा ने काम किया है। इस फ़िल्म का दूसरा नाम द अनसर्टेन्टी प्रिंसिपल है।",
+      "en": "Roshan Mathew and Divya Prabha have worked in Malayalam director Don Palathara's new film Ekadesham. The film is also titled The Uncertainty Principle.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "निर्देशक रिधम जानवे ने दुर्लभ गद्दी भाषा में फ़िल्म हंटर्स मून तैयार की है। इसमें उन्होंने हिमाचल के एक गाँव के अप्रशिक्षित कलाकारों को अभिनय का अवसर दिया है।",
+      "en": "Director Ridham Janve has made the film Hunter's Moon in the rare Gaddi language. In it, he gave untrained actors from a Himachali village the opportunity to act.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "निर्देशक वामसी रेड्डी दोंदापति ने अपनी पहली फ़िल्म इडुपू कायितम बनाई है। ग्रामीण तेलंगाना की इस फ़िल्म में प्रियदर्शी और नागा दुर्गा ने अभिनय किया है।",
+      "en": "Director Vamsi Reddy Dondapati has made his debut film Idupu Kayitham. Priyadarshi and Naga Durga star in this film set in rural Telangana.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "हर दिन की ताज़ा ख़बरों के लिए हमारे साथ जुड़े रहिए और हमें फ़ॉलो कीजिए।",
+      "en": "Stay connected with us for daily news updates and follow us.",
+      "face": "happy"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 निर्देशक डॉन पलथरा की नई मलयालम फ़िल्म एकादेशम में रोशन मैथ्यू और दिव्या प्रभा मुख्य भूमिकाओं में हैं।\n🏔️ रिधम जानवे की दुर्लभ गद्दी भाषा की फ़िल्म हंटर्स मून में हिमाचली गाँव के स्थानीय कलाकारों ने काम किया।\n🎭 निर्देशक वामसी रेड्डी दोंदापति की पहली फ़िल्म इडुपू कायितम में प्रियदर्शी और नागा दुर्गा नज़र आए।\nरोज़ाना की प्रमुख ख़बरों के लिए हमें ज़रूर फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Don Palathara: ‘Ekadesham is me making up for the regret of being a failed physicist’",
+      "link": "https://www.thehindu.com/entertainment/don-palathara-ekadesham-film-interview/article71798893.ece"
+    },
+    {
+      "title": "IFFK 2026: Ridham Janve uses untrained actors from Himachali village for rare Gaddi language film Hunter’s Moon",
+      "link": "https://www.thehindu.com/entertainment/movies/iffk-2026-ridham-janve-uses-untrained-actors-from-himachali-village-for-rare-gaddi-language-film-hunters-moon/article71807325.ece"
+    },
+    {
+      "title": "‘Idupu Kayitham’ movie review: Priyadarshi and Naga Durga’s performances steer a sharp, relatable marriage drama",
+      "link": "https://www.thehindu.com/entertainment/movies/idupu-kayitham-movie-review-priyadarshi-and-naga-durgas-performances-steer-a-sharp-relatable-marriage-drama/article71799419.ece"
+    }
+  ]
+}
