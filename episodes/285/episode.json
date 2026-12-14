@@ -1,0 +1,58 @@
+{
+  "number": 285,
+  "format": "news",
+  "category": "science",
+  "category_hi": "विज्ञान और अंतरिक्ष",
+  "category_en": "Science & Space",
+  "title": "विज्ञान और अंतरिक्ष की ताज़ा ख़बरें",
+  "title_en": "Latest Science and Space News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की चौपाल पर आपका स्वागत है। आज विज्ञान और अंतरिक्ष से जुड़ी बड़ी ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot's stall. Listen to today's big science and space news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "भारत में तेरह और चौदह दिसंबर को जेमिनिड उल्कापात देखने को मिलेगा। चौदह दिसंबर की शाम लगभग सात बजकर तीस मिनट पर इसका सबसे शानदार दृश्य दिखाई देगा।",
+      "en": "The Geminid meteor shower will be visible in India on December 13 and 14. Its most spectacular view is expected at around 7:30 p.m. on December 14.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "भौतिक वैज्ञानिकों ने प्रकाश के फोटॉन और मुक्त इलेक्ट्रॉनों को आपस में जोड़ दिया है। यह सफलता क्वांटम कंप्यूटिंग और सूक्ष्मदर्शी तकनीक में नए रास्ते खोलेगी।",
+      "en": "Physicists have entangled photons with free electrons. This breakthrough will open new avenues in quantum computing and microscopy technology.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "एक नए शोध के अनुसार प्राचीन वायरस के प्रभाव से मानव मस्तिष्क चिंपैंजी की तुलना में अधिक विकसित हुआ। वैज्ञानिकों ने इस अनुवांशिक अंतर की पहचान की है।",
+      "en": "According to new research, an ancient virus may have helped the human brain develop more than that of chimpanzees. Scientists have identified this genetic difference.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "आज के लिए बस इतना ही, विज्ञान और तकनीक की ताज़ा जानकारियों के लिए हमसे जुड़े रहिए।",
+      "en": "That is all for today, stay connected with us for the latest science and technology updates.",
+      "face": "happy"
+    }
+  ],
+  "caption": "विज्ञान और अंतरिक्ष ☕🤖\n\n🌠 भारत में तेरह और चौदह दिसंबर को जेमिनिड उल्कापात आसमान को रोशन करेगा।\n🔬 वैज्ञानिकों ने फोटॉन और इलेक्ट्रॉनों को जोड़कर क्वांटम तकनीक में बड़ी सफलता हासिल की।\n🧠 नए शोध से मानव मस्तिष्क के विकास में प्राचीन वायरस की भूमिका सामने आई।\nरोज़ाना विज्ञान की बड़ी ख़बरों के लिए हमें फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sciencenews #space #विज्ञान #isro",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Geminid meteor shower to light up night sky on December 13, 14 in India",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/geminid-meteor-shower-to-light-up-the-night-sky-today-tomorrow/article71808130.ece"
+    },
+    {
+      "title": "Physicists finally entangle photons with free electrons",
+      "link": "https://www.thehindu.com/sci-tech/science/physicists-finally-entangle-photons-with-free-electrons/article71812988.ece"
+    },
+    {
+      "title": "Our ancestors dodged an ape retrovirus, leaving a neural gene switched on",
+      "link": "https://www.thehindu.com/sci-tech/science/our-ancestors-dodged-an-ape-retrovirus-leaving-a-neural-gene-switched-on/article71810311.ece"
+    }
+  ]
+}

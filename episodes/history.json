@@ -2989,5 +2989,16 @@
       "https://www.thehindu.com/news/national/telangana/indigo-flight-disruption-due-to-microsoft-outage-impacts-air-travellers-across-the-world/article71812632.ece",
       "https://www.thehindu.com/news/cities/Delhi/delhis-busiest-traffic-corridors-categorised-to-cut-waiting-time-by-up-to-20-under-itms/article71807812.ece"
     ]
+  },
+  {
+    "number": 285,
+    "format": "news",
+    "category": "science",
+    "title": "विज्ञान और अंतरिक्ष की ताज़ा ख़बरें",
+    "links": [
+      "https://www.thehindu.com/news/national/tamil-nadu/geminid-meteor-shower-to-light-up-the-night-sky-today-tomorrow/article71808130.ece",
+      "https://www.thehindu.com/sci-tech/science/physicists-finally-entangle-photons-with-free-electrons/article71812988.ece",
+      "https://www.thehindu.com/sci-tech/science/our-ancestors-dodged-an-ape-retrovirus-leaving-a-neural-gene-switched-on/article71810311.ece"
+    ]
   }
 ]
