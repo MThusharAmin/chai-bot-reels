@@ -1,0 +1,58 @@
+{
+  "number": 283,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "आज की प्रमुख खेल ख़बरें",
+  "title_en": "Today's Top Sports News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट के समाचार बुलेटिन में आपका स्वागत है। आज की खेल ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot's news bulletin. Listen to today's sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "भारत और श्रीलंका के पहले एकदिवसीय मैच में श्रीलंका ने जीत हासिल की। कुशल और रथनायके के शतकों के दम पर उन्होंने तीन सौ इकतालीस रन का लक्ष्य पा लिया।",
+      "en": "Sri Lanka won the first ODI against India. On the back of centuries by Kusal and Rathnayake, they chased down the target of 341 runs.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "दक्षिण अफ्रीका ने बांग्लादेश के ख़िलाफ़ टी-ट्वेंटी श्रृंखला एक शून्य से जीत ली है। आख़िरी मैच बारिश से धुलने के बाद मेज़बान टीम ने यह जीत दर्ज की।",
+      "en": "South Africa won the T20 series against Bangladesh one-nil. The host team secured this victory after the final match was washed out.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "भारतीय महिला क्रिकेटर स्मृति मंधाना ने महिला विश्व टेस्ट चैंपियनशिप के विचार का स्वागत किया है। उन्होंने इसे बेहतरीन विचार बताते हुए विशेष समय तय करने की बात कही।",
+      "en": "Indian woman cricketer Smriti Mandhana has welcomed the idea of a women's World Test Championship. Calling it a great idea, she suggested scheduling a dedicated time for it.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "देश और दुनिया के ताज़ा समाचार जानने के लिए हमारे पेज को अवश्य फ़ॉलो करें।",
+      "en": "Be sure to follow our page for the latest news from around the world.",
+      "face": "happy"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n🏏 श्रीलंका ने पहले एकदिवसीय मैच में भारत को हराकर श्रृंखला में बढ़त बनाई।\n🏆 दक्षिण अफ्रीका ने बांग्लादेश के विरुद्ध टी-ट्वेंटी श्रृंखला एक-शून्य से जीती।\n✨ स्मृति मंधाना ने महिला विश्व टेस्ट चैंपियनशिप के विचार का समर्थन किया।\nताज़ा खेल समाचारों के लिए हमारे पेज को फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "India vs. Sri Lanka first ODI: Kusal and Rathnayake’s tons trump Rohit and Kohli’s",
+      "link": "https://www.thehindu.com/sport/cricket/kohli-rohit-tons-go-in-vain-as-sri-lanka-thrash-india-by-six-wickets/article71811611.ece"
+    },
+    {
+      "title": "South Africa complete sweep over Bangladesh after washout",
+      "link": "https://www.thehindu.com/sport/cricket/south-africa-complete-sweep-over-bangladesh-after-washout/article71811838.ece"
+    },
+    {
+      "title": "Mandhana backs women’s World Test Championship, calls idea ‘fascinating’",
+      "link": "https://www.thehindu.com/sport/cricket/mandhana-backs-womens-world-test-championship-calls-idea-fascinating/article71810115.ece"
+    }
+  ]
+}
