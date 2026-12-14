@@ -1,0 +1,58 @@
+{
+  "number": 286,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "पर्यटन, इतिहास और स्वास्थ्य की अच्छी ख़बरें",
+  "title_en": "Good News from Tourism, History and Healthcare",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की अच्छी और अनोखी ख़बरों में आपका स्वागत है।",
+      "en": "Hello, welcome to Chai Bot's good and unusual news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "द लीला समूह ने कोडागु में एक नया रिसॉर्ट शुरू किया है। भारतीय यात्री अब आधुनिक भागदौड़ से दूर प्रकृति के करीब जाना पसंद कर रहे हैं।",
+      "en": "The Leela group has opened a new sanctuary resort in Kodagu. Indian travellers now prefer stepping away from modern life to spend time in nature.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "लेखक पीटर फ्रैंकोपन, सैम डेलरिम्पल और सौम्या अशोक ने एक परिचर्चा में हिस्सा लिया। इसमें उन्होंने इतिहास से जुड़े अनोखे दृष्टिकोण साझा किए।",
+      "en": "Authors Peter Frankopan, Sam Dalrymple, and Sowmiya Ashok took part in a panel discussion. They shared uncommon perspectives on history.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "अपोलो रेक्टल कैंसर कार्यक्रम के तहत रोगियों की सहायता के लिए एक संरक्षण इकाई शुरू हुई है। इस दल में कई विशेषज्ञ चिकित्सक शामिल हैं।",
+      "en": "A preservation unit has been launched under the Apollo Rectal Cancer programme to assist patients. The team comprises several specialist doctors.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "देश और दुनिया की ताज़ा ख़बरें जानने के लिए हमें ज़रूर फॉलो करें।",
+      "en": "Follow us to stay updated with news from across the nation and the world.",
+      "face": "happy"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n🌿 भारतीय यात्रियों में प्रकृति के करीब समय बिताने का रुझान बढ़ रहा है।\n📖 प्रसिद्ध लेखकों ने एक परिचर्चा में इतिहास के नए दृष्टिकोण पेश किए।\n🏥 कैंसर रोगियों के उपचार और सहायता के लिए एक नई चिकित्सा इकाई शुरू की गई है।\nरोज़ाना की प्रमुख ख़बरें जानने के लिए हमारे पेज को ज़रूर फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Call of the wild: Why nature is the new face of Indian luxury travel",
+      "link": "https://www.thehindu.com/life-and-style/travel/call-of-the-wild-why-nature-is-the-new-face-of-indian-luxury-travel/article71546941.ece"
+    },
+    {
+      "title": "A non-textbook look at history",
+      "link": "https://www.thehindu.com/news/cities/bangalore/a-non-textbook-look-at-history/article71810673.ece"
+    },
+    {
+      "title": "Hospital launches preservation unit to assist those suffering from rectal cancer",
+      "link": "https://www.thehindu.com/news/cities/chennai/hospital-launches-preservation-unit-to-assist-those-suffering-from-rectal-cancer/article71813614.ece"
+    }
+  ]
+}
