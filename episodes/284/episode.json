@@ -1,0 +1,58 @@
+{
+  "number": 284,
+  "format": "news",
+  "category": "tech",
+  "category_hi": "तकनीक और गैजेट्स",
+  "category_en": "Tech & Gadgets",
+  "title": "माइक्रोसॉफ्ट में तकनीकी खराबी और यातायात प्रणाली",
+  "title_en": "Microsoft outage and Delhi traffic management system",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट के समाचार बुलेटिन में आपका स्वागत है। आज की तकनीक से जुड़ी प्रमुख ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot's news bulletin. Listen to today's top technology stories.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "माइक्रोसॉफ्ट अज़्योर में खराबी से इंडिगो की दो सौ पचास से अधिक उड़ानें रद्द हो गईं। नागर विमानन मंत्रालय लगातार स्थिति की निगरानी कर रहा है।",
+      "en": "Over two hundred and fifty IndiGo flights were cancelled due to an outage in Microsoft Azure. The Ministry of Civil Aviation is constantly monitoring the situation.",
+      "face": "shocked"
+    },
+    {
+      "who": "bot",
+      "text": "माइक्रोसॉफ्ट में आई इस रुकावट से दुनिया भर के हवाई यात्री प्रभावित हुए हैं। इंडिगो की आरक्षण और परिचालन प्रणालियों में तकनीकी समस्या दर्ज की गई।",
+      "en": "Air travellers across the world were impacted by this Microsoft disruption. Technical issues were reported in IndiGo's reservation and operational systems.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "दिल्ली में आधुनिक यातायात प्रबंधन प्रणाली के तहत बयालीस व्यस्त मार्गों को वर्गीकृत किया गया है। इसका लक्ष्य प्रतीक्षा समय को बीस प्रतिशत तक घटाना है।",
+      "en": "Forty-two busy corridors have been categorised under Delhi's intelligent traffic management system. The goal is to reduce waiting time by up to twenty percent.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "तकनीक की दुनिया की ताज़ा ख़बरों के लिए हमारे साथ कल फिर जुड़ें, धन्यवाद।",
+      "en": "Join us again tomorrow for the latest updates from the tech world, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "तकनीक और गैजेट्स ☕🤖\n\n✈️ माइक्रोसॉफ्ट अज़्योर में तकनीकी खराबी से इंडिगो की सैकड़ों उड़ानें रद्द हुईं और मंत्रालय स्थिति पर नज़र बनाए हुए है।\n🌐 वैश्विक स्तर पर माइक्रोसॉफ्ट की रुकावट के कारण यात्रियों की उड़ानों और आरक्षण प्रणालियों में बाधा आई।\n🚦 दिल्ली में आधुनिक यातायात प्रबंधन प्रणाली के तहत बयालीस प्रमुख मार्गों पर जाम का समय बीस प्रतिशत तक घटाने की योजना है।\nदैनिक समाचारों के लिए हमारे पेज को फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #technews #gadgets #तकनीक #smartphone",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Microsoft Azure disruption LIVE: Over 250 IndiGo flights cancelled; Delhi most affected",
+      "link": "https://www.thehindu.com/news/national/microsoft-azure-outage-indigo-flights-disrupted-live-updates-december-14-2026/article71812653.ece"
+    },
+    {
+      "title": "IndiGo flight disruption due to Microsoft outage impacts air travellers across the world",
+      "link": "https://www.thehindu.com/news/national/telangana/indigo-flight-disruption-due-to-microsoft-outage-impacts-air-travellers-across-the-world/article71812632.ece"
+    },
+    {
+      "title": "Delhi’s busiest traffic corridors categorised to cut waiting time by up to 20% under ITMS",
+      "link": "https://www.thehindu.com/news/cities/Delhi/delhis-busiest-traffic-corridors-categorised-to-cut-waiting-time-by-up-to-20-under-itms/article71807812.ece"
+    }
+  ]
+}
