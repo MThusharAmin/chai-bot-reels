@@ -1,0 +1,58 @@
+{
+  "number": 290,
+  "format": "news",
+  "category": "science",
+  "category_hi": "विज्ञान और अंतरिक्ष",
+  "category_en": "Science & Space",
+  "title": "विज्ञान और अंतरिक्ष की मुख्य ख़बरें",
+  "title_en": "Main News of Science and Space",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की विज्ञान ख़बरें सुनिए।",
+      "en": "Greetings, welcome to Chai Bot news. Listen to today's science news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "भारतीय खगोल भौतिकी संस्थान के अध्ययन में सूर्य के वायुमंडल के बारे में जानकारी मिली है। वहां चुंबकीय प्लाज्मा की नलिकाएं तेजी से घूमती दिखाई देती हैं।",
+      "en": "An Indian Institute of Astrophysics study reveals about the sun's atmosphere. Magnetic plasma tubes appear to spin rapidly there.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "रेत खनिज कणों और चट्टानों के टुकड़ों से बनती है। इसका हर एक कण एक लंबी यात्रा का इतिहास समेटे रहता है।",
+      "en": "Sand is made of mineral grains and rock fragments. Every single grain holds the history of a long journey.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "राष्ट्रीय रासायनिक प्रयोगशाला के वैज्ञानिक अमोल कुलकर्णी ने रासायनिक निर्माण पर बात की है। उनकी इस तकनीक से देश में स्वच्छ विनिर्माण को बढ़ावा मिल सकता है।",
+      "en": "National Chemical Laboratory scientist Amol Kulkarni discussed chemical manufacturing. This technology of his can promote clean manufacturing in the country.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल फिर मिलेंगे। ऐसी ही नई जानकारियों के लिए हमारे पेज से जुड़े रहें।",
+      "en": "We will meet again tomorrow. Stay connected with our page for such new information.",
+      "face": "love"
+    }
+  ],
+  "caption": "विज्ञान और अंतरिक्ष ☕🤖\n\n☕ सूर्य के वायुमंडल में चुंबकीय प्लाज्मा के तेजी से घूमने का कारण सामने आया है\n🏖️ रेत के हर एक कण का निर्माण खनिज और चट्टानों से होता है और उसका लंबा इतिहास होता है\n🧪 राष्ट्रीय रासायनिक प्रयोगशाला के वैज्ञानिक की तकनीक से स्वच्छ विनिर्माण को बढ़ावा मिल सकता है\nरोज़ाना ऐसी ही महत्वपूर्ण ख़बरों के लिए हमारे पेज को फॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sciencenews #space #विज्ञान #isro",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "IIA study finds why jet-like structures in the sun’s atmosphere often appear to spin rapidly",
+      "link": "https://www.thehindu.com/sci-tech/science/iia-study-finds-why-jet-like-structures-in-the-suns-atmosphere-often-appear-to-spin-rapidly/article71810871.ece"
+    },
+    {
+      "title": "Where does sand come from? Every grain has a detailed travel history",
+      "link": "https://www.thehindu.com/sci-tech/science/where-does-sand-come-from-every-grain-has-a-detailed-travel-history/article71816506.ece"
+    },
+    {
+      "title": "NCL scientist’s chemistry could reduce India’s imports, clean manufacturing",
+      "link": "https://www.thehindu.com/sci-tech/science/ncl-scientists-chemistry-offers-to-reduce-indias-imports-clean-manufacturing/article71812853.ece"
+    }
+  ]
+}
