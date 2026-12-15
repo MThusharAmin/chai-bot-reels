@@ -1,0 +1,58 @@
+{
+  "number": 288,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "खेल जगत की प्रमुख ख़बरें",
+  "title_en": "Major Highlights from Sports News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की खबरों में आपका स्वागत है। आज के खेल समाचार सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "विशाखापट्टनम में खेले गए पहले एकदिवसीय मैच में श्रीलंका ने भारत को हरा दिया। मेहमान टीम ने तीन सौ इकतालीस रन का लक्ष्य हासिल कर जीत दर्ज की।",
+      "en": "Sri Lanka defeated India in the first ODI played in Visakhapatnam. The visiting team achieved the target of 341 runs to secure the win.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "विजय हज़ारे ट्रॉफी में तमिलनाडु ने बिहार को रोमांचक मैच में हराया। कप्तान साई सुदर्शन के पहले दोहरे शतक और जगदीसन के शतक से टीम ने चार सौ बाईस रन बनाए।",
+      "en": "In the Vijay Hazare Trophy, Tamil Nadu defeated Bihar in an exciting match. Powered by captain Sai Sudharsan's maiden double century and Jagadeesan's century, the team scored 422 runs.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "प्रतियोगिता के एक अन्य मैच में उत्तर प्रदेश ने बंगाल पर जीत दर्ज की। इस मुकाबले में भुवनेश्वर ने पांच विकेट चटकाकर टीम की जीत तय की।",
+      "en": "In another match of the tournament, Uttar Pradesh secured a win over Bengal. In this match, Bhuvneshwar took five wickets to script the team's victory.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "खेल जगत की तमाम बड़ी खबरों के लिए हमारे साथ जुड़े रहिए। कल फिर मिलेंगे, धन्यवाद।",
+      "en": "Stay tuned with us for all major sports updates. See you again tomorrow, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n🏏 श्रीलंका ने पहले एकदिवसीय मैच में भारत के खिलाफ तीन सौ इकतालीस रन का लक्ष्य हासिल किया।\n🏏 विजय हज़ारे ट्रॉफी में साई सुदर्शन के दोहरे शतक से तमिलनाडु ने बिहार को मात दी।\n🏏 भुवनेश्वर के पांच विकेट की मदद से उत्तर प्रदेश ने बंगाल के खिलाफ जीत दर्ज की।\nताजा खबरों के लिए हमें फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Lanka sends out an early warning to India",
+      "link": "https://www.thehindu.com/sport/sri-lanka-sends-out-an-early-warning-to-india/article71815502.ece"
+    },
+    {
+      "title": "Vijay Hazare Trophy: TN beats Bihar by the barest of margins in a run-fest",
+      "link": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-tn-beats-bihar-by-the-barest-of-margins-in-a-run-fest/article71815446.ece"
+    },
+    {
+      "title": "Vijay Hazare Trophy: Jose and Smaran power Karnataka past Tripura",
+      "link": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-jose-and-smaran-power-karnataka-past-tripura/article71815487.ece"
+    }
+  ]
+}
