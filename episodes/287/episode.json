@@ -1,0 +1,58 @@
+{
+  "number": 287,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "आज के प्रमुख मनोरंजन समाचार",
+  "title_en": "Today's Top Entertainment News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट के बुलेटिन में आपका स्वागत है। आज की मनोरंजन ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot's bulletin. Listen to today's entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "अभिनेता इमरान ख़ान और भूमि पेडनेकर की फ़िल्म 'अधूरे हम अधूरे तुम' के प्रदर्शन की तारीख़ तय हो गई है। इस फ़िल्म का निर्देशन दानिश असलम ने किया है।",
+      "en": "The release date for Imran Khan and Bhumi Pednekar's film 'Adhure Hum Adhure Tum' has been set. This film is directed by Danish Aslam.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "इकतीसवें केरल अंतर्राष्ट्रीय फ़िल्म महोत्सव में अभिनेता रोशन मैथ्यू की दो मलयालम फ़िल्में प्रदर्शित की गई हैं। इनमें डॉन पालाथरा की 'एकादेशम' और सलीम अहमद की 'लेफ्टओवर' शामिल हैं।",
+      "en": "Two Malayalam films starring actor Roshan Mathew were screened at the 31st IFFK. These include Don Palathara's 'Ekadesham' and Salim Ahamed's 'Leftover'.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "निर्देशक करण जौहर की पारिवारिक फ़िल्म 'कभी ख़ुशी कभी ग़म' को पच्चीस वर्ष पूरे हो गए हैं। सन दो हज़ार छब्बीस में भी इस फ़िल्म की चमक बनी हुई है।",
+      "en": "Director Karan Johar's family drama 'Kabhi Khushi Kabhie Gham' has completed twenty-five years. Even in the year 2026, the film's shine endures.",
+      "face": "love"
+    },
+    {
+      "who": "bot",
+      "text": "आज के लिए इतना ही, कल की ताज़ा ख़बरों के लिए हमें फॉलो कीजिए।",
+      "en": "That is all for today, follow us for tomorrow's latest news.",
+      "face": "happy"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 अभिनेता इमरान ख़ान और भूमि पेडनेकर की फ़िल्म 'अधूरे हम अधूरे तुम' के प्रदर्शन की तारीख़ घोषित हुई।\n🎥 केरल अंतर्राष्ट्रीय फ़िल्म महोत्सव में अभिनेता रोशन मैथ्यू की दो मलयालम फ़िल्में दिखाई गईं।\n🌟 निर्देशक करण जौहर की फ़िल्म 'कभी ख़ुशी कभी ग़म' ने अपने पच्चीस वर्ष पूरे किए।\nदैनिक समाचारों के लिए हमारे पेज को अवश्य फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "‘Adhure Hum Adhure Tum’: Imran Khan and Bhumi Pednekar’s rom-com gets release date",
+      "link": "https://www.thehindu.com/entertainment/movies/adhure-hum-adhure-tum-imran-khan-and-bhumi-pednekars-rom-com-gets-release-date/article71814122.ece"
+    },
+    {
+      "title": "IFFK 2026 | Actor Roshan Mathew on his roles in Don Palathara’s ‘Ekadesham’ and Salim Ahamed’s ‘Leftover’",
+      "link": "https://www.thehindu.com/entertainment/movies/iffk-2026-actor-roshan-mathew-interview-don-palathras-ekadesham-and-salim-ahameds-leftover/article71813291.ece"
+    },
+    {
+      "title": "‘Kabhi Khushi Kabhie Gham’ at 25: When Karan Johar’s tearful portrait of family subservience meets the frantic age of memes",
+      "link": "https://www.thehindu.com/entertainment/movies/kabhi-khushi-kabhie-gham-at-25-karan-johar-shah-rukh-khan-kajol-kareena-kapoor-khan/article71807176.ece"
+    }
+  ]
+}
