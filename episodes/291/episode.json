@@ -1,0 +1,58 @@
+{
+  "number": 291,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "आज की अच्छी और अनोखी ख़बरें",
+  "title_en": "Today's Good and Unusual News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की विशेष ख़बरों में आपका स्वागत है। आज की अच्छी और अनोखी ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot's special news. Listen to today's good and unusual stories.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "गुरुग्राम के बियानची में एक उस्मानी शेफ़ ने ज़िम्मेदारी संभाली है। वे इस पाक परंपरा की आठवीं पीढ़ी के रसोइए हैं।",
+      "en": "An eighth-generation Ottoman chef has taken charge at Bianchi in Gurugram.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "भारत का निवासी पक्षी बया वीवर सलीम अली का पसंदीदा परिंदा है। यह जीव अपने जटिल रूप से बुने हुए घोंसलों के लिए जाना जाता है।",
+      "en": "The baya weaver, a resident bird of India, is Salim Ali's favourite bird, known for its intricately-woven nests.",
+      "face": "love"
+    },
+    {
+      "who": "bot",
+      "text": "कावेरी अस्पताल ने एक नए केंद्र की शुरुआत की है। यह केंद्र विशेष रूप से अग्न्याशय से जुड़े विकारों के लिए स्थापित किया गया है।",
+      "en": "Kauvery Hospital has launched a specialized centre for pancreatic disorders.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "आज के लिए बस इतना ही, रोज़ाना ऐसी ही सकारात्मक ख़बरें सुनने के लिए हमें ज़रूर फ़ॉलो करें।",
+      "en": "That is all for today, make sure to follow us for such positive news every day.",
+      "face": "happy"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n👨‍🍳 गुरुग्राम के बियानची में आठवीं पीढ़ी के उस्मानी शेफ़ ने कार्यभार संभाला।\n🪺 जटिल घोंसले बनाने वाला बया वीवर पक्षी सलीम अली का बेहद पसंदीदा परिंदा रहा है।\n🏥 कावेरी अस्पताल ने अग्न्याशय के विकारों के लिए एक विशेष केंद्र शुरू किया।\nहर दिन ऐसी ही सकारात्मक ख़बरें पाने के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "An eighth-generation Ottoman chef takes charge at Gurugram’s Bianchi",
+      "link": "https://www.thehindu.com/food/dining/an-eighth-generation-ottoman-chef-takes-charge-at-gurugrams-bianchi/article71741507.ece"
+    },
+    {
+      "title": "Salim Ali’s favourite bird: Why baya weavers are fascinating",
+      "link": "https://www.thehindu.com/sci-tech/energy-and-environment/salim-alis-favourite-bird-why-baya-weavers-are-fascinating/article71776009.ece"
+    },
+    {
+      "title": "Kauvery Hospital launches centre for pancreatic disorders",
+      "link": "https://www.thehindu.com/news/cities/chennai/kauvery-hospital-launches-centre-for-pancreatic-disorders/article71817880.ece"
+    }
+  ]
+}
