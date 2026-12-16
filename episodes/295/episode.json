@@ -1,0 +1,58 @@
+{
+  "number": 295,
+  "format": "news",
+  "category": "science",
+  "category_hi": "विज्ञान और अंतरिक्ष",
+  "category_en": "Science & Space",
+  "title": "विज्ञान और अंतरिक्ष की बड़ी ख़बरें",
+  "title_en": "Major News in Science and Space",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की चौपाल पर आपका स्वागत है। आज विज्ञान और अंतरिक्ष से जुड़ी प्रमुख ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot's stall. Listen to today's top stories from science and space.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "भारतीय अंतरिक्ष एजेंसी ने मध्य प्रदेश के श्योपुर में गगनयान के मुख्य पैराशूट का नया परीक्षण किया है। देश में पहली बार किसी पैराशूट प्रणाली में दो चरणों वाली व्यवस्था शामिल की गई है।",
+      "en": "The space agency conducted a new test in Sheopur, Madhya Pradesh, to validate the main parachute design for Gaganyaan. For the first time in India, a two-stage reefing configuration was introduced in a parachute system.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "वैज्ञानिक पानी साफ़ करने और बीमारियों से लड़ने के लिए जीवाणुओं की सामाजिक कार्यप्रणाली का अध्ययन कर रहे हैं। जटिल जीवन के विकास से पहले ही जीवाणु सामूहिक गतिविधियों में दक्ष हो चुके थे।",
+      "en": "Scientists are studying bacteria's social networking to clean water and fight diseases. Long before complex life emerged, bacteria had mastered collective action.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "एक जीवविज्ञानी के अनुसार जीवाणु आपस में बात कर सकते हैं और कई भाषाएं जानते हैं। उनका मानना है कि जीवाणुओं के व्यवहार की समझ से नई चिकित्सा पद्धतियां बनाने में मदद मिलेगी।",
+      "en": "According to a biologist, bacteria can talk to each other and are multilingual. The scientist believes understanding bacterial behaviour can help in creating new therapies.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "विज्ञान की ताज़ा जानकारियों के लिए हमारे साथ जुड़े रहें और कल फिर आइए।",
+      "en": "Stay connected with us for the latest science updates and visit again tomorrow.",
+      "face": "happy"
+    }
+  ],
+  "caption": "विज्ञान और अंतरिक्ष ☕🤖\n\n🚀 भारतीय अंतरिक्ष एजेंसी ने गगनयान के मुख्य पैराशूट की नई प्रणाली का सफल परीक्षण किया।\n🔬 जल शोधन और बीमारियों के उपचार के लिए वैज्ञानिक जीवाणुओं की कार्यप्रणाली का अध्ययन कर रहे हैं।\n🧫 जीवविज्ञानी के अनुसार जीवाणु आपस में संवाद करने में सक्षम हैं, जिससे नए उपचार विकसित हो सकते हैं।\nरोज़ाना ताज़ा ख़बरों के लिए हमारे पेज को ज़रूर फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sciencenews #space #विज्ञान #isro",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Gaganyaan: ISRO conducts new test to validate design of main parachute",
+      "link": "https://www.thehindu.com/sci-tech/science/gaganyaan-isro-conducts-new-test-to-validate-design-of-main-parachute/article71819784.ece"
+    },
+    {
+      "title": "Quorum sensing: Scientists are snooping on bacteria to clean water, fight disease",
+      "link": "https://www.thehindu.com/sci-tech/science/quorum-sensing-scientists-are-snooping-on-bacteria-to-clean-water-fight-disease/article71820765.ece"
+    },
+    {
+      "title": "Bacteria can talk to each other and are multilingual, says biologist",
+      "link": "https://www.thehindu.com/sci-tech/science/bacteria-can-talk-to-each-other-and-are-multilingual-says-biologist/article70621029.ece"
+    }
+  ]
+}
