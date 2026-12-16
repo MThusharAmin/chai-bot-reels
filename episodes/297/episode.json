@@ -1,0 +1,58 @@
+{
+  "number": 297,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "आज के मुख्य मनोरंजन समाचार",
+  "title_en": "Today's Top Entertainment News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज के मनोरंजन समाचार सुनिए।",
+      "en": "Hello, welcome to Chai Bot's news. Listen to today's entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "अभिनेता रॉबर्ट डाउनी जूनियर को हॉलीवुड वॉक ऑफ़ फ़ेम पर स्टार देकर सम्मानित किया गया है। लॉस एंजेलिस में पंद्रह दिसंबर को आयोजित समारोह में उन्हें यह सम्मान प्राप्त हुआ।",
+      "en": "Actor Robert Downey Jr has been honoured with a star on the Hollywood Walk of Fame. He received this honour at a ceremony held in Los Angeles on December 15.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "आईफ़ा पुरस्कार के सत्ताईसवें संस्करण में इम्तियाज़ अली की फ़िल्म 'मैं वापस आऊंगा' को सबसे अधिक चौदह नामांकन मिले हैं। यह आयोजन जनवरी दो हज़ार सत्ताईस में यास द्वीप पर होगा।",
+      "en": "Imtiaz Ali's film 'Main Vaapas Aaunga' leads the 27th edition of the IIFA Awards with fourteen nominations. This event will take place on Yas Island in January 2027.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "निन्यानवेवें अकादमी पुरस्कारों की सूची में भारत की दो लघु फ़िल्में 'वी वर हियर' और 'गेतार हीरो' शामिल हुई हैं। अंतिम नामांकनों की घोषणा इक्कीस जनवरी दो हज़ार सत्ताईस को की जाएगी।",
+      "en": "India's two short films 'We Were Here' and 'Getar Hero' have advanced to the 99th Academy Awards shortlist. The final nominations will be announced on January 21, 2027.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "आज के लिए इतना ही, कल की ताज़ा ख़बरों के लिए हमारे साथ जुड़े रहिए।",
+      "en": "That is all for today, stay connected with us for tomorrow's latest news.",
+      "face": "happy"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 अभिनेता रॉबर्ट डाउनी जूनियर को हॉलीवुड वॉक ऑफ़ फ़ेम स्टार से सम्मानित किया गया।\n🏆 आईफ़ा पुरस्कारों में इम्तियाज़ अली की फ़िल्म 'मैं वापस आऊंगा' को सर्वाधिक चौदह नामांकन प्राप्त हुए।\n🌟 ऑस्कर पुरस्कारों की संक्षिप्त सूची में भारत की दो लघु फ़िल्में आगे बढ़ीं।\nदैनिक समाचारों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Robert Downey Jr honoured with star on Hollywood Walk of Fame",
+      "link": "https://www.thehindu.com/entertainment/movies/robert-downey-jr-honoured-with-star-on-hollywood-walk-of-fame/article71822203.ece"
+    },
+    {
+      "title": "IIFA Awards 2027: Imtiaz Ali’s ‘Main Vaapas Aaunga’ leads with 14 nominations in major categories",
+      "link": "https://www.thehindu.com/entertainment/movies/iifa-awards-2027-imtiaz-alis-main-vaapas-aaunga-leads-with-14-nominations-in-major-categories/article71822061.ece"
+    },
+    {
+      "title": "99th Academy Awards shortlist: Indian shorts ‘We Were Here’, ‘Getar Hero’ advance, ‘Gondhal’, ‘Angh’ out of Oscar race",
+      "link": "https://www.thehindu.com/entertainment/movies/99th-academy-awards-shortlist-indian-shorts-we-were-here-getar-hero-advance-gondhal-angh-out-of-oscar-race/article71821839.ece"
+    }
+  ]
+}
