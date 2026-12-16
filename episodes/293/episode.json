@@ -1,0 +1,58 @@
+{
+  "number": 293,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "आईपीएल नीलामी और विजय हजारे ट्रॉफी की खबरें",
+  "title_en": "IPL auction and Vijay Hazare Trophy news",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की खबरों में आपका स्वागत है। आज की खेल खबरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "आईपीएल सन दो हज़ार सत्ताईस की आगामी मिनी नीलामी के लिए दो सौ बयासी खिलाड़ियों को शॉर्टलिस्ट किया गया है। इस नीलामी में छियासट खाली स्थानों के लिए बोलियां लगाई जाएंगी।",
+      "en": "Two hundred eighty-two players have been shortlisted for the upcoming IPL 2027 mini-auction. Bids will be placed for sixty-six vacant slots in this auction.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "विजय हजारे ट्रॉफी में तमिलनाडु के तेज गेंदबाज दीपेश ने अंतिम ओवर में शानदार गेंदबाजी का प्रदर्शन किया। उन्होंने आखिरी ओवर में केवल पंद्रह रन बचाते हुए शतकवीर पीयूष सिंह को बांधे रखा।",
+      "en": "In the Vijay Hazare Trophy, Tamil Nadu fast bowler Deepesh put on a brilliant bowling performance in the final over. He tied down centurion Piyush Singh while defending just fifteen runs in the last over.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "आईपीएल के इस मिनी नीलामी सत्र में क्या लगातार तीसरे साल पच्चीस करोड़ रुपये का आंकड़ा पार होगा। इस बार भी विदेशी खिलाड़ियों और घरेलू प्रतिभाओं पर बड़ी बोलियां लगने की उम्मीद है।",
+      "en": "Will the twenty-five crore rupee mark be breached for the third consecutive year in this IPL mini-auction season. Big bids are expected on foreign players and domestic talent this time too.",
+      "face": "shocked"
+    },
+    {
+      "who": "bot",
+      "text": "कल फिर मिलेंगे नई खबरों के साथ। चाय बॉट के इस कार्यक्रम को देखने के लिए आपका धन्यवाद।",
+      "en": "We will meet again tomorrow with new news. Thank you for watching this program of Chai Bot.",
+      "face": "love"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n☕ आईपीएल सन दो हज़ार सत्ताईस की मिनी नीलामी के लिए दो सौ बयासी खिलाड़ी चुने गए हैं।\n🏏 विजय हजारे ट्रॉफी में तमिलनाडु के गेंदबाज दीपेश ने अंतिम ओवर में शानदार गेंदबाजी की।\n💰 आईपीएल नीलामी में इस बार भी बड़ी बोलियां लगने की पूरी उम्मीद है।\n✨ कल की खेल खबरों के लिए हमारे साथ जुड़े रहें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "IPL 2027 mini-auction LIVE: 282 players set to go under the hammer; Ben Stokes in limelight",
+      "link": "https://www.thehindu.com/sport/cricket/indian-premier-league-2027-mini-auction-live-updates-december-16-2026/article71820743.ece"
+    },
+    {
+      "title": "Vijay Hazare Trophy: Important to bounce back after getting hit, says Tamil Nadu speedster Deepesh",
+      "link": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-important-to-bounce-back-after-getting-hit-says-tamil-nadu-speedster-deepesh/article71818592.ece"
+    },
+    {
+      "title": "IPL 2027 mini-auction preview: Will the ₹25-crore barrier be breached for the third consecutive year?",
+      "link": "https://www.thehindu.com/sport/cricket/ipl-2027-mini-auction-preview-will-the-25-crore-barrier-be-breached-for-the-third-consecutive-year/article71817838.ece"
+    }
+  ]
+}
