@@ -1,0 +1,58 @@
+{
+  "number": 296,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "चाय बॉट की अनोखी और अच्छी ख़बरें",
+  "title_en": "Chai Bot Good And Unusual News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की अच्छी और अनोखी ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's good and unusual news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "प्रसिद्ध शेफ़ संजीव कपूर अपने लोकप्रिय कार्यक्रम खाना खज़ाना के दूसरे चरण में लौट रहे हैं। वह इस बार पारंपरिक व्यंजनों को एक नए अंदाज़ में पेश करेंगे।",
+      "en": "Famous chef Sanjeev Kapoor is returning in the second phase of his popular show Khana Khazana. This time he will present traditional dishes in a new style.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "भारत के बाज़ार में टकीला की एक नई श्रृंखला बोडेगा सुप्रीम नंबर पांच पेश की गई है। यह मैक्सिको में सौ प्रतिशत ब्लू वेबर एगावे से तैयार की गई है।",
+      "en": "A new range of tequila named Bodega Suprema Number 5 has been introduced in the Indian market. It is prepared in Mexico from one hundred percent Blue Weber agave.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "सुवर्ण विधानसभा सौध के विज्ञान पार्क में पंद्रह हज़ार से अधिक विद्यार्थियों ने भ्रमण किया। बच्चों ने खेलों के माध्यम से विज्ञान और गणित की शिक्षा प्राप्त की।",
+      "en": "More than fifteen students visited the science park of Suvarna Vidhana Soudha. Children learned science and mathematics through games.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "आज की ख़बरें समाप्त हुईं। कल की ताज़ा ख़बरों के लिए हमारे साथ जुड़े रहिए।",
+      "en": "Today's news is over. Stay connected with us for tomorrow's fresh news.",
+      "face": "love"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n☕ शेफ़ संजीव कपूर अपने लोकप्रिय कार्यक्रम खाना खज़ाना के दूसरे चरण में पारंपरिक व्यंजनों को नए अंदाज़ में पेश करेंगे\n\n🇲🇽 मैक्सिको में तैयार की गई टकीला की नई श्रृंखला बोडेगा सुप्रीम नंबर पांच अब भारतीय बाज़ार में उपलब्ध है\n\n🔬 सुवर्ण विधानसभा सौध के विज्ञान पार्क में पंद्रह हज़ार से अधिक विद्यार्थियों ने खेलों के ज़रिए विज्ञान और गणित सीखा\n\nकल की ताज़ा ख़बरों के लिए हमें फ़ॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Chef Sanjeev Kapoor: Trusted recipes with a fresh approach at Khana Khazana Dobara",
+      "link": "https://www.thehindu.com/food/features/chef-sanjeev-kapoor-returns-on-youtube-with-indian-food-at-khana-khazana-dobara/article71813397.ece"
+    },
+    {
+      "title": "From Jalisco to Mumbai: The story of Bodega Suprema No. 5 tequila",
+      "link": "https://www.thehindu.com/food/features/from-jalisco-to-mumbai-the-story-of-bodega-suprema-no-5-tequila/article71760300.ece"
+    },
+    {
+      "title": "Over 15,000 students visited ‘Science Park’ in Suvarna Vidhana Soudha",
+      "link": "https://www.thehindu.com/news/national/karnataka/over-15000-students-visited-science-park-in-suvarna-vidhana-soudha-during-winter-session-of-karnataka-legislature-to-learn-science-and-mathematics-through-games/article71821336.ece"
+    }
+  ]
+}
