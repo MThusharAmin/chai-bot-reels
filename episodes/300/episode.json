@@ -1,0 +1,58 @@
+{
+  "number": 300,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "आज की अच्छी और अनोखी ख़बरें",
+  "title_en": "Today's Good and Unusual News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट के बुलेटिन में आपका स्वागत है। आइए सुनते हैं आज की अच्छी और अनोखी ख़बरें।",
+      "en": "Hello, welcome to Chai Bot's bulletin. Let us listen to today's good and unusual news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "जयपुर के तीन सौ वर्ष पूरे होने के उपलक्ष्य में तीसरा जयगढ़ हेरिटेज फ़ेस्टिवल आयोजित हो रहा है। अठारह से बीस दिसंबर तक चलने वाले इस उत्सव में रेगिस्तानी संगीत की प्रस्तुतियाँ होंगी।",
+      "en": "To mark three hundred years of Jaipur, the third Jaigarh Heritage Festival is being held. Desert musical traditions will be featured in this festival running from December eighteenth to twentieth.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "हैदराबाद की प्रसिद्ध रामोजी फ़िल्म सिटी ने अपनी स्थापना के तीन दशक पूरे कर लिए हैं। यह परिसर अब फ़िल्म निर्माण के साथ-साथ एक लोकप्रिय पारिवारिक मनोरंजन केंद्र बन चुका है।",
+      "en": "Hyderabad's famous Ramoji Film City has completed three decades. This complex has now evolved from film production into a popular family entertainment centre.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "हावड़ा के ऐतिहासिक वनस्पति उद्यान में तेईस करोड़ रुपये की लागत से पुरानी इमारतों का जीर्णोद्धार होगा। इस परियोजना के ज़रिये यहाँ एक संग्रहालय और शोध केंद्र स्थापित किया जाएगा।",
+      "en": "Historic structures at Howrah's botanical garden will be restored under a twenty-three crore rupee project. A museum and research centre will be established through this project.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "ऐसी ही सकारात्मक और दिलचस्प ख़बरों के लिए हमारे साथ जुड़े रहें, धन्यवाद।",
+      "en": "Stay connected with us for such positive and interesting news, thank you.",
+      "face": "love"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n✨ जयपुर के तीन सौ वर्ष के उत्सव के तहत तीसरा जयगढ़ हेरिटेज फ़ेस्टिवल आयोजित हो रहा है।\n🎬 हैदराबाद की रामोजी फ़िल्म सिटी ने पारिवारिक मनोरंजन के केंद्र के रूप में तीन दशक पूरे किए।\n🏛️ हावड़ा के वनस्पति उद्यान में तेईस करोड़ रुपये की लागत से ऐतिहासिक धरोहरों का जीर्णोद्धार होगा।\nरोज़ाना की ताज़ा और सकारात्मक ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Jaigarh turns 300 before Jaipur does, and two deserts are coming to play",
+      "link": "https://www.thehindu.com/life-and-style/travel/jaigarh-turns-300-before-jaipur-does-and-two-deserts-are-coming-to-play/article71821306.ece"
+    },
+    {
+      "title": "Hyderabad’s Ramoji Film City celebrates three decades: From movie magic to family entertainment",
+      "link": "https://www.thehindu.com/life-and-style/hyderabads-ramoji-film-city-celebrates-three-decades-from-movie-magic-to-family-entertainment/article71802739.ece"
+    },
+    {
+      "title": "Kolkata’s Botanical Garden to revive its historic Old Herbarium",
+      "link": "https://www.thehindu.com/life-and-style/kolkatas-botanical-garden-to-revive-its-historic-old-herbarium/article71686070.ece"
+    }
+  ]
+}
