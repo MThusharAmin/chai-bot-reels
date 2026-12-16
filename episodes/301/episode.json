@@ -1,0 +1,58 @@
+{
+  "number": 301,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "आज की बड़ी मनोरंजन ख़बरें",
+  "title_en": "Today's Top Entertainment News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट के बुलेटिन में आपका स्वागत है। आज की मनोरंजन ख़बरें सुनिए।",
+      "en": "Hello and welcome to Chai Bot's bulletin. Listen to today's entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "निन्यानवेवें ऑस्कर पुरस्कारों की सूची में क्रिस्टोफर नोलन की फ़िल्म दी ओडिसी सात श्रेणियों में आगे है। ड्यून पार्ट थ्री और प्रोजेक्ट हेल मैरी भी अन्य श्रेणियों में चुनी गई हैं।",
+      "en": "Christopher Nolan's film The Odyssey leads in seven categories on the 99th Oscars shortlist. Dune: Part Three and Project Hail Mary have also advanced in multiple categories.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "अभिनेता अजय देवगन की फ़िल्म रेंजर अब सन दो हज़ार सत्ताईस तक टल गई है। पहले यह फ़िल्म इसी वर्ष दिसंबर में आने वाली थी।",
+      "en": "Actor Ajay Devgn's film Ranger has now been postponed to the year 2027. Earlier, this film was scheduled to release in December this year.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "तेलुगु अभिनेता प्रभास ने निर्देशक जीथु माधवन के साथ अपनी नई फ़िल्म तय की है। जीथु माधवन ने हाल ही में अभिनेता सूर्या के साथ एक सफल फ़िल्म बनाई थी।",
+      "en": "Telugu actor Prabhas has signed his next film with director Jithu Madhavan. Jithu Madhavan recently made a hit film with actor Suriya.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कल के ताज़ा समाचारों के लिए हमें फ़ॉलो करना न भूलें। आपका दिन शुभ हो।",
+      "en": "Do not forget to follow us for tomorrow's latest news. Have a good day.",
+      "face": "happy"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 ऑस्कर पुरस्कारों की सूची में क्रिस्टोफर नोलन की फ़िल्म 'दी ओडिसी' सात श्रेणियों में आगे रही।\n🎥 अभिनेता अजय देवगन की फ़िल्म 'रेंजर' की रिलीज़ सन दो हज़ार सत्ताईस तक टली।\n🌟 तेलुगु अभिनेता प्रभास ने निर्देशक जीथु माधवन के साथ अपनी अगली फ़िल्म तय की।\nताज़ा ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Oscars 2027 shortlists: ‘The Odyssey’ leads with seven mentions as ‘Dune: Part Three’, ‘La Bola Negra’, ‘Project Hail Mary’ and more advance",
+      "link": "https://www.thehindu.com/entertainment/movies/oscars-2027-shortlists-the-odyssey-leads-with-seven-mentions-as-dune-part-three-la-bola-negra-project-hail-mary-and-more-advance/article71821291.ece"
+    },
+    {
+      "title": "Ajay Devgn’s ‘Ranger’ gets postponed to 2027",
+      "link": "https://www.thehindu.com/entertainment/movies/ajay-devgns-ranger-gets-postponed-to-2027/article71821208.ece"
+    },
+    {
+      "title": "‘PxJM’: Telugu superstar Prabhas teams up with Jithu Madhavan",
+      "link": "https://www.thehindu.com/entertainment/movies/prabhas-jithu-madhavan-pxjm-uv-creations-sandeep-reddy-vanga-spirit-fauzi-hanu-raghavapudi/article71821013.ece"
+    }
+  ]
+}
