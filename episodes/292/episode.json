@@ -1,0 +1,58 @@
+{
+  "number": 292,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "आज के मुख्य मनोरंजन समाचार",
+  "title_en": "Today's Top Entertainment News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज के मनोरंजन समाचार सुनिए।",
+      "en": "Hello, welcome to Chai Bot's news. Listen to today's entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "सिद्धार्थ आनंद द्वारा निर्देशित फ़िल्म किंग का नया ट्रेलर जारी हो गया है। इस फ़िल्म में अभिनेता शाहरुख़ ख़ान के साथ दीपिका पादुकोण, अनिल कपूर और सुहाना ख़ान मौजूद हैं।",
+      "en": "The new trailer for the film King, directed by Siddharth Anand, has been released. The film features actor Shah Rukh Khan alongside Deepika Padukone, Anil Kapoor, and Suhana Khan.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "फ़िल्म द हंट फ़ॉर गोलम का पहला ट्रेलर जारी कर दिया गया है। इसमें अभिनेता एंडी सर्किस गोलम के रूप में लौटे हैं और जेमी डोर्नन एरागॉर्न बने हैं।",
+      "en": "The first trailer for the film The Hunt for Gollum has been released. Actor Andy Serkis returns as Gollum, and Jamie Dornan appears as Aragorn.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "निर्देशक साहिल एच शाह की नई फ़िल्म बर्ड्स ऑन आइस लद्दाख़ पर आधारित है। यह फ़िल्म लद्दाख़ की आइस हॉकी संस्कृति को पर्दे पर दर्शाती है।",
+      "en": "Director Sahil H. Shah's new film Birds on Ice is based on Ladakh. The film portrays Ladakh's ice-hockey culture on screen.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "ताज़ा ख़बरों के लिए कल फिर मिलेंगे, हमारे साथ जुड़े रहिए।",
+      "en": "We will meet again tomorrow for fresh news, stay connected with us.",
+      "face": "happy"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 फ़िल्म 'किंग' का नया ट्रेलर जारी, शाहरुख़ ख़ान के साथ दिखेंगे कई प्रमुख सितारे।\n🎬 'द हंट फ़ॉर गोलम' के पहले ट्रेलर में एंडी सर्किस और जेमी डोर्नन आए नज़र।\n🏒 लद्दाख़ की आइस हॉकी संस्कृति को दर्शाती साहिल एच शाह की फ़िल्म 'बर्ड्स ऑन आइस'।\nहर रोज़ ताज़ा ख़बरों के लिए हमारे पेज को फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "‘King’ trailer: A ruthless Shah Rukh Khan in Siddharth Anand’s action thriller",
+      "link": "https://www.thehindu.com/entertainment/movies/king-trailer-shah-rukh-khan-king-srk-suhana-khan-deepika-padukone-siddharth-anand-anil-kapoor/article71816912.ece"
+    },
+    {
+      "title": "‘The Hunt for Gollum’ trailer: Jamie Dornan takes over as Aragorn as Andy Serkis returns to Middle-earth",
+      "link": "https://www.thehindu.com/entertainment/movies/the-hunt-for-gollum-trailer-jamie-dornan-takes-over-as-aragorn-as-andy-serkis-returns-to-middle-earth/article71817756.ece"
+    },
+    {
+      "title": "‘Birds on Ice’: Sahil H. Shah’s new feature film is a deep dive into Ladakh’s ice-hockey culture",
+      "link": "https://www.thehindu.com/entertainment/movies/birds-on-ice-movie-2026-sahil-h-shah-ladakh-ice-hockey-culture/article71817274.ece"
+    }
+  ]
+}
