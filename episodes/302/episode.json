@@ -1,0 +1,58 @@
+{
+  "number": 302,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "आज के मुख्य खेल समाचार",
+  "title_en": "Today's Top Sports News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की चौपाल पर आपका स्वागत है। आइए सुनते हैं आज के प्रमुख खेल समाचार।",
+      "en": "Hello, welcome to Chai Bot's stall. Let us hear today's top sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "दूसरे एकदिवसीय मैच में भारत ने श्रीलंका को हरा दिया है। सलामी बल्लेबाज रोहित शर्मा ने एक सौ उन्यासी रनों की शानदार पारी खेली।",
+      "en": "India defeated Sri Lanka in the second ODI. Opening batter Rohit Sharma played a brilliant knock of 179 runs.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "इंडियन प्रीमियर लीग की नीलामी में मथीशा पथिराना सबसे महंगे खिलाड़ी बने। मुंबई इंडियंस ने उन्हें अट्ठाईस करोड़ रुपये में खरीदा।",
+      "en": "Matheesha Pathirana became the most expensive player in the IPL auction. Mumbai Indians bought him for twenty-eight crore rupees.",
+      "face": "shocked"
+    },
+    {
+      "who": "bot",
+      "text": "विजय हजारे ट्रॉफी में अभिराथ के शतक से हैदराबाद ने जीत हासिल की। वहीं मुंबई ने जम्मू और कश्मीर को पराजित किया।",
+      "en": "Hyderabad secured a win in the Vijay Hazare Trophy powered by Abhirath's century, while Mumbai defeated Jammu and Kashmir.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "खेल जगत की ऐसी ही ताज़ा खबरों के लिए हमसे जुड़े रहें और हमें फॉलो करें। धन्यवाद।",
+      "en": "Stay tuned and follow us for more fresh sports updates. Thank you.",
+      "face": "love"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n🏏 दूसरे एकदिवसीय मैच में रोहित शर्मा के शानदार एक सौ उन्यासी रनों की मदद से भारत ने जीत दर्ज की।\n💰 आईपीएल नीलामी में मुंबई इंडियंस ने मथीशा पथिराना को अट्ठाईस करोड़ रुपये में खरीदा।\n🏆 विजय हजारे ट्रॉफी में हैदराबाद और मुंबई की टीमों ने अपने मुकाबलों में जीत हासिल की।\n\nरोजाना ऐसी ही खेल खबरों के लिए हमें फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "IND vs SL second ODI: Rohit dazzles as Men in Blue draw level",
+      "link": "https://www.thehindu.com/sport/cricket/india-vs-sri-lanka-second-odi-rohit-dazzles-as-men-in-blue-draw-level/article71824371.ece"
+    },
+    {
+      "title": "IPL mini auction: Pathirana, Siddharth fetch record bids; Baker strikes it rich",
+      "link": "https://www.thehindu.com/sport/cricket/ipl-mini-auction-pathirana-siddharth-fetch-record-bids-baker-strikes-it-rich/article71824041.ece"
+    },
+    {
+      "title": "Vijay Hazare Trophy: Abhirath’s big ton highlights Hyderabad’s convincing win",
+      "link": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-abhiraths-big-ton-highlights-hyderabads-convincing-win/article71823727.ece"
+    }
+  ]
+}
