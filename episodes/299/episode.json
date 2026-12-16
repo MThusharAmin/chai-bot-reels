@@ -1,0 +1,58 @@
+{
+  "number": 299,
+  "format": "news",
+  "category": "tech",
+  "category_hi": "तकनीक और गैजेट्स",
+  "category_en": "Tech & Gadgets",
+  "title": "तकनीक और कृत्रिम बुद्धिमत्ता की मुख्य ख़बरें",
+  "title_en": "Top Tech and Artificial Intelligence News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की तकनीक और गैजेट्स की ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's tech and gadgets news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "दिल्ली राष्ट्रीय राजधानी क्षेत्र भारत में उबर का सबसे व्यस्त बाज़ार बन गया है। साप्ताहिक चार्ट के अनुसार शुक्रवार को सबसे अधिक दैनिक यात्राएं दर्ज की गईं।",
+      "en": "Delhi NCR has become Uber's busiest market in India. According to the weekly chart, Friday logged the highest daily trips.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "मेटा का म्य़ूज़ कृत्रिम बुद्धिमत्ता उपकरण भारत में आ गया है। यह एप्लीकेशन और व्हाट्सएप के माध्यम से एप्पल के आईओएस पर शुरू हो रहा है।",
+      "en": "Meta's Muse AI tool has arrived in India. It is rolling out on Apple iOS via app and WhatsApp.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "फ्लोरिडा ने निजता संबंधी चिंताओं के कारण मेटा के म्य़ूज़ कृत्रिम बुद्धिमत्ता एजेंट की जांच शुरू कर दी है। अधिकारियों ने मेटा प्लेटफॉर्म्स को एक समन भेजा है।",
+      "en": "Florida has begun investigating Meta's Muse AI agent due to privacy concerns. Officials have sent a subpoena to Meta Platforms.",
+      "face": "shocked"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा तकनीकी ख़बरों के लिए हमारे साथ जुड़े रहें। चाय का आनंद लेते रहें और ख़बरें सुनते रहें।",
+      "en": "Stay connected with us for tomorrow's fresh tech news. Keep enjoying tea and listening to the news.",
+      "face": "love"
+    }
+  ],
+  "caption": "तकनीक और गैजेट्स ☕🤖\n\n☕ दिल्ली राष्ट्रीय राजधानी क्षेत्र भारत में उबर का सबसे व्यस्त बाज़ार बना\n🤖 मेटा का म्य़ूज़ कृत्रिम बुद्धिमत्ता उपकरण ऐप और व्हाट्सएप के ज़रिए भारत आया\n🔍 फ्लोरिडा ने निजता चिंताओं के कारण मेटा के म्य़ूज़ एजेंट की जांच शुरू की\n📱 दैनिक तकनीकी और गैजेट्स की ख़बरों के लिए फ़ॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #technews #gadgets #तकनीक #smartphone",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "How India Ubered 2026? Delhi NCR Uber’s busiest market in India",
+      "link": "https://www.thehindu.com/sci-tech/technology/how-india-ubered-2026-delhi-ncr-ubers-busiest-market-in-india/article71821710.ece"
+    },
+    {
+      "title": "Meta’s Muse AI comes to India via app and WhatsApp",
+      "link": "https://www.thehindu.com/sci-tech/technology/metas-muse-ai-comes-to-india-via-app-and-whatsapp/article71821121.ece"
+    },
+    {
+      "title": "Florida joins U.S. states investigating Meta's Muse AI agent over privacy concerns",
+      "link": "https://www.thehindu.com/sci-tech/technology/florida-joins-states-investigating-metas-muse-ai-agent-over-privacy-concerns/article71816445.ece"
+    }
+  ]
+}
