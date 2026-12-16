@@ -1,0 +1,58 @@
+{
+  "number": 298,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "विजय हजारे ट्रॉफी और आईपीएल नीलामी की मुख्य खबरें",
+  "title_en": "Vijay Hazare Trophy and IPL Auction main news",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की खेल ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "आईपीएल दो हज़ार सत्ताईस की नीलामी में मथीषा पथिराना को मुंबई इंडियंस ने खरीदा। इस अनुबंध ने ऋषभ पंत के रिकॉर्ड को पीछे छोड़ दिया।",
+      "en": "In the IPL 2027 auction, Matheesha Pathirana was bought by Mumbai Indians. This signing surpassed Rishabh Pant's record.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "विजय हजारे ट्रॉफी में कर्नाटक के कप्तान स्मरण ने शानदार शतक लगाया। उनकी टीम ने वीजेडी नियम से मुकाबला अपने नाम किया।",
+      "en": "In the Vijay Hazare Trophy, Karnataka captain Smaran scored a brilliant century. His team won the match by the VJD method.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "एक अन्य मैच में पंजाब ने दिल्ली के खिलाफ तीन सौ छब्बीस रन का लक्ष्य हासिल किया। इसमें अनमोलप्रीत ने छानबे रन बनाए।",
+      "en": "In another match, Punjab chased down the target of 326 against Delhi. In this, Anmolpreet scored ninety-six runs.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल फिर मिलेंगे, कृपया कल की खबरों के लिए हमें फॉलो करें।",
+      "en": "We will meet again tomorrow, please follow us for tomorrow's news.",
+      "face": "love"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\nआईपीएल नीलामी में मथीषा पथिराना को मुंबई इंडियंस ने खरीदा\nविजय हजारे ट्रॉफी में कर्नाटक के कप्तान स्मरण ने लगाया शतक\nपंजाब की टीम ने दिल्ली के खिलाफ हासिल किया बड़ा लक्ष्य\nकल की खबरों के लिए हमें फॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "IPL 2027 auction: List of sold, unsold players",
+      "link": "https://www.thehindu.com/sport/cricket/ipl-auction-2027-list-of-sold-unsold-players-indian-premier-league/article71821815.ece"
+    },
+    {
+      "title": "Vijay Hazare Trophy: Smaran’s classy ton helps Karnataka edge Bengal",
+      "link": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-smarans-classy-ton-helps-karnataka-edge-bengal/article71823105.ece"
+    },
+    {
+      "title": "Vijay Hazare Trophy: Saharan, Anmolpreet combine to steer Punjab past Delhi",
+      "link": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-saharan-anmolpreet-combine-to-steer-punjab-past-delhi/article71823234.ece"
+    }
+  ]
+}
