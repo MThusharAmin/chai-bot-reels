@@ -1,0 +1,58 @@
+{
+  "number": 304,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "आज की अच्छी और अनोखी ख़बरें",
+  "title_en": "Today's Good and Unique Stories",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़ास ख़बरों में आपका स्वागत है। आज की अच्छी और अनोखी ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot's special bulletin. Listen to today's good and unique stories.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "बेंगलुरु के रसोइये पारंपरिक क्रिसमस भोज को आधुनिक और क्षेत्रीय रंग दे रहे हैं। इस ख़ास अवसर पर गोवा के विंदालू से लेकर क्रिसमस सुशी रोल तक परोसे जा रहे हैं।",
+      "en": "Chefs in Bengaluru are giving a modern and regional touch to the traditional Christmas feast. On this festive occasion, offerings range from Goan vindaloo to Christmas sushi rolls.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "चेन्नई के एक परिधान ब्रांड ने असम के अहिंसा रेशम को नए ढंग से तैयार किया है। इसमें इकत, जामदानी और कलमकारी जैसी पारंपरिक भारतीय शैलियों का सुंदर मेल किया गया है।",
+      "en": "A Chennai-based fashion label has reimagined Assam's ahimsa silk for contemporary wear. It blends this silk with traditional Indian crafts like ikat, jamdani, and kalamkari.",
+      "face": "love"
+    },
+    {
+      "who": "bot",
+      "text": "गायक सिक्किल गुरुचरण और अनिल श्रीनिवासन तमिल गीतों को मंच पर प्रस्तुत करेंगे। इस कार्यक्रम में बच्चे सुब्रमण्य भारती द्वारा रचित आधुनिक तमिल गीत गाएंगे।",
+      "en": "Musicians Sikkil Gurucharan and Anil Srinivasan will present Tamil songs on stage. Children will also sing contemporary Tamil songs composed by Subramania Bharati at the event.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "देश और दुनिया की ऐसी ही रोचक ख़बरों के लिए हमारे साथ जुड़े रहिए।",
+      "en": "Stay connected with us for more such interesting stories from around the nation and the world.",
+      "face": "happy"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n🍱 बेंगलुरु के क्रिसमस भोज में जुड़ा क्षेत्रीय और आधुनिक व्यंजनों का अनूठा स्वाद।\n🧵 असम के अहिंसा रेशम और पारंपरिक बुनाई शैलियों का नया संगम।\n🎶 मंच पर गूंजेंगे सुब्रमण्य भारती द्वारा रचित आधुनिक तमिल गीत।\nप्रतिदिन की ताज़ा ख़बरों के लिए हमें फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Forget the classic roast; Bengaluru's chefs are reimagining the Christmas table",
+      "link": "https://www.thehindu.com/food/features/forget-the-classic-roast-bengalurus-chefs-are-reimagining-the-christmas-table/article71813301.ece"
+    },
+    {
+      "title": "How Chennai-based Ereena is reimagining eri silk for contemporary wardrobes",
+      "link": "https://www.thehindu.com/life-and-style/fashion/how-chennai-based-ereena-is-reimagining-eri-silk-for-contemporary-wardrobes/article71821248.ece"
+    },
+    {
+      "title": "Sikkil Gurucharan and Anil Srinivasan bring Madhan Karky’s Tamil songs to the stage",
+      "link": "https://www.thehindu.com/entertainment/music/sikkil-gurucharan-and-anil-srinivasan-bring-madhan-karkys-tamil-songs-to-the-stage/article71816607.ece"
+    }
+  ]
+}
