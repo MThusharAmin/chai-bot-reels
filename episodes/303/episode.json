@@ -1,0 +1,58 @@
+{
+  "number": 303,
+  "format": "news",
+  "category": "tech",
+  "category_hi": "तकनीक और गैजेट्स",
+  "category_en": "Tech & Gadgets",
+  "title": "नई तकनीक और सुरक्षा नियंत्रण की मुख्य ख़बरें",
+  "title_en": "Key News on New Technology and Safety Controls",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की तकनीक और गैजेट्स की ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's tech and gadgets news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "मेटा ने संयुक्त राज्य अमेरिका में इंस्टाग्राम और फेसबुक पर किशोरों के लिए सुरक्षा नियंत्रण शुरू किए हैं। इसके तहत स्क्रॉल ब्रेक और समकालिक फीड नियंत्रण दिए जा रहे हैं।",
+      "en": "Meta has launched safety controls for teens on Instagram and Facebook in the United States, providing scroll breaks and chronological feed controls.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "गूगल ने कहा है कि वह संघीय व्यापार आयोग के साथ एक अरब डॉलर के समझौते के बाद स्कूलों को अपने खोज इंजन में कृत्रिम बुद्धिमत्ता सुविधाओं को बंद करने की अनुमति देगा।",
+      "en": "Google said it will let schools turn off AI features in its search engine following a $1 billion settlement with the Federal Trade Commission.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "एंथ्रोपिक, ओपनएआई और मेटा ने बताया है कि एक रूसी फर्म ने यूक्रेन में लड़ने के लिए विदेशी पुरुषों को लुभाने के वास्ते कृत्रिम बुद्धिमत्ता का उपयोग किया।",
+      "en": "Anthropic, OpenAI, and Meta said a Russian firm used AI to lure foreign men to fight in Ukraine.",
+      "face": "shocked"
+    },
+    {
+      "who": "bot",
+      "text": "आज की चाय के साथ बस इतना ही। कल की ताज़ा ख़बरों के लिए हमारे साथ बने रहिए।",
+      "en": "That is all with today's tea. Stay tuned with us for tomorrow's fresh news.",
+      "face": "happy"
+    }
+  ],
+  "caption": "तकनीक और गैजेट्स ☕🤖\n\n☕ मेटा ने अमरीका में इंस्टाग्राम और फेसबुक पर किशोरों के लिए नए सुरक्षा नियंत्रण शुरू किए हैं\n🤖 गूगल संघीय व्यापार आयोग के समझौते के बाद स्कूलों को कृत्रिम बुद्धिमत्ता सुविधाएं बंद करने की अनुमति देगा\n💻 एंथ्रोपिक, ओपनएआई और मेटा के अनुसार एक रूसी फर्म ने विदेशी पुरुषों को लुभाने के लिए कृत्रिम बुद्धिमत्ता का उपयोग किया\n✨ कल की ताज़ा तकनीकी ख़बरों के लिए हमें फ़ॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #technews #gadgets #तकनीक #smartphone",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Meta launches teen safety controls for Instagram, Facebook in U.S.",
+      "link": "https://www.thehindu.com/sci-tech/technology/meta-launches-teen-safety-controls-for-instagram-facebook-in-us/article71825578.ece"
+    },
+    {
+      "title": "Google says it will let schools turn off its AI features following a $1 billion settlement",
+      "link": "https://www.thehindu.com/sci-tech/technology/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1-billion-settlement/article71825559.ece"
+    },
+    {
+      "title": "Anthropic, OpenAI, and Meta say Russian firm used AI to lure foreign men to fight in Ukraine",
+      "link": "https://www.thehindu.com/sci-tech/technology/anthropic-openai-and-meta-say-russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine/article71820806.ece"
+    }
+  ]
+}

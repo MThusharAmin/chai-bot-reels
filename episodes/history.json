@@ -3187,5 +3187,16 @@
       "https://www.thehindu.com/sport/cricket/ipl-mini-auction-pathirana-siddharth-fetch-record-bids-baker-strikes-it-rich/article71824041.ece",
       "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-abhiraths-big-ton-highlights-hyderabads-convincing-win/article71823727.ece"
     ]
+  },
+  {
+    "number": 303,
+    "format": "news",
+    "category": "tech",
+    "title": "नई तकनीक और सुरक्षा नियंत्रण की मुख्य ख़बरें",
+    "links": [
+      "https://www.thehindu.com/sci-tech/technology/meta-launches-teen-safety-controls-for-instagram-facebook-in-us/article71825578.ece",
+      "https://www.thehindu.com/sci-tech/technology/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1-billion-settlement/article71825559.ece",
+      "https://www.thehindu.com/sci-tech/technology/anthropic-openai-and-meta-say-russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine/article71820806.ece"
+    ]
   }
 ]
