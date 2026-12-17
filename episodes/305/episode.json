@@ -1,0 +1,58 @@
+{
+  "number": 305,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "आज के मुख्य मनोरंजन समाचार",
+  "title_en": "Today's Top Entertainment News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार। चाय बॉट के समाचार बुलेटिन में आपका स्वागत है, आज की मनोरंजन ख़बरें सुनिए।",
+      "en": "Hello. Welcome to Chai Bot's news bulletin, listen to today's entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "अभिनेता रजनीकांत ने कोलकाता अंतर्राष्ट्रीय फ़िल्म महोत्सव का उद्घाटन किया है। इस समारोह में अभिनेता विक्टर बनर्जी को सम्मानित किया गया और आयरिश फ़िल्म पाँच सौ माइल्स दिखाई गई।",
+      "en": "Actor Rajinikanth inaugurated the Kolkata International Film Festival. Actor Victor Banerjee was honoured at this event, and the Irish film Five Hundred Miles was screened.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "अभिनेत्री अनीत पड्डा की नई हॉरर कॉमेडी फ़िल्म शक्ति शालिनी की प्रदर्शन तिथि तय हो गई है। आदित्य सरपोतदार द्वारा निर्देशित इस फ़िल्म का निर्माण मैडॉक फ़िल्म्स ने किया है।",
+      "en": "The release date for actress Aneet Padda's new horror-comedy film Shakti Shalini has been locked. Directed by Aditya Sarpotdar, this film is produced by Maddock Films.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "केरल में सिनेमाघरों को तमिल, हिंदी और अंग्रेज़ी फ़िल्मों की सफलता से बड़ी राहत मिली है। फ़िल्म प्रदर्शक संगठन के अनुसार इन अन्य भाषाई फ़िल्मों ने बॉक्स ऑफ़िस पर अच्छा व्यवसाय किया है।",
+      "en": "In Kerala, cinema halls have received significant relief from the success of Tamil, Hindi, and English films. According to the film exhibitors organisation, these other language films did good business at the box office.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "ताज़ा ख़बरों के लिए हमारे साथ जुड़े रहिए। कल फिर मिलेंगे, धन्यवाद।",
+      "en": "Stay tuned with us for fresh news. See you again tomorrow, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 अभिनेता रजनीकांत ने कोलकाता अंतर्राष्ट्रीय फ़िल्म महोत्सव का उद्घाटन किया और विक्टर बनर्जी सम्मानित हुए।\n👻 अनीत पड्डा की नई फ़िल्म 'शक्ति शालिनी' की प्रदर्शन तिथि तय हुई।\n🍿 केरल के सिनेमाघरों को तमिल, हिंदी और अंग्रेज़ी फ़िल्मों से मिली बड़ी राहत।\nदैनिक समाचारों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Rajinikanth opens Kolkata International Film Festival; Victor Banerjee honoured",
+      "link": "https://www.thehindu.com/news/national/west-bengal/rajinikanth-inaugurates-kolkata-international-film-festival-victor-banerjee-honoured/article71823666.ece"
+    },
+    {
+      "title": "‘Shakti Shalini’: Aneet Padda’s horror-comedy locks release date",
+      "link": "https://www.thehindu.com/entertainment/movies/shakti-shalini-release-date-aneet-padda-horror-comedy-saiyaara-maddock-films-maddock-horror-comedy-universe/article71821177.ece"
+    },
+    {
+      "title": "How popular non-Malayalam films have brought relief to cinema halls in Keralam amid box-office dry spells",
+      "link": "https://www.thehindu.com/news/national/kerala/how-popular-non-malayalam-films-have-brought-relief-to-cinema-halls-in-keralam-amid-box-office-dry-spells/article71826337.ece"
+    }
+  ]
+}
