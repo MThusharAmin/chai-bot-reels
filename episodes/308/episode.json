@@ -1,0 +1,58 @@
+{
+  "number": 308,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "क्रिसमस की अनोखी और सुंदर तैयारियाँ",
+  "title_en": "Unique and Beautiful Christmas Preparations",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की अच्छी और अनोखी ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's good and unusual news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "डिज़ाइनर मारिया अब्राहम ने क्रिसमस के लिए विशेष कपड़ों का संग्रह पेश किया है। ये हाथ से मुद्रित कपड़े मौसमी रंगों में उपलब्ध हैं।",
+      "en": "Designer Maria Abraham has presented a special clothing collection for Christmas. These hand-printed clothes are available in seasonal colors.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "मुंबई में लवबर्ड्स फैशन लेबल ने क्रिसमस ट्री को एक नया रूप दिया है। इसमें बोल्ड ज्यामिति और चंचल रूपों का उपयोग किया गया है।",
+      "en": "In Mumbai, fashion label Lovebirds has given a new look to the Christmas tree. It uses bold geometry and playful forms.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "तिरुवनंतपुरम की गिफ्टी ब्राइट अपनी इकाई में हस्तनिर्मित क्रिसमस सजावट तैयार कर रही हैं। इनमें पुरानी शैली की घंटियाँ और देहाती सजावट शामिल हैं।",
+      "en": "Gifty Bright from Thiruvananthapuram is making handcrafted Christmas decor in her unit. These include vintage bells and rustic decor.",
+      "face": "love"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा ख़बरों के लिए हमें फ़ॉलो करना न भूलें। अपनी गरम चाय का आनंद लें।",
+      "en": "Do not forget to follow us for tomorrow's fresh news. Enjoy your hot tea.",
+      "face": "happy"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n🎄 डिज़ाइनर मारिया अब्राहम ने क्रिसमस के लिए विशेष कपड़ों का संग्रह पेश किया है\n✨ मुंबई में लवबर्ड्स फैशन लेबल ने अनोखे डिज़ाइन के साथ क्रिसमस ट्री को नया रूप दिया है\n🎁 तिरुवनंतपुरम की गिफ्टी ब्राइट हस्तनिर्मित क्रिसमस सजावट और पुरानी शैली की घंटियाँ तैयार कर रही हैं\nरोज़ाना ऐसी ही अच्छी और अनोखी ख़बरों के लिए हमें फ़ॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Designer Maria Abraham’s special Christmas collection of tie-up tops",
+      "link": "https://www.thehindu.com/news/cities/Thiruvananthapuram/christmas-collection-tie-up-tops-designer-maria-abraham/article71817523.ece"
+    },
+    {
+      "title": "In Mumbai, fashion label Lovebirds gives the Christmas tree a design makeover",
+      "link": "https://www.thehindu.com/life-and-style/fashion/in-mumbai-fashion-label-lovebirds-gives-the-christmas-tree-a-design-makeover/article71819483.ece"
+    },
+    {
+      "title": "Gifty Bright from Thiruvananthapuram on her handcrafted Christmas decor",
+      "link": "https://www.thehindu.com/news/cities/Thiruvananthapuram/gifty-bright-thiruvananthapuram-handcrafted-christmas-decor/article71817056.ece"
+    }
+  ]
+}
