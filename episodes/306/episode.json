@@ -1,0 +1,58 @@
+{
+  "number": 306,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "आज की प्रमुख खेल ख़बरें",
+  "title_en": "Today's Top Sports News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट के समाचार बुलेटिन में आपका स्वागत है। आइए सुनते हैं आज की खेल ख़बरें।",
+      "en": "Hello and welcome to Chai Bot's news bulletin. Let us hear today's sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "भारत ने दूसरे एकदिवसीय मैच में श्रीलंका के खिलाफ शानदार जीत दर्ज की। इस मुकाबले में रोहित शर्मा की बल्लेबाजी और मोहम्मद सिराज के प्रदर्शन ने सबका दिल जीत लिया।",
+      "en": "India registered a brilliant win against Sri Lanka in the second ODI. Rohit Sharma's batting and Mohammed Siraj's performance lit up this match.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "आयरलैंड वर्ष दो हज़ार सत्ताईस में भारतीय महिला क्रिकेट टीम की मेज़बानी करेगा। इक्कीस साल के अंतराल के बाद दोनों टीमों के बीच यह ऐतिहासिक श्रृंखला खेली जाएगी।",
+      "en": "Ireland will host the Indian women's cricket team in the year 2027. This historic series will be played after an interval of 21 years.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "इंडियन प्रीमियर लीग की नीलामी में दिल्ली कैपिटल्स ने सन्नी बेकर को चौबीस करोड़ रुपये में खरीदा। वे इस लीग के इतिहास में सबसे महंगे इंग्लैंड के खिलाड़ी बने हैं।",
+      "en": "In the Indian Premier League auction, Delhi Capitals bought Sonny Baker for twenty-four crore rupees. He became the most expensive England player in the league's history.",
+      "face": "shocked"
+    },
+    {
+      "who": "bot",
+      "text": "खेल जगत की ताज़ा जानकारी के लिए इस चैनल को फ़ॉलो करें। कल फिर मिलेंगे, धन्यवाद।",
+      "en": "Follow this channel for the latest sports updates. See you again tomorrow, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n🏏 भारत ने श्रीलंका के खिलाफ दूसरे एकदिवसीय मैच में जीत दर्ज की।\n🏏 भारतीय महिला टीम वर्ष दो हज़ार सत्ताईस में आयरलैंड का ऐतिहासिक दौरा करेगी।\n🏏 सन्नी बेकर बने इंडियन प्रीमियर लीग इतिहास के सबसे महंगे इंग्लैंड के खिलाड़ी।\nरोज़ाना के समाचार बुलेटिन के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Rohit’s batting masterclass and Siraj’s big heart lights up India’s win in the second ODI against Sri Lanka",
+      "link": "https://www.thehindu.com/sport/cricket/rohits-batting-masterclass-and-sirajs-big-heart-lights-up-indias-win-in-the-second-odi-against-sri-lanka/article71826474.ece"
+    },
+    {
+      "title": "Ireland to host India women for first time in 21 years in landmark 2027 series",
+      "link": "https://www.thehindu.com/sport/cricket/ireland-to-host-india-women-for-first-time-in-21-years-in-landmark-2027-series/article71826478.ece"
+    },
+    {
+      "title": "IPL riches won't distract Baker from England duties, says Root",
+      "link": "https://www.thehindu.com/sport/cricket/ipl-riches-wont-distract-baker-from-england-duties-says-root/article71826043.ece"
+    }
+  ]
+}
