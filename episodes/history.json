@@ -3275,5 +3275,16 @@
       "https://www.thehindu.com/sport/cricket/australia-vs-new-zealand-second-test-in-adelaide-day-2/article71830496.ece",
       "https://www.thehindu.com/sport/cricket/consortium-completes-acquisition-of-rcb/article71828576.ece"
     ]
+  },
+  {
+    "number": 311,
+    "format": "news",
+    "category": "tech",
+    "title": "तकनीक की दुनिया की ताज़ा ख़बरें",
+    "links": [
+      "https://www.thehindu.com/sci-tech/technology/google-launches-gemini-live-1-and-gemini-live-duplex-1/article71830141.ece",
+      "https://www.thehindu.com/sci-tech/technology/anthropic-rolls-out-dictation-tool-for-desktop-expands-language-support/article71829689.ece",
+      "https://www.thehindu.com/business/Industry/artificial-intelligence-data-centres-are-getting-digital-twins-before-they-are-built/article71826262.ece"
+    ]
   }
 ]

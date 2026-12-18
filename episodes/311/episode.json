@@ -1,0 +1,58 @@
+{
+  "number": 311,
+  "format": "news",
+  "category": "tech",
+  "category_hi": "तकनीक और गैजेट्स",
+  "category_en": "Tech & Gadgets",
+  "title": "तकनीक की दुनिया की ताज़ा ख़बरें",
+  "title_en": "Latest Updates from the Tech World",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की तकनीक से जुड़ी मुख्य ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's top tech stories.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "गूगल ने जेमिनी लाइव एक और जेमिनी लाइव डुप्लेक्स एक की शुरुआत की है। यह सुविधा वास्तविक समय में स्वाभाविक बातचीत और वीडियो पर केंद्रित है।",
+      "en": "Google has launched Gemini Live 1 and Gemini Live Duplex 1. This feature focuses on natural, real-time conversation and video.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "एंथ्रोपिक ने कंप्यूटर के लिए डिक्टेशन टूल जारी किया है और भाषा समर्थन का विस्तार किया है। उपभोक्ता आवाज़ के ज़रिये क्लॉड से स्लाइड बनाने का काम ले सकते हैं।",
+      "en": "Anthropic has rolled out a dictation tool for desktop and expanded language support. Users can ask Claude to build slides using voice.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "डेलॉयट इंडिया, एचसीएलटेक और ओला इलेक्ट्रिक डेटा केंद्रों के आभासी मॉडल विकसित कर रही हैं। इसका उद्देश्य कृत्रिम बुद्धिमत्ता प्रणालियों की ऊर्जा और शीतलन से जुड़ी जटिलताओं को समझना है।",
+      "en": "Deloitte India, HCLTech, and Ola Electric are developing virtual models of data centres. The goal is to address the complexities of powering and cooling AI systems.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "तकनीक की दुनिया की रोज़ाना ख़बरों के लिए हमें फॉलो करना न भूलें। धन्यवाद।",
+      "en": "Do not forget to follow us for daily updates from the tech world. Thank you.",
+      "face": "love"
+    }
+  ],
+  "caption": "तकनीक और गैजेट्स ☕🤖\n\n🤖 गूगल ने पेश किए जेमिनी लाइव एक और जेमिनी लाइव डुप्लेक्स एक।\n🎙️ एंथ्रोपिक ने कंप्यूटर के लिए जारी किया नया डिक्टेशन टूल।\n💻 कंपनियाँ तैयार कर रही हैं एआई डेटा केंद्रों के आभासी मॉडल।\nतकनीक की ताज़ा ख़बरों के लिए हमारे पेज को ज़रूर फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #technews #gadgets #तकनीक #smartphone",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Google launches Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://www.thehindu.com/sci-tech/technology/google-launches-gemini-live-1-and-gemini-live-duplex-1/article71830141.ece"
+    },
+    {
+      "title": "Anthropic rolls out dictation tool for desktop, expands language support",
+      "link": "https://www.thehindu.com/sci-tech/technology/anthropic-rolls-out-dictation-tool-for-desktop-expands-language-support/article71829689.ece"
+    },
+    {
+      "title": "Artificial Intelligence data centres are getting digital twins before they are built",
+      "link": "https://www.thehindu.com/business/Industry/artificial-intelligence-data-centres-are-getting-digital-twins-before-they-are-built/article71826262.ece"
+    }
+  ]
+}
