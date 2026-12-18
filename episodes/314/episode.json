@@ -1,0 +1,58 @@
+{
+  "number": 314,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "आज के मुख्य मनोरंजन समाचार",
+  "title_en": "Today's Top Entertainment News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट के बुलेटिन में आपका स्वागत है। आज के मुख्य मनोरंजन समाचार सुनिए।",
+      "en": "Hello, welcome to Chai Bot's bulletin. Listen to today's top entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "लद्दाखी फ़िल्म निर्माता स्तांज़िन जिगमेत की चौदह मिनट की लघु फ़िल्म 'द ड्रैगन लेटर' निन्यानवेवें अकादमी पुरस्कारों के लिए चुनी गई है। वे इसके प्रचार में जुटे हैं।",
+      "en": "Ladakhi filmmaker Stanzin Jigmet's fourteen-minute short film 'The Dragon Letter' has been shortlisted for the 99th Academy Awards. He is campaigning for it.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "अभिनेत्री यामी गौतम की नई फ़िल्म 'चोर निकल के भागा दो' की समीक्षा सामने आई है। समीक्षकों के अनुसार यह फ़िल्म कई अप्रत्याशित मोड़ों से भरी हुई है।",
+      "en": "The review of actress Yami Gautam's new film 'Chor Nikal Ke Bhaga 2' is out. According to reviewers, the film is packed with many unexpected twists.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "अभिनेता गोविंद कृष्णा ने फ़िल्म 'कॉस्मिक सैमसन' में सैवियो नाम के खलनायक की भूमिका निभाई है। उन्होंने इसे अपने जीवन का एक महत्वपूर्ण अवसर बताया।",
+      "en": "Actor Govind Krishna played the villain named Savio in the film 'Cosmic Samson'. He called it a significant break in his career.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "सिनेमा जगत की ताज़ा ख़बरों के लिए कल फिर मिलेंगे, हमारे साथ जुड़े रहिए।",
+      "en": "We will meet again tomorrow for the latest cinema news, stay connected with us.",
+      "face": "happy"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 लद्दाखी निर्देशक स्तांज़िन जिगमेत की लघु फ़िल्म 'द ड्रैगन लेटर' ऑस्कर की दौड़ में शामिल हुई।\n🎥 यामी गौतम अभिनीत नई फ़िल्म 'चोर निकल के भागा दो' की समीक्षा सामने आई।\n🌟 अभिनेता गोविंद कृष्णा ने फ़िल्म 'कॉस्मिक सैमसन' में खलनायक की भूमिका पर बात की।\nदैनिक मनोरंजन समाचारों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "‘The Dragon Letter’: How Ladakhi filmmaker Stanzin Jigmet took his tender short to the Oscars",
+      "link": "https://www.thehindu.com/entertainment/movies/the-dragon-letter-how-ladakhi-filmmaker-stanzin-jigmet-took-his-tender-short-to-the-oscars-2027/article71830665.ece"
+    },
+    {
+      "title": "‘Chor Nikal Ke Bhaga 2’ movie review: Too many twists trip up Yami Gautam’s con caper",
+      "link": "https://www.thehindu.com/entertainment/movies/chor-nikal-ke-bhaga-2-movie-review-yami-gautam-netflix-sunny-kaushal/article71830066.ece"
+    },
+    {
+      "title": "Actor Govind Krishna on playing villain in ‘Cosmic Samson’",
+      "link": "https://www.thehindu.com/entertainment/movies/govind-krishna-on-his-long-patient-ascent-and-breakthrough-as-an-actor/article71821419.ece"
+    }
+  ]
+}
