@@ -1,0 +1,58 @@
+{
+  "number": 309,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "मनोरंजन जगत की खास और बड़ी खबरें",
+  "title_en": "Special and big news from the entertainment world",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की खबरों में आपका स्वागत है। आज की मनोरंजन खबरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "वार्नर ब्रदर्स कंपनी हाजिमे इसायामा के लोकप्रिय मंगा पर आधारित 'अटैक ऑन टाइटन' फिल्म बना रही है। इस लाइव एक्शन फिल्म का निर्देशन और निर्माण जे ए बायोना करेंगे।",
+      "en": "Warner Bros is making an Attack on Titan film based on Hajime Isayama's popular manga. J.A. Bayona will direct and produce this live-action film.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "विजयवाड़ा में तीन दिवसीय अमरावती उत्सव शुरू हुआ है। इस उत्सव में सिनेमा, साहित्य और संस्कृति से जुड़े कलाकार एक साथ आए हैं।",
+      "en": "The three-day Amaravati Festival has started in Vijayawada. Artists related to cinema, literature and culture have come together in this festival.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "सन दो हज़ार छब्बीस की सर्वश्रेष्ठ हिंदी फिल्मों में 'इक्कीस' और 'सतलुज' शामिल हैं। इन फिल्मों ने अपने अनूठे प्रयोगों से इस वर्ष अपनी एक अलग पहचान बनाई है।",
+      "en": "The best Hindi films of 2026 include Ikkis and Satluj. These films have made a distinct mark for themselves this year with their unique experiments.",
+      "face": "love"
+    },
+    {
+      "who": "bot",
+      "text": "कल फिर मिलेंगे। ऐसी ही ताजा खबरों के लिए हमारे साथ बने रहिए।",
+      "en": "We will meet again tomorrow. Stay with us for more fresh news like this.",
+      "face": "happy"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 वार्नर ब्रदर्स ने 'अटैक ऑन टाइटन' फिल्म की घोषणा की\n🌟 विजयवाड़ा में अमरावती उत्सव का हुआ आयोजन\n📽️ सन दो हज़ार छब्बीस की सर्वश्रेष्ठ हिंदी फिल्मों की सूची आई सामने\nचाय बॉट के साथ रोज ऐसी ही ताजा खबरों के लिए हमें फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "J.A. Bayona to direct live-action Hollywood adaptation of Hajime Isayama’s ‘Attack on Titan’ for Warner Bros",
+      "link": "https://www.thehindu.com/entertainment/movies/ja-bayona-to-direct-live-action-hollywood-adaptation-of-hajime-isayamas-attack-on-titan-for-warner-bros/article71829992.ece"
+    },
+    {
+      "title": "Avakai Festival in Vijayawada: Cinema, literature and culture take centre stage",
+      "link": "https://www.thehindu.com/society/history-and-culture/avakai-festival-in-vijayawada-cinema-literature-and-culture-take-centre-stage/article71821379.ece"
+    },
+    {
+      "title": "From ‘Ikkis’ to ‘Satluj’: Best Hindi Films of 2026",
+      "link": "https://www.thehindu.com/entertainment/movies/from-ikkis-to-satluj-best-hindi-films-of-2026-main-vaapas-aaunga-ramayana-pyre-drishyam-3/article71826695.ece"
+    }
+  ]
+}
