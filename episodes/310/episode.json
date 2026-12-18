@@ -1,0 +1,58 @@
+{
+  "number": 310,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "आज के मुख्य खेल समाचार",
+  "title_en": "Today's Major Sports News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की चौपाल पर आपका स्वागत है। आज के प्रमुख खेल समाचार सुनिए।",
+      "en": "Hello, welcome to Chai Bot's stall. Listen to today's top sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "श्रीलंका के विरुद्ध दूसरे एकदिवसीय मैच में मिली जीत के बाद ईशान किशन ने मोहम्मद सिराज की प्रशंसा की। उन्होंने सिराज की मानसिक दृढ़ता की सराहना की है।",
+      "en": "After the victory against Sri Lanka in the second ODI, Ishan Kishan praised Mohammed Siraj. He appreciated Siraj's mental fortitude.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "ऑस्ट्रेलिया और न्यूज़ीलैंड के दूसरे टेस्ट में न्यूज़ीलैंड ने तीन सौ चौरासी रन बनाए। जवाब में ट्रेविस हेड के अर्धशतक ने ऑस्ट्रेलिया की पारी को संभाला।",
+      "en": "In the second Test between Australia and New Zealand, New Zealand scored three hundred eighty-four runs. In response, Travis Head's half-century steadied Australia.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "एक व्यावसायिक समूह ने रॉयल चैलेंजर्स बैंगलोर का अधिग्रहण पूरा कर लिया है। यह बड़ा सौदा सोलह हज़ार छह सौ साठ करोड़ रुपये में तय हुआ है।",
+      "en": "A consortium has completed the acquisition of Royal Challengers Bangalore. This major deal was finalized at sixteen thousand six hundred sixty crore rupees.",
+      "face": "shocked"
+    },
+    {
+      "who": "bot",
+      "text": "आज की खेल ख़बरों में बस इतना ही, कल के ताज़ा समाचारों के लिए हमसे जुड़े रहिए।",
+      "en": "That is all for today's sports news, stay connected with us for tomorrow's latest updates.",
+      "face": "happy"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n🏏 श्रीलंका के ख़िलाफ़ दूसरे एकदिवसीय मैच में जीत के बाद ईशान किशन ने मोहम्मद सिराज की प्रशंसा की।\n🏏 दूसरे टेस्ट में न्यूज़ीलैंड के तीन सौ चौरासी रनों के जवाब में ट्रेविस हेड के अर्धशतक ने ऑस्ट्रेलिया को सहारा दिया।\n🏏 एक कंसोर्टियम ने सोलह हज़ार छह सौ साठ करोड़ रुपये में रॉयल चैलेंजर्स बैंगलोर का अधिग्रहण पूरा किया।\nदैनिक समाचारों के लिए हमें फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Ishan Kishan praises Mohd. Siraj for his mental fortitude in win over Sri Lanka in second ODI",
+      "link": "https://www.thehindu.com/sport/cricket/ishan-kishan-praises-mohd-siraj-for-his-mental-fortitude-in-win-over-sri-lanka-in-second-odi/article71827505.ece"
+    },
+    {
+      "title": "AUS vs NZ second Test: Travis Head’s half-century steadies Australia; New Zealand posts 384",
+      "link": "https://www.thehindu.com/sport/cricket/australia-vs-new-zealand-second-test-in-adelaide-day-2/article71830496.ece"
+    },
+    {
+      "title": "Consortium completes acquisition of RCB",
+      "link": "https://www.thehindu.com/sport/cricket/consortium-completes-acquisition-of-rcb/article71828576.ece"
+    }
+  ]
+}
