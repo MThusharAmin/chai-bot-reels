@@ -1,0 +1,58 @@
+{
+  "number": 312,
+  "format": "news",
+  "category": "science",
+  "category_hi": "विज्ञान और अंतरिक्ष",
+  "category_en": "Science & Space",
+  "title": "आज की बड़ी विज्ञान और अनुसंधान ख़बरें",
+  "title_en": "Today's Major Science and Research News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़ास चर्चा में आपका स्वागत है। आज विज्ञान से जुड़ी बड़ी ख़बरें सुनिए।",
+      "en": "Hello and welcome to Chai Bot's special bulletin. Listen to today's major science news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "महासागरों की चमक अन्य ग्रहों पर जीवन की खोज में मददगार हो सकती है। पानी की सतह कम कोण पर पड़ने वाले प्रकाश को अधिक परावर्तित करती है।",
+      "en": "Ocean glint can help in discovering habitable planets. Water surfaces reflect light more strongly when it strikes at shallow angles.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "रिज़र्व बैंक की रिपोर्ट ने क्वांटम कंप्यूटरों से बचाव के लिए सन दो हज़ार उनतीस की समयसीमा तय की है। नए प्रमाणपत्रों में अब अधिक सुरक्षित कुंजियाँ इस्तेमाल होंगी।",
+      "en": "An RBI report has set a twenty twenty-nine deadline to protect against quantum computers. New signature certificates will now use more secure keys.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "आयोडीन की खोज की आधिकारिक घोषणा में दो वर्ष लगे थे। इसके खोजकर्ता पर सहमति थी, लेकिन इसे तत्व के रूप में पहचानने पर अलग राय थी।",
+      "en": "The discovery of iodine took two years to be officially announced. There was agreement on its discoverer, but debate over who identified it as an element.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "विज्ञान की ताज़ा ख़बरों के लिए हमसे जुड़े रहिए, कल फिर मिलेंगे।",
+      "en": "Stay connected with us for the latest science news, see you again tomorrow.",
+      "face": "happy"
+    }
+  ],
+  "caption": "विज्ञान और अंतरिक्ष ☕🤖\n\n🌊 महासागरों की चमक दूरस्थ ग्रहों पर जीवन की खोज को आसान बना सकती है।\n💻 क्वांटम कंप्यूटरों के ख़तरे से बचाव के लिए रिज़र्व बैंक ने सन दो हज़ार उनतीस का लक्ष्य तय किया है।\n🧪 आयोडीन की खोज और पहचान से जुड़े ऐतिहासिक तथ्य सामने आए हैं।\nदैनिक विज्ञान और तकनीक से जुड़ी ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sciencenews #space #विज्ञान #isro",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Earth’s ocean glint could help us find habitable exoplanets",
+      "link": "https://www.thehindu.com/sci-tech/science/earth-ocean-glint-osiris-apex-habitable-exoplanets/article71829668.ece"
+    },
+    {
+      "title": "The new math behind RBI panel’s 2029 post-quantum deadline",
+      "link": "https://www.thehindu.com/sci-tech/science/the-new-math-behind-rbi-panels-2029-post-quantum-deadline/article71824255.ece"
+    },
+    {
+      "title": "When iodine’s discovery was finally announced…",
+      "link": "https://www.thehindu.com/sci-tech/science/when-iodines-discovery-was-finally-announced/article71719829.ece"
+    }
+  ]
+}
