@@ -1,0 +1,48 @@
+{
+  "number": 313,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "संस्कृति और कला की अनूठी ख़बरें",
+  "title_en": "Unique news of culture and art",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की अच्छी और अनोखी ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's good and unusual news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "बेंगलुरु की लेखिका माला कुमार ने अपनी नई पुस्तक ट्रैवलिंग ट्रेजर्स दो दशमलव शून्य का विमोचन किया। इस पुस्तक में भारत की ओर से दुनिया को दिए गए पचहत्तर अनूठे किस्से शामिल हैं।",
+      "en": "Bengaluru writer Mala Kumar released her new book Travelling Treasures 2.0. This book includes seventy-five unique tales given by India to the world.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "फोटोग्राफर करण कपूर ने सेरेंडिपिटी आर्ट्स फेस्टिवल में दो सौ पुरानी तस्वीरें प्रदर्शित कीं। इन तस्वीरों के माध्यम से उन्होंने बचपन की यादों और गोवा के पुराने समय को फिर से जीवित किया है।",
+      "en": "Photographer Karan Kapoor exhibited two hundred old photographs at the Serendipity Arts Festival. Through these pictures, he has revived childhood memories and old times of Goa.",
+      "face": "love"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा ख़बरों के लिए हमारे चैनल को फॉलो करना न भूलें। चाय का आनंद लेते रहें।",
+      "en": "Do not forget to follow our channel for tomorrow's fresh news. Keep enjoying tea.",
+      "face": "happy"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n🔹 बेंगलुरु की लेखिका माला कुमार ने अपनी नई पुस्तक ट्रैवलिंग ट्रेजर्स दो दशमलव शून्य का विमोचन किया।\n🔹 फोटोग्राफर करण कपूर ने सेरेंडिपिटी आर्ट्स फेस्टिवल में दो सौ पुरानी तस्वीरें प्रदर्शित कीं।\nरोज़ की ताज़ा ख़बरों के लिए फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "‘Children should respect cultures both within and beyond our borders’",
+      "link": "https://www.thehindu.com/life-and-style/children-should-respect-cultures-both-within-and-beyond-our-borders/article71826217.ece"
+    },
+    {
+      "title": "Shashi Kapoor’s son Karan revisits a lost Goa through 200 photographs",
+      "link": "https://www.thehindu.com/profile/photographers/shashi-kapoors-son-karan-revisits-a-lost-goa-through-200-photographs/article71823578.ece"
+    }
+  ]
+}
