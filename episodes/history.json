@@ -3329,5 +3329,16 @@
       "https://www.thehindu.com/sport/cricket/ind-vs-sl-odis-bahutule-hints-at-india-trying-out-different-players-and-combinations/article71831472.ece",
       "https://www.thehindu.com/sport/cricket/teen-star-vikalp-looks-forward-to-ipl-challenge-in-rr-colours/article71827558.ece"
     ]
+  },
+  {
+    "number": 316,
+    "format": "news",
+    "category": "tech",
+    "title": "तकनीक और कृत्रिम बुद्धिमत्ता की ताज़ा ख़बरें",
+    "links": [
+      "https://www.thehindu.com/sci-tech/technology/google-launches-gemini-helium-touting-best-in-class-intelligence-for-high-volume-workflows/article71834193.ece",
+      "https://www.thehindu.com/sci-tech/technology/anthropic-offers-100-million-in-grants-to-help-prove-hundreds-of-biology-conjectures/article71834299.ece",
+      "https://www.thehindu.com/sci-tech/technology/google-makes-users-sign-in-to-view-more-search-results/article71829851.ece"
+    ]
   }
 ]

@@ -1,0 +1,58 @@
+{
+  "number": 316,
+  "format": "news",
+  "category": "tech",
+  "category_hi": "तकनीक और गैजेट्स",
+  "category_en": "Tech & Gadgets",
+  "title": "तकनीक और कृत्रिम बुद्धिमत्ता की ताज़ा ख़बरें",
+  "title_en": "Latest Tech and Artificial Intelligence News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की तकनीकी ख़बरों में आपका स्वागत है। आइए जानते हैं आज की प्रमुख घोषणाएं।",
+      "en": "Hello, welcome to Chai Bot's tech news. Let us look at today's major announcements.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "गूगल ने उच्च क्षमता वाले कार्यों के लिए जेमिनी हीलियम पेश किया है। यह मॉडल जेमिनी हाइड्रोजन के मुकाबले कम लागत में बेहतर प्रदर्शन देता है।",
+      "en": "Google has launched Gemini Helium for high-volume workflows. This model delivers better performance at lower cost compared to Gemini Hydrogen.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "एंथ्रोपिक कंपनी ने जीव विज्ञान से जुड़े अध्ययनों के लिए दस करोड़ डॉलर के अनुदान की घोषणा की है। इसका उद्देश्य महत्वपूर्ण शोध में सहायता करना है।",
+      "en": "Anthropic has announced one hundred million dollars in grants for biology studies. Its objective is to support vital research.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "गूगल सर्च पर कई पन्नों के परिणाम देखने के लिए अब उपयोगकर्ताओं को अपने खाते में साइन इन करना होगा। बिना खाते के स्क्रीन अवरुद्ध हो जाती है।",
+      "en": "To view multiple pages of results on Google Search, users must now sign into their accounts. Without an account, the screen gets blocked.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "तकनीकी दुनिया की हर नई जानकारी के लिए हमें फॉलो करना न भूलें।",
+      "en": "Do not forget to follow us for every update from the tech world.",
+      "face": "happy"
+    }
+  ],
+  "caption": "तकनीक और गैजेट्स ☕🤖\n\n📱 गूगल ने बेहतर गति और कम लागत वाला नया एआई मॉडल जेमिनी हीलियम पेश किया।\n🧬 एंथ्रोपिक ने जीव विज्ञान से जुड़े शोध कार्यों के लिए दस करोड़ डॉलर के अनुदान की घोषणा की।\n🔍 गूगल सर्च में कई पृष्ठों के परिणाम देखने के लिए अब उपयोगकर्ताओं को साइन इन करना होगा।\nदैनिक तकनीकी समाचारों के लिए हमारे पेज को अवश्य फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #technews #gadgets #तकनीक #smartphone",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Google launches Gemini Helium, touting “best-in-class intelligence” for high volume workflows",
+      "link": "https://www.thehindu.com/sci-tech/technology/google-launches-gemini-helium-touting-best-in-class-intelligence-for-high-volume-workflows/article71834193.ece"
+    },
+    {
+      "title": "Anthropic offers $100 million in grants to help prove hundreds of biology 'conjectures'",
+      "link": "https://www.thehindu.com/sci-tech/technology/anthropic-offers-100-million-in-grants-to-help-prove-hundreds-of-biology-conjectures/article71834299.ece"
+    },
+    {
+      "title": "Google makes users sign in to view more search results",
+      "link": "https://www.thehindu.com/sci-tech/technology/google-makes-users-sign-in-to-view-more-search-results/article71829851.ece"
+    }
+  ]
+}
