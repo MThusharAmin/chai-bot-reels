@@ -1,0 +1,58 @@
+{
+  "number": 318,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "कला, शुभकामनाएँ और लंबी उम्र का रहस्य",
+  "title_en": "Art, Wishes, and Secrets of Longevity",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की चौपाल पर आपका स्वागत है। आज सुनिए कुछ अनोखी और अच्छी ख़बरें।",
+      "en": "Hello, welcome to Chai Bot's stall. Today, listen to some unique and pleasant news stories.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "केरल के एर्नाकुलम में क्रिसमस वृक्ष को भारतीय कला से सजाया जा रहा है। इसमें पश्चिम बंगाल के शोला आभूषण, आगरा के ज़रदोज़ी सितारे और कर्नाटक के लाख के हिरण शामिल हैं।",
+      "en": "In Ernakulam, Kerala, Christmas trees are being decorated with Indian crafts. This includes shola ornaments from West Bengal, zardozi stars from Agra, and lacquerware reindeer from Karnataka.",
+      "face": "love"
+    },
+    {
+      "who": "bot",
+      "text": "हर वर्ष लाखों हस्तलिखित पत्र फिनलैंड में आर्कटिक वृत्त स्थित डाकघर पहुँचते हैं। इन पत्रों में लोग अपने सपनों, इच्छाओं और प्रियजनों के लिए शुभकामनाओं के संदेश भेजते हैं।",
+      "en": "Every year, hundreds of thousands of handwritten letters reach the post office in Finland's Arctic Circle. In these letters, people send messages of dreams, wishes, and hopes for loved ones.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "जापान के ओकिनावा में स्थित ओगिमी गाँव के लोग सौ वर्ष से अधिक जीवन जी रहे हैं। इनकी लंबी उम्र का रहस्य सब्ज़ियों से भरपूर आहार और गहरा सामाजिक जुड़ाव है।",
+      "en": "People in Ogimi village in Japan's Okinawa are living over a hundred years. The secret to their longevity is a vegetable-rich diet and a strong sense of community.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "ऐसी ही सुखद जानकारियों और दैनिक समाचारों के लिए हमसे जुड़े रहिए। आपका दिन शुभ हो।",
+      "en": "Stay connected with us for more pleasant stories and daily news. Have a wonderful day.",
+      "face": "happy"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n🎄 केरल में भारतीय हस्तशिल्प से सजाया जा रहा है पारंपरिक क्रिसमस वृक्ष।\n✉️ फिनलैंड के डाकघर में हर साल पहुँचती हैं लाखों हस्तलिखित शुभकामनाएँ।\n🥗 जापान के ओकिनावा में पौष्टिक आहार और समुदाय से लोग जी रहे हैं सौ वर्ष से अधिक उम्र।\nप्रतिदिन की ताज़ा ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Decking the Christmas tree, the Indian way",
+      "link": "https://www.thehindu.com/life-and-style/homes-and-gardens/decking-the-christmas-tree-the-indian-way/article71826378.ece"
+    },
+    {
+      "title": "Letters to Santa: Why handwritten Christmas wishes still matter in a digital world",
+      "link": "https://www.thehindu.com/life-and-style/letters-to-santa-why-handwritten-christmas-wishes-still-matter-in-a-digital-world/article71817571.ece"
+    },
+    {
+      "title": "Okinawa: Exploring Japan’s Blue Zone, where longevity is a way of life",
+      "link": "https://www.thehindu.com/life-and-style/travel/okinawa-exploring-japans-blue-zone-where-longevity-is-a-way-of-life/article71465472.ece"
+    }
+  ]
+}
