@@ -1,0 +1,58 @@
+{
+  "number": 317,
+  "format": "news",
+  "category": "science",
+  "category_hi": "विज्ञान और अंतरिक्ष",
+  "category_en": "Science & Space",
+  "title": "विज्ञान और अंतरिक्ष के नए समाचार",
+  "title_en": "Science and Space News Updates",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की चौपाल पर आपका स्वागत है। आज विज्ञान और अंतरिक्ष की प्रमुख बातें जानिए।",
+      "en": "Hello, welcome to Chai Bot's stall. Hear today's major science and space news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "भारतीय अंतरिक्ष अनुसंधान संगठन से जुड़े विशेषज्ञों के अनुसार कृत्रिम बुद्धिमत्ता गणित पर आधारित है। गणना और व्यावहारिक गणित नए तकनीकी नवाचारों को दिशा दे रहे हैं।",
+      "en": "According to experts associated with ISRO, artificial intelligence is rooted in mathematics. Computation and applied mathematics are driving new technological innovations.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "निजी उपग्रह तंत्र पर निर्भरता की चुनौतियों को देखते हुए रणनीतिक स्वायत्तता की बात कही गई है। भारत के लिए अपनी संप्रभु अंतरिक्ष क्षमताओं को मजबूत करना आवश्यक माना गया है।",
+      "en": "Considering the challenges of depending on private satellite systems, strategic autonomy has been emphasized. Strengthening sovereign space capabilities is deemed necessary for India.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "वैज्ञानिकों ने यह समझने का प्रयास किया है कि इलेक्ट्रिक ईल मछलियां भारी मात्रा में विद्युत कैसे छोड़ती हैं। यह अध्ययन उनकी इस विशेष क्षमता के कारणों पर आधारित है।",
+      "en": "Scientists have explored how electric eels are able to discharge large electrical currents. This study focuses on the reasons behind their unique ability.",
+      "face": "shocked"
+    },
+    {
+      "who": "bot",
+      "text": "विज्ञान जगत की ऐसी ही जानकारियों के लिए हमारे साथ जुड़े रहिए। कल फिर मिलते हैं।",
+      "en": "Stay tuned with us for more such scientific insights. See you again tomorrow.",
+      "face": "happy"
+    }
+  ],
+  "caption": "विज्ञान और अंतरिक्ष ☕🤖\n\n🔬 कृत्रिम बुद्धिमत्ता और आधुनिक तकनीकी नवाचारों में गणित की प्रमुख भूमिका।\n🛰️ भारत के लिए संप्रभु अंतरिक्ष क्षमताओं को मजबूत करने की आवश्यकता पर जोर।\n⚡ इलेक्ट्रिक ईल द्वारा भारी मात्रा में विद्युत प्रवाह उत्पन्न करने पर अध्ययन।\n\nरोजाना विज्ञान और अंतरिक्ष के समाचारों के लिए हमें फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sciencenews #space #विज्ञान #isro",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Applied mathematics and computation drive technological innovation, says ISRO scientist",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/applied-mathematics-and-computation-drive-technological-innovation-says-isro-scientist/article71834038.ece"
+    },
+    {
+      "title": "SpaceX’s Starmind exposes hidden costs of renting orbital resilience",
+      "link": "https://www.thehindu.com/sci-tech/science/news-analysis-spacexs-starmind-exposes-hidden-costs-of-renting-orbital-resilience/article71831600.ece"
+    },
+    {
+      "title": "How are electric eels able to discharge large currents so well?",
+      "link": "https://www.thehindu.com/sci-tech/science/how-are-electric-eels-able-to-discharge-large-currents-so-well/article71829679.ece"
+    }
+  ]
+}
