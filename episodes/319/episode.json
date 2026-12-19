@@ -1,0 +1,58 @@
+{
+  "number": 319,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "मनोरंजन जगत की ताज़ा ख़बरें",
+  "title_en": "Latest Entertainment News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज के मनोरंजन जगत की मुख्य ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's top entertainment stories.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "पर्सि जैक्सन एंड द ओलंपियंस के तीसरे सीज़न की समीक्षा सामने आई है। इस सीज़न में आधुनिक पौराणिक कथाओं के साथ रोमांचक दृश्य पेश किए गए हैं।",
+      "en": "The review for the third season of Percy Jackson and the Olympians is out. This season features thrilling sequences along with modern retellings of ancient myths.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "अभिनेत्री पार्वती थिरुवोथु सिनेमा जगत में अपने बीस वर्ष पूरे कर रही हैं। इसके साथ ही वह बतौर निर्देशक अपनी पहली फ़िल्म लाने की तैयारी में हैं।",
+      "en": "Actress Parvathy Thiruvothu is completing twenty years in cinema. Along with this, she is preparing to make her directorial debut.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "निर्देशक समर्थ कडकोल की हॉरर कॉमेडी फ़िल्म हुब्बल्ली हंटर्स की समीक्षा आई है। इस फ़िल्म में ऊर्जावान युवा कलाकारों का दल शामिल है।",
+      "en": "The review for director Samarth Kadkol's horror-comedy film Hubballi Hunters is out. The film features an energetic young cast.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "सिनेमा और मनोरंजन से जुड़ी ताज़ा ख़बरों के लिए हमसे जुड़े रहें। कल फिर मिलेंगे, धन्यवाद।",
+      "en": "Stay tuned for the latest news from cinema and entertainment. See you tomorrow, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 'पर्सि जैक्सन एंड द ओलंपियंस' के तीसरे सीज़न में रोमांचक एक्शन और पौराणिक कथाएं प्रस्तुत की गई हैं।\n⭐ अभिनेत्री पार्वती थिरुवोथु सिनेमा में बीस वर्ष पूरे करने के बाद निर्देशन में कदम रख रही हैं।\n🎥 समर्थ कडकोल की हॉरर कॉमेडी फ़िल्म 'हुब्बल्ली हंटर्स' में ऊर्जावान युवा कलाकारों की टोली नज़र आई है।\nमनोरंजन की ताज़ा ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "‘Percy Jackson and the Olympians’ Season 3 review: Demigods take on the Weight of the Sky",
+      "link": "https://www.thehindu.com/entertainment/movies/percy-jackson-and-the-olympians-season-3-review-jiohotstar-rick-riordan/article71834775.ece"
+    },
+    {
+      "title": "Parvathy Thiruvothu interview: On 20 years in the movies and her upcoming directorial debut",
+      "link": "https://www.thehindu.com/entertainment/movies/parvathy-thiruvothu-interview-on-20-years-in-the-movies-and-her-upcoming-directorial-debut/article71830506.ece"
+    },
+    {
+      "title": "‘Hubballi Hunters’ movie review: A gag-heavy narrative that needed more nuance",
+      "link": "https://www.thehindu.com/entertainment/movies/hubballi-hunters-movie-review-samarth-kadkol-udaal-pavvya-pramod-shetty-hubballi-hunters-review/article71803695.ece"
+    }
+  ]
+}
