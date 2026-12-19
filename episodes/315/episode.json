@@ -1,0 +1,58 @@
+{
+  "number": 315,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "आज के मुख्य खेल समाचार",
+  "title_en": "Today's Top Sports News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़ास पेशकश में आपका स्वागत है। आइए, आज के प्रमुख खेल समाचारों पर नज़र डालते हैं।",
+      "en": "Hello and welcome to Chai Bot's special bulletin. Let us look at today's major sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "श्रीलंका क्रिकेट टीम के कप्तान कुसल मेंडिस ने भारत में एकदिवसीय श्रृंखला जीतने की उम्मीद जताई है। उन्होंने मुख्य कोच गैरी कर्स्टन की टीम में विश्वास भरने के लिए सराहना की।",
+      "en": "Sri Lankan cricket captain Kusal Mendis has expressed hope of winning the ODI series in India. He praised head coach Gary Kirsten for instilling confidence in the team.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "भारतीय टीम प्रबंधन इस श्रृंखला में नए संयोजन आज़मा रहा है। इसी कारण श्रेयस अय्यर के स्थान पर इशान किशन को चौथे नंबर पर बल्लेबाज़ी का अवसर दिया गया।",
+      "en": "The Indian team management is trying out new combinations in this series. For this reason, Ishan Kishan was given an opportunity to bat at number four instead of Shreyas Iyer.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "इंडियन प्रीमियर लीग की नीलामी में युवा खिलाड़ी विकल्प को राजस्थान फ्रेंचाइज़ी ने दो करोड़ साठ लाख रुपये में अपनी टीम में शामिल किया है।",
+      "en": "In the Indian Premier League auction, the Rajasthan franchise has signed young player Vikalp for two crore sixty lakh rupees.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "खेल जगत की ऐसी ही ताज़ा जानकारियों के लिए हमसे जुड़े रहें। कल फिर मिलेंगे, धन्यवाद।",
+      "en": "Stay tuned with us for such latest sports updates. See you tomorrow, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n🏏 श्रीलंका के कप्तान कुसल मेंडिस ने भारत में श्रृंखला जीतने का भरोसा जताया।\n🏏 भारतीय टीम प्रबंधन ने श्रेयस अय्यर की जगह इशान किशन को चौथे क्रम पर उतारा।\n🏏 राजस्थान की टीम ने नीलामी में युवा खिलाड़ी विकल्प को दो करोड़ साठ लाख रुपये में खरीदा।\nदैनिक समाचारों के लिए हमें फॉलो अवश्य करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "A good opportunity to win ODI series in India: Sri Lanka captain Kusal Mendis",
+      "link": "https://www.thehindu.com/sport/cricket/a-good-opportunity-to-win-odi-series-in-india-sri-lanka-captain-kusal-mendis/article71831431.ece"
+    },
+    {
+      "title": "IND vs SL ODIs: Bahutule hints at India trying out different players and combinations",
+      "link": "https://www.thehindu.com/sport/cricket/ind-vs-sl-odis-bahutule-hints-at-india-trying-out-different-players-and-combinations/article71831472.ece"
+    },
+    {
+      "title": "Teen star Vikalp looks forward to IPL challenge in RR colours",
+      "link": "https://www.thehindu.com/sport/cricket/teen-star-vikalp-looks-forward-to-ipl-challenge-in-rr-colours/article71827558.ece"
+    }
+  ]
+}
