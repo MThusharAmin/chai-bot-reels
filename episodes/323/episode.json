@@ -1,0 +1,58 @@
+{
+  "number": 323,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "कला और संस्कृति की विशेष ख़बरें",
+  "title_en": "Special news on art and culture",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की अच्छी और अनोखी ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's good and unusual news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "राजस्थान में मदन मीना मारवाड़ ब्लॉक प्रिंट रिवाइवल प्रोजेक्ट के माध्यम से स्वदेशी शिल्प की परंपराओं का दस्तावेजीकरण कर रहे हैं।",
+      "en": "In Rajasthan, Madan Meena is documenting indigenous craft traditions through the Marwar Block Print Revival Project.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "चार घरेलू भारतीय स्टेशनरी ब्रांड वर्ष दो हज़ार सत्ताईस के लिए चित्रित कैलेंडर और कला लेकर आए हैं।",
+      "en": "Four homegrown Indian stationery labels have brought illustrated calendars and art for the year twenty twenty-seven.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "मैसूर योग उत्सव का समापन हुआ जिसमें पच्चीस से अधिक देशों के प्रतिभागियों ने हिस्सा लिया।",
+      "en": "The Mysuru Yoga Utsava concluded with participants from over twenty-five countries taking part.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल फिर मिलेंगे। कल की ताज़ा ख़बरों के लिए हमारे साथ बने रहिए।",
+      "en": "We will meet again tomorrow. Stay with us for tomorrow's fresh news.",
+      "face": "love"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n🎨 मदन मीना राजस्थान में पारंपरिक शिल्प का दस्तावेजीकरण कर रहे हैं।\n📅 चार स्वदेशी ब्रांड वर्ष दो हज़ार सत्ताईस के लिए कलात्मक कैलेंडर लेकर आए हैं।\n🧘 पच्चीस से अधिक देशों के लोगों ने मैसूर योग उत्सव में भाग लिया।\n✨ रोज़ाना ऐसी ही अनोखी ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Madan Meena, the man who collects lost patterns in Rajasthan",
+      "link": "https://www.thehindu.com/life-and-style/madan-meena-rajasthan-marwar-block-print-revival-project-kota-heritage-society/article71817887.ece"
+    },
+    {
+      "title": "Marking 2027 in art: Four homegrown Indian stationery labels with illustrated calendars for the New Year",
+      "link": "https://www.thehindu.com/life-and-style/marking-2027-in-art-four-homegrown-indian-stationery-labels-with-illustrated-calendars-for-the-new-year/article71825766.ece"
+    },
+    {
+      "title": "Curtain falls on Mysuru Yoga Utsava",
+      "link": "https://www.thehindu.com/news/national/karnataka/curtain-falls-on-mysuru-yoga-utsava/article71838148.ece"
+    }
+  ]
+}
