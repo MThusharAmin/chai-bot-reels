@@ -3384,5 +3384,16 @@
       "https://www.thehindu.com/sport/cricket/india-south-africa-womens-one-day-cricket-match-december-19-2026/article71835166.ece",
       "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-jaiswal-sarfaraz-make-it-a-stroll-in-the-park-for-mumbai/article71836239.ece"
     ]
+  },
+  {
+    "number": 321,
+    "format": "news",
+    "category": "tech",
+    "title": "तकनीक जगत की आज की बड़ी ख़बरें",
+    "links": [
+      "https://www.thehindu.com/news/national/ncpcr-releases-draft-guidelines-on-social-media-use-by-children-seeks-public-comments/article71834321.ece",
+      "https://www.thehindu.com/sci-tech/technology/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/article71833971.ece",
+      "https://www.thehindu.com/sci-tech/technology/anthropic-expands-claude-safeguards-to-block-pretraining-research/article71833973.ece"
+    ]
   }
 ]

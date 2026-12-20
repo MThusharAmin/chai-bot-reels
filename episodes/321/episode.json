@@ -1,0 +1,58 @@
+{
+  "number": 321,
+  "format": "news",
+  "category": "tech",
+  "category_hi": "तकनीक और गैजेट्स",
+  "category_en": "Tech & Gadgets",
+  "title": "तकनीक जगत की आज की बड़ी ख़बरें",
+  "title_en": "Today's Top Tech and AI News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की तकनीकी ख़बरों में आपका स्वागत है। आइए आज की महत्वपूर्ण डिजिटल जानकारियाँ जानते हैं।",
+      "en": "Hello, welcome to Chai Bot's tech news. Let us explore today's important digital updates.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "एनसीपीसीआर ने अठारह वर्ष से कम आयु के बच्चों के लिए सोशल मीडिया और गेमिंग दिशानिर्देश तैयार किए हैं। इनमें भारत में सक्रिय विदेशी मंच और कृत्रिम बुद्धिमत्ता सेवाएं भी शामिल हैं।",
+      "en": "NCPCR has finalised guidelines for children under eighteen regarding social media and gaming. These also include foreign platforms and AI services operating in India.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "ओपनएआई के शोधकर्ताओं का कहना है कि वे कई प्रमुख फैसलों में अपने उपकरणों के निर्णय समझ नहीं पा रहे हैं। इस स्थिति को उद्योग में बढ़ती समस्या माना जा रहा है।",
+      "en": "OpenAI researchers state they often cannot understand their tools' decisions on key choices. This situation is being viewed as a growing problem in the industry.",
+      "face": "shocked"
+    },
+    {
+      "who": "bot",
+      "text": "एंथ्रोपिक ने क्लॉड की सुरक्षा बढ़ाते हुए अगले बड़े प्रशिक्षण को छह सप्ताह के लिए टाल दिया है। कंपनी नए मॉडल के उपयोग से पहले चौदह दिनों की प्रतीक्षा का परीक्षण कर रही है।",
+      "en": "Anthropic has expanded Claude safeguards and delayed its next major training run by six weeks. The company is testing a fourteen-day wait before using new models.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "दैनिक तकनीकी समाचारों के लिए हमारे साथ जुड़े रहिए। कल फिर मिलेंगे, धन्यवाद।",
+      "en": "Stay connected with us for daily tech news. See you tomorrow, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "तकनीक और गैजेट्स ☕🤖\n\n📱 एनसीपीसीआर ने अठारह वर्ष से कम उम्र के बच्चों हेतु सोशल मीडिया और गेमिंग के लिए नए दिशानिर्देश तैयार किए।\n🤖 ओपनएआई के अनुसार शोधकर्ता अपने उपकरणों द्वारा लिए गए कई अहम फैसलों को समझने में असमर्थ हैं।\n🛡️ एंथ्रोपिक ने क्लॉड की सुरक्षा बढ़ाते हुए अगले बड़े प्रशिक्षण को छह सप्ताह के लिए आगे बढ़ाया।\nरोज़ाना ताज़ा तकनीकी ख़बरों के लिए हमें फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #technews #gadgets #तकनीक #smartphone",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Draft guidelines on social media curbs for children finalised after considering all stakeholders, says NCPCR",
+      "link": "https://www.thehindu.com/news/national/ncpcr-releases-draft-guidelines-on-social-media-use-by-children-seeks-public-comments/article71834321.ece"
+    },
+    {
+      "title": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+      "link": "https://www.thehindu.com/sci-tech/technology/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/article71833971.ece"
+    },
+    {
+      "title": "Anthropic expands Claude safeguards, to block pretraining research",
+      "link": "https://www.thehindu.com/sci-tech/technology/anthropic-expands-claude-safeguards-to-block-pretraining-research/article71833973.ece"
+    }
+  ]
+}
