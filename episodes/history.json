@@ -3395,5 +3395,16 @@
       "https://www.thehindu.com/sci-tech/technology/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/article71833971.ece",
       "https://www.thehindu.com/sci-tech/technology/anthropic-expands-claude-safeguards-to-block-pretraining-research/article71833973.ece"
     ]
+  },
+  {
+    "number": 322,
+    "format": "news",
+    "category": "science",
+    "title": "विज्ञान और अंतरिक्ष की ताज़ा ख़बरें",
+    "links": [
+      "https://www.thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece",
+      "https://www.thehindu.com/sci-tech/science/first-usable-electricity-from-nuclear-energy/article71799183.ece",
+      "https://www.thehindu.com/sci-tech/health/preventive-dose-of-statins-means-lower-deaths-and-hospitalisation-from-cardiac-disease-study/article71835706.ece"
+    ]
   }
 ]
