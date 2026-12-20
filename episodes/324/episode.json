@@ -1,0 +1,58 @@
+{
+  "number": 324,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "मनोरंजन जगत की आज की बड़ी ख़बरें",
+  "title_en": "Today's Top Entertainment News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज के मनोरंजन समाचार सुनिए।",
+      "en": "Hello, welcome to Chai Bot's news. Listen to today's entertainment stories.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "मार्वल की फ़िल्म 'एवेंजर्स: डूम्सडे' ने उत्तर अमेरिकी बॉक्स ऑफ़िस पर पहले दिन एक सौ अस्सी मिलियन डॉलर की कमाई की है। इसने 'स्पाइडर-मैन: ब्रांड न्यू डे' का रिकॉर्ड तोड़ दिया है।",
+      "en": "Marvel's film 'Avengers: Doomsday' earned one hundred eighty million dollars on its opening day at the North American box office. It broke the record set by 'Spider-Man: Brand New Day'.",
+      "face": "shocked"
+    },
+    {
+      "who": "bot",
+      "text": "पंजाबी सिनेमा में स्वतंत्र फ़िल्म निर्माताओं का एक नया दौर शुरू हुआ है। पिछले पंद्रह वर्षों में तैयार हुई यह लहर क्षेत्रीय सिनेमा को नया रूप दे रही है।",
+      "en": "A new wave of indie filmmakers has begun in Punjabi cinema. Fifteen years in the making, this movement is reshaping regional cinema.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "भरतनाट्यम नृत्यांगना लक्ष्मी पार्थसारथी आत्रेय ने कृष्णा गण सभा के दिसंबर समारोह में अपनी कला प्रस्तुत की। उन्होंने अपनी अनूठी शैली से नृत्य को समकालीन रूप दिया।",
+      "en": "Bharatanatyam dancer Lakshmi Parthasarathy Athreya performed at Krishna Gana Sabha's December festival. She gave a contemporary edge to the dance through her unique style.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा ख़बरों के लिए हमारे साथ जुड़े रहिए, धन्यवाद।",
+      "en": "Stay tuned for tomorrow's fresh news, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 'एवेंजर्स: डूम्सडे' ने पहले दिन एक सौ अस्सी मिलियन डॉलर कमाकर नया बॉक्स ऑफ़िस रिकॉर्ड बनाया।\n🎥 पंजाबी सिनेमा में स्वतंत्र फ़िल्म निर्माताओं की नई लहर क्षेत्रीय सिनेमा को बदल रही है।\n💃 भरतनाट्यम नृत्यांगना लक्ष्मी पार्थसारथी आत्रेय ने दिसंबर समारोह में समकालीन प्रस्तुति दी।\nताज़ा समाचारों के लिए हमें फ़ॉलो कीजिए।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "‘Avengers: Doomsday’ breaks opening-day box office record with $180 million, dethrones ‘Spider-Man: Brand New Day’",
+      "link": "https://www.thehindu.com/entertainment/movies/avengers-doomsday-breaks-opening-day-box-office-record-with-180-million-dethrones-spider-man-brand-new-day/article71837678.ece"
+    },
+    {
+      "title": "Punjabi New Wave: Meet the Pindie filmmakers reshaping regional cinema",
+      "link": "https://www.thehindu.com/entertainment/movies/punjabi-new-wave-pindie-filmmakers/article71820836.ece"
+    },
+    {
+      "title": "Lakshmi Parthasarathy Athreya’s visual grammar lends a contemporary edge to her dance",
+      "link": "https://www.thehindu.com/entertainment/dance/lakshmi-parthasarathy-athreya-bharatanatyam-krishna-gana-sabha-review/article71818834.ece"
+    }
+  ]
+}
