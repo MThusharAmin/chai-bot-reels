@@ -1,0 +1,58 @@
+{
+  "number": 320,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "भारतीय क्रिकेट टीमों की शानदार जीत",
+  "title_en": "Glorious Victories for Indian Cricket Teams",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट के समाचार बुलेटिन में आपका स्वागत है। आइए सुनते हैं आज की मुख्य खेल ख़बरें।",
+      "en": "Hello, welcome to Chai Bot's news bulletin. Let us hear today's top sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "भारतीय क्रिकेट टीम ने श्रीलंका को हराकर एकदिवसीय श्रृंखला जीत ली है। शुभमन गिल और विराट कोहली ने दूसरे विकेट के लिए दो सौ तिहत्तर रनों की अटूट साझेदारी की।",
+      "en": "The Indian cricket team won the ODI series by defeating Sri Lanka. Shubman Gill and Virat Kohli shared an unbroken partnership of two hundred and seventy-three runs for the second wicket.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "भारतीय महिला क्रिकेट टीम ने दक्षिण अफ्रीका को हराकर श्रृंखला अपने नाम कर ली है। गेंदबाज सयाली सातघरे ने तैंतालीस रन देकर चार महत्वपूर्ण विकेट लिए।",
+      "en": "The Indian women's cricket team clinched the series by defeating South Africa. Bowler Sayali Satghare took four crucial wickets for forty-three runs.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "विजय हजारे ट्रॉफी में मुंबई की टीम ने अपनी लगातार तीसरी जीत दर्ज की है। जायसवाल और सरफराज ने चौथे विकेट के लिए एक सौ साठ रनों की नाबाद साझेदारी निभाई।",
+      "en": "In the Vijay Hazare Trophy, the Mumbai team recorded its third consecutive victory. Jaiswal and Sarfaraz put together an unbroken partnership of one hundred and sixty runs for the fourth wicket.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "ताज़ा ख़बरों से लगातार जुड़े रहने के लिए हमें फ़ॉलो कीजिए। कल फिर मिलेंगे, धन्यवाद।",
+      "en": "Follow us to stay updated with the latest news. See you again tomorrow, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n🏏 भारत ने श्रीलंका को हराकर एकदिवसीय श्रृंखला अपने नाम की।\n🏆 भारतीय महिला टीम ने दक्षिण अफ्रीका के खिलाफ शानदार प्रदर्शन करते हुए श्रृंखला जीती।\n🎯 विजय हजारे ट्रॉफी में मुंबई ने अपनी लगातार तीसरी जीत दर्ज की।\nप्रतिदिन की ताज़ा ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "India vs. Sri Lanka third ODI: Gill and Kohli deliver as Men in Blue clinch series with ease",
+      "link": "https://www.thehindu.com/sport/cricket/india-sri-lanka-3rd-final-odi-match/article71834759.ece"
+    },
+    {
+      "title": "Harmanpreet’s purple patch continues as India crush South Africa, seal series",
+      "link": "https://www.thehindu.com/sport/cricket/india-south-africa-womens-one-day-cricket-match-december-19-2026/article71835166.ece"
+    },
+    {
+      "title": "Vijay Hazare Trophy: Jaiswal, Sarfaraz make it a stroll in the park for Mumbai",
+      "link": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-jaiswal-sarfaraz-make-it-a-stroll-in-the-park-for-mumbai/article71836239.ece"
+    }
+  ]
+}
