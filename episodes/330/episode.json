@@ -1,0 +1,58 @@
+{
+  "number": 330,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "खेल जगत की आज की बड़ी ख़बरें",
+  "title_en": "Today's Top Sports News Highlights",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की खेल ख़बरों में आपका बहुत-बहुत स्वागत है।",
+      "en": "Hello, a very warm welcome to Chai Bot's sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "न्यूज़ीलैंड ने दूसरे टेस्ट मैच में ऑस्ट्रेलिया को सतहत्तर रनों से हरा दिया है। साल दो हज़ार ग्यारह के बाद से ऑस्ट्रेलियाई ज़मीन पर न्यूज़ीलैंड की यह पहली टेस्ट जीत है।",
+      "en": "New Zealand defeated Australia by seventy-seven runs in the second Test match. This is New Zealand's first Test victory on Australian soil since the year two thousand eleven.",
+      "face": "shocked"
+    },
+    {
+      "who": "bot",
+      "text": "विजय हज़ारे ट्रॉफी में तमिलनाडु ने आंध्र को एक सौ उन्नीस रनों से पराजित किया। इस मुक़ाबले में साई सुदर्शन और सचिन के बीच दो सौ इक्यावन रनों की विशाल साझेदारी हुई।",
+      "en": "In the Vijay Hazare Trophy, Tamil Nadu defeated Andhra by one hundred and nineteen runs. Sai Sudharsan and Sachin shared a massive partnership of two hundred and fifty-one runs in this match.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "भारतीय क्रिकेट टीम एक और क्लीन स्वीप करने के लक्ष्य के साथ आगे बढ़ रही है। इस प्रतियोगिता में हरमनप्रीत की शानदार वापसी लगातार चर्चा का मुख्य विषय बनी हुई है।",
+      "en": "The Indian cricket team is moving ahead aiming for another clean sweep. Harmanpreet's brilliant resurgence remains the main talking point in this contest.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "खेल जगत की ऐसी ही ताज़ा ख़बरों के लिए हमारे साथ जुड़े रहिए।",
+      "en": "Stay tuned with us for more such fresh sports updates.",
+      "face": "happy"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n🏏 न्यूज़ीलैंड ने ऑस्ट्रेलिया को दूसरे टेस्ट में सतहत्तर रनों से हराकर ऐतिहासिक जीत हासिल की।\n🏆 विजय हज़ारे ट्रॉफी में तमिलनाडु ने आंध्र को एक सौ उन्नीस रनों से शिकस्त दी।\n🇮🇳 भारतीय टीम क्लीन स्वीप के इरादे से मैदान में, हरमनप्रीत का प्रदर्शन चर्चा में।\nताज़ा खेल समाचारों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "AUS vs NZ second Test: New Zealand beats Australia by 77 runs for its first Test win in Australia since 2011",
+      "link": "https://www.thehindu.com/sport/cricket/aus-vs-nz-second-test-new-zealand-beats-australia-by-77-runs-for-its-first-test-win-in-australia-since-2011/article71840512.ece"
+    },
+    {
+      "title": "Vijay Hazare Trophy: Sai Sudharsan and Sachin make merry as Tamil Nadu thumps Andhra",
+      "link": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-2026-sai-sudharsan-sachin-tamil-nadu-beat-andhra/article71841703.ece"
+    },
+    {
+      "title": "India eye another clean sweep as Harmanpreet continues purple patch",
+      "link": "https://www.thehindu.com/sport/cricket/india-eye-another-clean-sweep-as-harmanpreet-continues-purple-patch/article71842757.ece"
+    }
+  ]
+}
