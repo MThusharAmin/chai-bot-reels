@@ -1,0 +1,58 @@
+{
+  "number": 328,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "अनोखी और अच्छी ख़बरें",
+  "title_en": "Good and unusual news",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की अच्छी और अनोखी ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's good and unusual news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "राजस्थान के उदयपुर में एक निजी द्वीप पर स्थित एक लक्ज़री होटल को दो मिशेलिन कुंजियाँ मिली हैं। यह होटल अपनी विशेष वास्तुकला और आधुनिक तकनीक के लिए जाना जाता है।",
+      "en": "A luxury hotel on a private island in Udaipur, Rajasthan has received two Michelin Keys. This hotel is known for its special architecture and modern technology.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "चेन्नई में एक संगीत समारोह का उद्घाटन हुआ है। इस अवसर पर वयोवृद्ध संगीतकारों को सम्मानित किया गया है।",
+      "en": "A music festival has been inaugurated in Chennai. On this occasion, veteran musicians have been honored.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "आंध्र प्रदेश के विशाखापत्तनम में पहली ल्यूज ग्रेविटी राइड बनाई जाएगी। पर्यावरण के अनुकूल यह रोमांचक सवारी बच्चों और बड़ों दोनों के लिए होगी।",
+      "en": "Andhra Pradesh's first luge gravity ride will be built in Visakhapatnam. This eco-friendly exciting ride will be for both children and adults.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा ख़बरों के लिए हमारे पेज को फॉलो करना न भूलें।",
+      "en": "Do not forget to follow our page for tomorrow's fresh news.",
+      "face": "happy"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n🏨 राजस्थान के उदयपुर में स्थित एक लक्ज़री होटल को दो मिशेलिन कुंजियाँ प्रदान की गई हैं।\n🎵 चेन्नई में आयोजित एक संगीत समारोह के दौरान कई वयोवृद्ध संगीतकारों का सम्मान किया गया है।\n🎢 आंध्र प्रदेश के विशाखापत्तनम में पहली पर्यावरण अनुकूल ल्यूज ग्रेविटी राइड बनाई जाएगी।\nरोज़ाना ऐसी ही दिलचस्प ख़बरों के लिए हमें फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Raffles Udaipur: Inside the luxury hotel on a private island in Rajasthan",
+      "link": "https://www.thehindu.com/life-and-style/raffles-udaipur-inside-the-luxury-hotel-on-a-private-island-in-rajasthan/article71820953.ece"
+    },
+    {
+      "title": "Chennai Fine Arts honours veteran musicians at 24th annual festival inauguration",
+      "link": "https://www.thehindu.com/news/cities/chennai/chennai-fine-arts-honours-veteran-musicians-at-24th-annual-festival-inauguration/article71841396.ece"
+    },
+    {
+      "title": "Andhra Pradesh’s first luge gravity ride to come up on Vizag’s Kailasagiri",
+      "link": "https://www.thehindu.com/news/cities/Visakhapatnam/andhra-pradeshs-first-luge-gravity-ride-to-come-up-on-vizags-kailasagiri/article71840422.ece"
+    }
+  ]
+}
