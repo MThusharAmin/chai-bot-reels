@@ -1,0 +1,58 @@
+{
+  "number": 327,
+  "format": "news",
+  "category": "science",
+  "category_hi": "विज्ञान और अंतरिक्ष",
+  "category_en": "Science & Space",
+  "title": "विज्ञान और अंतरिक्ष की ताज़ा ख़बरें",
+  "title_en": "Latest Science and Space Updates",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़ास चौपाल में आपका स्वागत है। आज विज्ञान और अंतरिक्ष से जुड़ी बड़ी ख़बरें सुनिए।",
+      "en": "Hello and welcome to Chai Bot's news corner. Listen to today's top science and space news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "इसरो ने गगनयान मिशन के लिए क्रू मॉड्यूल अपराइटिंग प्रणाली विकसित की है। यह तकनीक समुद्र में उतरने के बाद मॉड्यूल को सीधा रखकर यात्रियों की सुरक्षा सुनिश्चित करेगी।",
+      "en": "ISRO has developed a crew module uprighting system for the Gaganyaan mission. This technology will keep the module upright after splashing down in the sea, ensuring crew safety.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "ईंधन के रिसाव के कारण स्पेसएक्स के विशालकाय स्टारशिप की उड़ान की उल्टी गिनती रोक दी गई। कंपनी ने कहा है कि समस्या सुलझने पर वह सोमवार को दोबारा प्रयास करेगी।",
+      "en": "A fuel leak halted the countdown for SpaceX's giant Starship launch. The company stated it will attempt the launch again on Monday if the issue is resolved.",
+      "face": "shocked"
+    },
+    {
+      "who": "bot",
+      "text": "फ़ील्ड्स मेडल विजेता अक्षय वेंकटेश ने कहा है कि गणित विज्ञान और मानविकी के बीच स्थित है। वह बाईस दिसंबर को भारतीय प्रौद्योगिकी संस्थान मद्रास के व्याख्यान में वक्तव्य देंगे।",
+      "en": "Fields Medal winner Akshay Venkatesh stated that mathematics sits between science and humanities. He will speak at a lecture at IIT Madras on December twenty-second.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "आज के लिए बस इतना ही, देश और दुनिया के ताज़ा समाचारों के लिए हमसे जुड़े रहिए। धन्यवाद।",
+      "en": "That is all for today. Stay connected with us for the latest news from India and the world. Thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "विज्ञान और अंतरिक्ष ☕🤖\n\n🚀 इसरो ने गगनयान के क्रू मॉड्यूल की सुरक्षा के लिए अपराइटिंग प्रणाली तैयार की।\n🛰️ ईंधन रिसाव के कारण स्पेसएक्स के स्टारशिप का प्रक्षेपण रुका, सोमवार को पुनः प्रयास संभव।\n📐 फ़ील्ड्स मेडल विजेता अक्षय वेंकटेश बाईस दिसंबर को आईआईटी मद्रास में देंगे व्याख्यान।\nदैनिक समाचारों के लिए हमारे पेज को ज़रूर फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sciencenews #space #विज्ञान #isro",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Gaganyaan mission: ISRO completes important milestone ensuring safety of Crew Module after its splashdown in sea waters",
+      "link": "https://www.thehindu.com/news/cities/bangalore/gaganyaan-mission-isro-completes-important-milestone-ensuring-safety-of-crew-module-after-its-splashdown-in-seawaters/article71840065.ece"
+    },
+    {
+      "title": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
+      "link": "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece"
+    },
+    {
+      "title": "Mathematics sits between the sciences and humanities, says Fields Medal winner Akshay Venkatesh",
+      "link": "https://www.thehindu.com/sci-tech/science/mathematics-sits-between-the-sciences-and-humanities-says-fields-medal-recipient-akshay-venkatesh/article71838556.ece"
+    }
+  ]
+}

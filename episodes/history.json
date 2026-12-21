@@ -3450,5 +3450,16 @@
       "https://www.thehindu.com/sci-tech/technology/gadgets/lava-launches-shark-3-5g-smartphone-with-unisoc-processor/article71840400.ece",
       "https://www.thehindu.com/sci-tech/technology/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals/article71839979.ece"
     ]
+  },
+  {
+    "number": 327,
+    "format": "news",
+    "category": "science",
+    "title": "विज्ञान और अंतरिक्ष की ताज़ा ख़बरें",
+    "links": [
+      "https://www.thehindu.com/news/cities/bangalore/gaganyaan-mission-isro-completes-important-milestone-ensuring-safety-of-crew-module-after-its-splashdown-in-seawaters/article71840065.ece",
+      "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece",
+      "https://www.thehindu.com/sci-tech/science/mathematics-sits-between-the-sciences-and-humanities-says-fields-medal-recipient-akshay-venkatesh/article71838556.ece"
+    ]
   }
 ]
