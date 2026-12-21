@@ -1,0 +1,58 @@
+{
+  "number": 325,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "खेल जगत की मुख्य ख़बरें",
+  "title_en": "Main Sports News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की खेल ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "आबू धाबी नाइट राइडर्स ने अपना पहला अंतरराष्ट्रीय लीग बीस बीस का खिताब जीत लिया है। एलेन ने इस सत्र में सबसे अधिक पाँच सौ अस्सी रन बनाए।",
+      "en": "Abu Dhabi Knight Riders won their first ILT20 title. Allen scored the most 580 runs in this season.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "भारतीय महिला टीम ने शनिवार को शानदार प्रदर्शन करते हुए तीन सौ छियासठ रन बनाए। उन्होंने सूखी पिच को देखते हुए अपने इन-फॉर्म स्पिनरों का समर्थन किया।",
+      "en": "The Indian women's team put up a commanding performance on Saturday scoring 366 runs. They backed their in-form spinners seeing the dry pitch.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "इंग्लैंड ने पहले टेस्ट मैच में दक्षिण अफ्रीका को दो सौ अठारह रनों से हरा दिया। तेम्बा बावुमा के इक्यासी रन पर आउट होने के बाद अंतिम पाँच विकेट तीस रन पर गिर गए।",
+      "en": "England crushed South Africa by 218 runs in the first Test match. The last five wickets fell for 30 runs after Temba Bavuma was dismissed for 81.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा खेल ख़बरों के लिए हमारे साथ जुड़े रहिए। आपका दिन शुभ हो।",
+      "en": "Stay connected with us for tomorrow's fresh sports news. Have a good day.",
+      "face": "love"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n☕ आबू धाबी नाइट राइडर्स ने जीता पहला अंतरराष्ट्रीय लीग बीस बीस का खिताब\n🏏 भारतीय महिला टीम ने बनाए तीन सौ छियासठ रन और स्पिनरों का किया समर्थन\n🏆 इंग्लैंड ने पहले टेस्ट मैच में दक्षिण अफ्रीका को दो सौ अठारह रनों से हराया\n✨ खेल जगत की ऐसी ही और ख़बरों के लिए हमें फ़ॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Abu Dhabi Knight Riders win maiden ILT20 crown",
+      "link": "https://www.thehindu.com/sport/cricket/abu-dhabi-knight-riders-win-maiden-ilt20-crown/article71840104.ece"
+    },
+    {
+      "title": "India backed in-form spinners after finding Newlands pitch dry: Shafali",
+      "link": "https://www.thehindu.com/sport/cricket/india-backed-in-form-spinners-after-finding-newlands-pitch-dry-shafali/article71839196.ece"
+    },
+    {
+      "title": "Patient England crush South Africa by 218 runs in first Test",
+      "link": "https://www.thehindu.com/sport/cricket/patient-england-crush-south-africa-by-218-runs-in-first-test/article71839195.ece"
+    }
+  ]
+}
