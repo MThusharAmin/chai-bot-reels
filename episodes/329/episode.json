@@ -1,0 +1,58 @@
+{
+  "number": 329,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "आज के मुख्य मनोरंजन समाचार",
+  "title_en": "Today's Top Entertainment News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट के समाचार बुलेटिन में आपका स्वागत है। आइए, आज की मनोरंजन की मुख्य ख़बरें सुनते हैं।",
+      "en": "Hello, welcome to Chai Bot's news bulletin. Let us hear today's top entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "होम्बले फ़िल्म्स ने मराठी सिनेमा में क़दम रखते हुए फ़िल्म 'येतो का नाय' का टीज़र जारी किया है। सारंग साठ्ये द्वारा निर्देशित यह फ़िल्म मुंबई की मराठी हिप-हॉप संस्कृति को दर्शाती है।",
+      "en": "Stepping into Marathi cinema, Hombale Films has released the teaser of the film 'Yeto Ka Naay'. Directed by Sarang Sathaye, the film explores Mumbai's Marathi hip-hop culture.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "अभिनेता रणदीप हुड्डा फ़िल्म 'पराक' के साथ कन्नड़ सिनेमा में अपना पदार्पण करने जा रहे हैं। हलेश कोगुंडी के निर्देशन में बन रही इस एक्शन फ़िल्म में श्री मुरली भी शामिल हैं।",
+      "en": "Actor Randeep Hooda is set to make his Kannada cinema debut with the film 'Paraak'. Directed by Halesh Kogundi, this action film also features Sri Murali.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "रैपर यंग डी एस ए ने क़ाज़ी तौक़ीर को हराकर 'बिग बॉस बीस' का ख़िताब जीत लिया है। कार्यक्रम के प्रस्तोता सलमान ख़ान ने उन्हें पचास लाख रुपये का नक़द पुरस्कार प्रदान किया।",
+      "en": "Rapper Yung DSA has won 'Bigg Boss 20' by defeating Qazi Touqeer. Show host Salman Khan presented him with a cash prize of fifty lakh rupees.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "मनोरंजन जगत की ऐसी ही ताज़ा और प्रमुख जानकारियों के लिए हमसे जुड़े रहें, धन्यवाद।",
+      "en": "Stay connected with us for such fresh updates from the entertainment world, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 फ़िल्म 'येतो का नाय' का टीज़र हुआ जारी, दिखेगी मुंबई की मराठी हिप-हॉप संस्कृति।\n🌟 अभिनेता रणदीप हुड्डा एक्शन फ़िल्म 'पराक' से करेंगे कन्नड़ सिनेमा में शुरुआत।\n🏆 रैपर यंग डी एस ए ने जीता 'बिग बॉस बीस' का ख़िताब।\nहर रोज़ ताज़ा ख़बरों के लिए हमारे पेज को फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "‘Yeto Ka Naay’ teaser: Hombale Films-backed film explores Mumbai’s Marathi hip-hop culture",
+      "link": "https://www.thehindu.com/entertainment/movies/yeto-ka-naay-teaser-hombale-films-backed-film-explores-mumbais-marathi-hip-hop-culture/article71840829.ece"
+    },
+    {
+      "title": "Randeep Hooda to star in the Kannada actioner ‘Paraak’",
+      "link": "https://www.thehindu.com/entertainment/movies/randeep-hooda-to-star-in-the-kannada-actioner-paraak-sri-murali-halesh-kogundi/article71840738.ece"
+    },
+    {
+      "title": "Rapper Yung DSA declared ‘Bigg Boss 20’ winner, defeats Qazi Touqeer",
+      "link": "https://www.thehindu.com/entertainment/movies/rapper-yung-dsa-declared-bigg-boss-20-winner-defeats-qazi-touqeer/article71840243.ece"
+    }
+  ]
+}
