@@ -1,0 +1,58 @@
+{
+  "number": 332,
+  "format": "news",
+  "category": "science",
+  "category_hi": "विज्ञान और अंतरिक्ष",
+  "category_en": "Science & Space",
+  "title": "विज्ञान और गणित की मुख्य ख़बरें",
+  "title_en": "Main Science and Math News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की विज्ञान और अंतरिक्ष ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's science and space news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "स्पेसएक्स ने अपने स्टारशिप रॉकेट का एक नया परीक्षण उड़ान भरा है। इस उड़ान का उद्देश्य पैड पर रॉकेट को वापस पकड़ना था।",
+      "en": "SpaceX launched a new test flight of its starship rocket. The objective of this flight was to catch the rocket back at the pad.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "सारा पेलुस को शास्त्र रामानुजन पुरस्कार से सम्मानित किया गया है। यह पुरस्कार गणित के क्षेत्र में उनके योगदान के लिए दिया गया है।",
+      "en": "Sarah Peluse has been presented with the SASTRA Ramanujan Award. This award was given for her contribution in the field of mathematics.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "फील्ड्स पदक विजेता अक्षय वेंकटेश ने एक साक्षात्कार में गणितीय अनुसंधान के स्वरूप पर चर्चा की। उन्होंने कृत्रिम बुद्धिमत्ता और गणित के भविष्य पर भी अपने विचार साझा किए।",
+      "en": "Fields Medallist Akshay Venkatesh discussed the nature of mathematical research in an interview. He also shared his views on artificial intelligence and the future of mathematics.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा ख़बरों के लिए हमारे साथ जुड़े रहिए। अपनी प्याली थामिए और चाय का आनंद लीजिए।",
+      "en": "Stay connected with us for tomorrow's fresh news. Hold your cup and enjoy the tea.",
+      "face": "love"
+    }
+  ],
+  "caption": "विज्ञान और अंतरिक्ष ☕🤖\n\nस्पेसएक्स ने स्टारशिप रॉकेट की एक नई परीक्षण उड़ान का संचालन किया\nसारा पेलुस को शास्त्र रामानुजन पुरस्कार प्रदान किया गया\nअक्षय वेंकटेश ने गणित अनुसंधान और कृत्रिम बुद्धिमत्ता पर विचार साझा किए\nकल की ताज़ा ख़बरों के लिए हमें फॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sciencenews #space #विज्ञान #isro",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "SpaceX Starship blasts off on a test flight redo, aiming for a double catch back at the pad",
+      "link": "https://www.thehindu.com/sci-tech/science/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/article71842846.ece"
+    },
+    {
+      "title": "Sarah Peluse presented SASTRA-Ramanujan Award",
+      "link": "https://www.thehindu.com/news/cities/Tiruchirapalli/sarah-peluse-presented-sastra-ramanujan-award/article71837990.ece"
+    },
+    {
+      "title": "‘We have forgotten about the humanities part of math’ | Akshay Venkatesh’s full interview",
+      "link": "https://www.thehindu.com/sci-tech/science/mathematics-humanities-artificial-intelligence-akshay-venkatesh-full-interview/article71841260.ece"
+    }
+  ]
+}
