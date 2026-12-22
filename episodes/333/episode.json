@@ -1,0 +1,58 @@
+{
+  "number": 333,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "नई और प्रेरणादायक ख़बरें",
+  "title_en": "New and inspiring news",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की अच्छी और अनोखी ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's good and unusual news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "तिरुचि कॉर्पोरेशन ने वर्षा जल संचयन को बढ़ावा देने के लिए एक विशेष अभियान शुरू किया है।",
+      "en": "Tiruchi Corporation has launched a special drive to promote rainwater harvesting.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "नवजात बच्चों की सुनने की क्षमता की जांच के लिए एक नया मोबाइल ऐप और कार्यक्रम शुरू हुआ है।",
+      "en": "A new mobile app and program has been launched to screen hearing capacity in newborns.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "हैदराबाद में राष्ट्रीय हथकरघा प्रदर्शनी की शुरुआत हो चुकी है।",
+      "en": "The National Handloom Exhibition has begun in Hyderabad.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा ख़बरों के लिए हमारे पृष्ठ को अवश्य फ़ॉलो करें।",
+      "en": "Be sure to follow our page for tomorrow's fresh news.",
+      "face": "love"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\nतिरुचि में वर्षा जल संचयन के लिए नया अभियान शुरू हुआ है\nनवजात बच्चों की सुनने की जांच के लिए विशेष ऐप लॉन्च किया गया है\nहैदराबाद शहर में राष्ट्रीय हथकरघा प्रदर्शनी का आयोजन शुरू हो गया है\nप्रतिदिन की ऐसी ही अच्छी ख़बरों के लिए हमें फ़ॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Tiruchi Corporation launches drive to promote rainwater harvesting",
+      "link": "https://www.thehindu.com/news/cities/Tiruchirapalli/tiruchi-corporation-launches-drive-to-promote-rainwater-harvesting/article71845672.ece"
+    },
+    {
+      "title": "AIISH, Health Dept. sign MoU to strengthen newborn hearing screening",
+      "link": "https://www.thehindu.com/news/national/karnataka/aiish-health-dept-sign-mou-to-strengthen-newborn-hearing-screening/article71845865.ece"
+    },
+    {
+      "title": "National Handloom Expo begins in Hyderabad",
+      "link": "https://www.thehindu.com/news/national/telangana/national-handloom-expo-begins-in-hyderabad/article71845767.ece"
+    }
+  ]
+}
