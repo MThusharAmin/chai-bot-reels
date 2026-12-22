@@ -1,0 +1,48 @@
+{
+  "number": 335,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "भारत की जीत और खेल जगत की ख़बरें",
+  "title_en": "India's Victory and Sports News Updates",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की खेल ख़बरों में आपका स्वागत है। आइए आज के मुख्य समाचारों पर नज़र डालते हैं।",
+      "en": "Hello, welcome to Chai Bot's sports news. Let us take a look at today's top stories.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "भारतीय क्रिकेट टीम ने पहले टी ट्वेंटी मैच में श्रीलंका को हराकर बढ़त बना ली है। अक्षर पटेल ने चार विकेट लिए और शीर्ष क्रम के बल्लेबाज़ों ने लक्ष्य हासिल कर लिया।",
+      "en": "The Indian cricket team took a lead after defeating Sri Lanka in the first T20 match. Axar Patel took four wickets and the top order batters chased down the target.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "न्यूजीलैंड ने एडिलेड टेस्ट में ऑस्ट्रेलिया को हराकर पंद्रह वर्षों में अपनी पहली जीत दर्ज की। ग्लेन फिलिप्स के रन आउट और मैट फिशर तथा रचिन रवींद्र की गेंदबाज़ी ने मैच पलट दिया।",
+      "en": "New Zealand registered their first Test win over Australia in fifteen years in Adelaide. A run-out by Glenn Phillips and bowling from Matt Fisher and Rachin Ravindra turned the match.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "खेल जगत की दैनिक ख़बरों के लिए हमारे साथ जुड़े रहिए। कल फिर मिलेंगे, धन्यवाद।",
+      "en": "Stay connected with us for daily sports news. See you again tomorrow, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n🔹 भारतीय क्रिकेट टीम ने पहले टी ट्वेंटी मैच में श्रीलंका को हराकर बढ़त बना ली है।\n🔹 न्यूजीलैंड ने एडिलेड टेस्ट में ऑस्ट्रेलिया को हराकर पंद्रह वर्षों में अपनी पहली जीत दर्ज की।\nरोज़ की ताज़ा ख़बरों के लिए फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "India vs. Sri Lanka first T20I: Axar, top-order fire Men in Blue to a 1-0 lead",
+      "link": "https://www.thehindu.com/sport/cricket/india-vs-sri-lanka-first-t20i-axar-top-order-help-men-in-blue-go-one-up/article71846524.ece"
+    },
+    {
+      "title": "New Zealand claim Adelaide cliffhanger for first test win over Australia in 15 years",
+      "link": "https://www.thehindu.com/sport/cricket/new-zealand-claim-adelaide-cliffhanger-for-first-test-win-over-australia-in-15-years/article71842761.ece"
+    }
+  ]
+}
