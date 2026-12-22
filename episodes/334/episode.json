@@ -1,0 +1,48 @@
+{
+  "number": 334,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "मनोरंजन जगत की खास ख़बरें",
+  "title_en": "Special News from Entertainment World",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की मनोरंजन ख़बरें सुनिए।",
+      "en": "Namaste, welcome to Chai Bot news. Listen to today's entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "छायाकार सचिथ पाउलोस ने बताया कि शाहरुख खान ने चोट के बावजूद फ़िल्म किंग की शूटिंग पूरी की। निर्देशक सिद्धार्थ आनंद के साथ एक्शन दृश्यों पर भी बात की गई।",
+      "en": "Cinematographer Satchith Paulose shared that Shah Rukh Khan shot the film King despite injury. Action scenes with director Siddharth Anand were also discussed.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "हिंदी सिनेमा के जाने माने अभिनेता प्रेम नाथ की जन्म शताब्दी पर उनके अभिनय और बहुमुखी प्रतिभा को याद किया गया। उन्होंने कई फिल्मों में यादगार भूमिकाएं निभाई थीं।",
+      "en": "On the birth centenary of renowned Hindi cinema actor Prem Nath, his acting and versatility were remembered. He played memorable roles in many films.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल की नई ख़बरों के लिए हमारे साथ जुड़े रहिए। चाय का आनंद लेते रहें।",
+      "en": "Stay connected with us for tomorrow's new news. Keep enjoying chai.",
+      "face": "love"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🔹 छायाकार सचिथ पाउलोस ने बताया कि शाहरुख खान ने चोट के बावजूद फ़िल्म किंग की शूटिंग पूरी की।\n🔹 हिंदी सिनेमा के जाने माने अभिनेता प्रेम नाथ की जन्म शताब्दी पर उनके अभिनय और बहुमुखी प्रतिभा को याद किया गया।\nरोज़ की ताज़ा ख़बरों के लिए फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "“Shah Rukh Khan shot ‘King’ despite injury”: Cinematographer Satchith Paulose opens up on the film",
+      "link": "https://www.thehindu.com/entertainment/movies/shooting-shah-rukh-khan-in-action-king-cinematographer-satchith-paulose-on-the-superstars-technical-finesse/article71840526.ece"
+    },
+    {
+      "title": "100 years of Prem Nath: Rediscovering a forgotten star of Hindi cinema",
+      "link": "https://www.thehindu.com/entertainment/100-years-of-prem-nath-rediscovering-a-forgotten-star-of-hindi-cinema/article71723328.ece"
+    }
+  ]
+}
