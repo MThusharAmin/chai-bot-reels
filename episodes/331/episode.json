@@ -1,0 +1,58 @@
+{
+  "number": 331,
+  "format": "news",
+  "category": "tech",
+  "category_hi": "तकनीक और गैजेट्स",
+  "category_en": "Tech & Gadgets",
+  "title": "तकनीक और कृत्रिम बुद्धिमत्ता की बड़ी ख़बरें",
+  "title_en": "Major News in Tech and AI",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़ास पेशकश में आपका स्वागत है। आज की तकनीक और कृत्रिम बुद्धिमत्ता की ताज़ा ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot's special bulletin. Listen to today's fresh news from tech and artificial intelligence.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "ओपनएआई ने अपने कुछ साझेदारों को नए उन्नत मॉडल उपलब्ध कराए हैं, जो आम लोगों के लिए उपलब्ध नहीं हैं। इनमें एएमडी, शॉपिफ़ाई और एपिक गेम्स जैसी कंपनियाँ शामिल हैं।",
+      "en": "OpenAI has provided some partners with new advanced models that are unavailable to the public. These include companies such as AMD, Shopify, and Epic Games.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "एंथ्रोपिक कंपनी ने कड़े सुरक्षा प्रबंधों के साथ अपने नए क्लॉड पाँच दशमलव छह मॉडल पेश किए हैं। सुरक्षा निगरानी के बीच कंपनियाँ अपने शक्तिशाली साधन बाज़ार में ला रही हैं।",
+      "en": "Anthropic has launched its new Claude 5.6 models with tighter safeguards. Companies are bringing powerful tools to market amid safety scrutiny.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "माइक्रोसॉफ्ट के मुख्य कार्यकारी अधिकारी सत्य नडेला ने साइबर सुरक्षा में कृत्रिम बुद्धिमत्ता की भूमिका पर चिंता व्यक्त की है। उन्होंने इसके बढ़ते मूल्यों पर भी सवाल उठाए हैं।",
+      "en": "Microsoft CEO Satya Nadella has expressed concerns over AI's role in cybersecurity. He also questioned the pricing set by AI labs.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "तकनीक जगत की आज की मुख्य बातों में इतना ही। कल की ताज़ा ख़बरों के लिए हमारे साथ अवश्य जुड़े रहिए।",
+      "en": "That is all from the tech world today. Make sure to stay connected with us for tomorrow's fresh news.",
+      "face": "happy"
+    }
+  ],
+  "caption": "तकनीक और गैजेट्स ☕🤖\n\n💻 ओपनएआई ने चुनिंदा साझेदारों को नए और उन्नत कृत्रिम बुद्धिमत्ता मॉडल उपलब्ध कराए।\n🛡️ एंथ्रोपिक ने बेहतर सुरक्षा प्रबंधों के साथ क्लॉड पाँच दशमलव छह मॉडल प्रस्तुत किए।\n🔒 माइक्रोसॉफ्ट प्रमुख सत्य नडेला ने साइबर सुरक्षा में कृत्रिम बुद्धिमत्ता की भूमिका और कीमतों पर चिंता जताई।\nदैनिक तकनीकी समाचारों के लिए हमारे पेज को फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #technews #gadgets #तकनीक #smartphone",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "OpenAI offers some partners advanced AI models unavailable to public",
+      "link": "https://www.thehindu.com/sci-tech/technology/openai-offers-some-partners-advanced-ai-models-unavailable-to-public/article71843701.ece"
+    },
+    {
+      "title": "Anthropic launches Claude 5.6 models with tighter safeguards",
+      "link": "https://www.thehindu.com/sci-tech/technology/anthropic-launches-claude-56-models-with-tighter-safeguards/article71843715.ece"
+    },
+    {
+      "title": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defence",
+      "link": "https://www.thehindu.com/sci-tech/technology/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defence/article71839980.ece"
+    }
+  ]
+}

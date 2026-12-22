@@ -3494,5 +3494,16 @@
       "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-2026-sai-sudharsan-sachin-tamil-nadu-beat-andhra/article71841703.ece",
       "https://www.thehindu.com/sport/cricket/india-eye-another-clean-sweep-as-harmanpreet-continues-purple-patch/article71842757.ece"
     ]
+  },
+  {
+    "number": 331,
+    "format": "news",
+    "category": "tech",
+    "title": "तकनीक और कृत्रिम बुद्धिमत्ता की बड़ी ख़बरें",
+    "links": [
+      "https://www.thehindu.com/sci-tech/technology/openai-offers-some-partners-advanced-ai-models-unavailable-to-public/article71843701.ece",
+      "https://www.thehindu.com/sci-tech/technology/anthropic-launches-claude-56-models-with-tighter-safeguards/article71843715.ece",
+      "https://www.thehindu.com/sci-tech/technology/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defence/article71839980.ece"
+    ]
   }
 ]
