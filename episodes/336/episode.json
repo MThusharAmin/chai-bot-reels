@@ -1,0 +1,58 @@
+{
+  "number": 336,
+  "format": "news",
+  "category": "tech",
+  "category_hi": "तकनीक और गैजेट्स",
+  "category_en": "Tech & Gadgets",
+  "title": "आज की तकनीक और गैजेट्स समाचार",
+  "title_en": "Today's Tech and Gadgets News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़ास ख़बरों में आपका स्वागत है। आज की तकनीक और गैजेट्स से जुड़ी बड़ी ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot's special news bulletin. Listen to today's top stories from tech and gadgets.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "राष्ट्रीय बाल अधिकार संरक्षण आयोग ने बच्चों की डिजिटल सुरक्षा के लिए नए दिशानिर्देश प्रस्तावित किए हैं। इनमें सोशल मीडिया पर लगातार स्क्रॉल करने की सुविधा रोकने की सिफ़ारिश की गई है।",
+      "en": "The National Commission for Protection of Child Rights has proposed new guidelines for children's digital safety. These recommend disabling features like infinite scrolling on social media.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "मेटा कंपनी ने किशोरों से जुड़े एक मामले में सोलह दशमलव आठ अरब डॉलर का बड़ा समझौता किया है। इसके तहत आयोवा राज्य को बारह करोड़ से अधिक डॉलर दिए जाएंगे।",
+      "en": "Meta has agreed to a massive sixteen point eight billion dollar settlement in a case involving teens. Under this, the state of Iowa will receive over one hundred and twenty million dollars.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "ऑस्ट्रेलिया के गृह विभाग की कुछ ऑनलाइन सेवाओं पर साइबर हमला हुआ है। अधिकारियों के मुताबिक इससे कुछ ही गैर-ज़रूरी सेवाएं प्रभावित हुई हैं।",
+      "en": "A cyber attack has affected some online services of Australia's Department of Home Affairs. According to officials, only a limited number of non-core services were impacted.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "आज की तकनीक ख़बरों में बस इतना ही। रोज़ाना ऐसी ताज़ा जानकारियों के लिए हमारे साथ जुड़े रहिए।",
+      "en": "That is all for today's tech news. Stay connected with us for such fresh updates every day.",
+      "face": "happy"
+    }
+  ],
+  "caption": "तकनीक और गैजेट्स ☕🤖\n\n📱 बाल अधिकार संरक्षण आयोग ने बच्चों के लिए सोशल मीडिया पर असीमित स्क्रॉलिंग रोकने के दिशानिर्देश प्रस्तावित किए।\n💼 मेटा कंपनी ने किशोरों से जुड़े मामले में सोलह दशमलव आठ अरब डॉलर का समझौता किया।\n💻 ऑस्ट्रेलिया के गृह विभाग की कुछ सीमित ऑनलाइन सेवाओं पर साइबर हमला हुआ।\nऐसी ही ताज़ा और ज्ञानवर्धक ख़बरों के लिए रोज़ाना हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #technews #gadgets #तकनीक #smartphone",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "How will the NCPCR’s proposed guidelines regulate children’s digital access? | Explained",
+      "link": "https://www.thehindu.com/sci-tech/technology/how-will-the-ncpcrs-proposed-guidelines-regulate-childrens-digital-access-explained/article71840361.ece"
+    },
+    {
+      "title": "Meta's $16.8 billion settlement spurs scramble to ensure money helps teens",
+      "link": "https://www.thehindu.com/sci-tech/technology/metas-168-billion-settlement-spurs-scramble-to-ensure-money-helps-teens/article71843711.ece"
+    },
+    {
+      "title": "Australia’s Home Affairs hit by cyber attack on online services",
+      "link": "https://www.thehindu.com/sci-tech/technology/australias-home-affairs-hit-by-cyber-attack-on-online-services/article71839989.ece"
+    }
+  ]
+}
