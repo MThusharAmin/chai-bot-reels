@@ -1,0 +1,48 @@
+{
+  "number": 340,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "भारतीय महिला क्रिकेट टीम की शानदार जीत",
+  "title_en": "Indian women's cricket team stunning win",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की खेल ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "स्मृति मंधाना और शेफाली वर्मा के शतकों की बदौलत भारतीय टीम ने दक्षिण अफ्रीका के खिलाफ तीन शून्य से श्रृंखला जीत ली। भारतीय टीम ने पचास ओवरों में तीन सौ अठत्तर रन बनाए।",
+      "en": "Thanks to centuries by Smriti Mandhana and Shafali Verma, the Indian team won the series three-nil against South Africa. The Indian team scored three hundred seventy-eight runs in fifty overs.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "श्रेयस अय्यर को आगामी एक दिवसीय श्रृंखला के लिए भारतीय टीम का कप्तान नियुक्त किया गया है। यह श्रृंखला तीन जनवरी से कोलकाता में शुरू होगी।",
+      "en": "Shreyas Iyer has been appointed captain of the Indian team for the upcoming one-day series. This series will begin in Kolkata from January 3rd.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा ख़बरों के लिए हमारे पेज को फॉलो करना न भूलें।",
+      "en": "Do not forget to follow our page for tomorrow's fresh news.",
+      "face": "love"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n🔹 स्मृति मंधाना और शेफाली वर्मा के शतकों की बदौलत भारतीय टीम ने दक्षिण अफ्रीका के खिलाफ तीन शून्य से श्रृंखला जीत ली।\n🔹 श्रेयस अय्यर को आगामी एक दिवसीय श्रृंखला के लिए भारतीय टीम का कप्तान नियुक्त किया गया है।\nरोज़ की ताज़ा ख़बरों के लिए फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Mandhana, Shafali's hit centuries as India complete 3-0 clean sweep of South Africa",
+      "link": "https://www.thehindu.com/sport/cricket/mandhana-shafalis-hit-centuries-as-india-complete-3-0-clean-sweep-of-south-africa/article71846820.ece"
+    },
+    {
+      "title": "IND vs ZIM: Shreyas Iyer named India captain for ODI series",
+      "link": "https://www.thehindu.com/sport/cricket/indian-team-for-zimbabwe-odi-series-shreyas-iyer/article71847674.ece"
+    }
+  ]
+}
