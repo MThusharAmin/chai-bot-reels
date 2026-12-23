@@ -1,0 +1,58 @@
+{
+  "number": 338,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "अनोखी और अच्छी ख़बरें",
+  "title_en": "Good and Unusual News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की अच्छी और अनोखी ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's good and unusual news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कोयंबटूर के पुलियाकुलम क्षेत्र में क्रिसमस की रौनक छा गई है। लोग सजावट और रोशनी से बहुत प्रसन्न हैं।",
+      "en": "Christmas festive spirit has lit up the Puliakulam area in Coimbatore.",
+      "face": "love"
+    },
+    {
+      "who": "bot",
+      "text": "बेंगलुरु में एक नया मोबाइल आवेदन बहुत लोकप्रिय हो रहा है। इस मंच पर लोग अपनी पुरानी वस्तुएं मुफ्त में दान करते हैं।",
+      "en": "A new mobile app in Bengaluru is very popular for giving away old things for free.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "चेन्नई में समय और अध्यात्म पर आधारित एक अनोखी कला प्रदर्शनी का आयोजन किया गया है। इसमें दर्शक भी कला का हिस्सा बनते हैं।",
+      "en": "An interactive art exhibition on time and spirituality is being held in Chennai.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा ख़बरों के लिए हमारे पृष्ठ का अनुसरण अवश्य करें।",
+      "en": "Be sure to follow our page for tomorrow's fresh news.",
+      "face": "happy"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n✨ कोयंबटूर के पुलियाकुलम में क्रिसमस की रौनक छाई है\n🎁 बेंगलुरु का एक अनोखा ऐप मुफ्त में वस्तुएं देने के लिए लोकप्रिय हुआ है\n🎨 चेन्नई में समय और अध्यात्म पर आधारित कला प्रदर्शनी लगी है\nकल की ख़बरों के लिए हमें फॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Christmas in Coimbatore: Puliakulam lights up with stars and Santas",
+      "link": "https://www.thehindu.com/news/cities/Coimbatore/christmas-in-coimbatore-puliakulam-lights-up-with-stars-and-santas/article71829786.ece"
+    },
+    {
+      "title": "The Bengaluru app where nothing is for sale",
+      "link": "https://www.thehindu.com/sci-tech/technology/passiton-bengaluru-app-where-nothing-is-for-sale/article71844054.ece"
+    },
+    {
+      "title": "Interactive art in Chennai explores time and spirituality at Ashvita’s exhibit",
+      "link": "https://www.thehindu.com/entertainment/art/interactive-art-in-chennai-explores-time-and-spirituality-at-ashvitas-exhibit/article71812863.ece"
+    }
+  ]
+}
