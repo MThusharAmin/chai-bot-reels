@@ -1,0 +1,58 @@
+{
+  "number": 339,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "मनोरंजन जगत की मुख्य बड़ी ख़बरें",
+  "title_en": "Major Entertainment News Updates",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की मनोरंजन ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "जापानी कॉमिक श्रृंखला स्टील बॉल रन जोजोस बाज़ार एडवेंचर की नई समीक्षा सामने आई है। इस अनूठी कृति की रचना शैली को बेहद खास बताया गया है।",
+      "en": "A new review of the Japanese comic series Steel Ball Run JoJos Bizarre Adventure has been released. The creation style of this unique work has been described as very special.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "चिकित्सा पर आधारित धारावाहिक द पिट के तीसरे सीज़न का नया ट्रेलर जारी हो गया है। इसमें कलाकार नोआ वाइल एक बार फिर आपातकालीन कक्ष में लौटते नज़र आएंगे।",
+      "en": "The new trailer for the medical drama series The Pitt season 3 has been released. In it, actor Noah Wyle will be seen returning to the emergency room once again.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "शाहरुख खान की आगामी स्टाइलिश एक्शन फ़िल्म किंग इसी महीने की चौबीस तारीख को सिनेमाघरों में रिलीज़ होने जा रही है। इसका निर्देशन सिद्धार्थ आनंद ने किया है।",
+      "en": "Shah Rukh Khan's upcoming stylistic action film King is set to be released in cinemas on the twenty-fourth of this month. It is directed by Siddharth Anand.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा मनोरंजन ख़बरों के लिए हमारे साथ जुड़े रहिए। आपका दिन शुभ हो।",
+      "en": "Stay connected with us for tomorrow's fresh entertainment news. Have a good day.",
+      "face": "love"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n☕️ मनोरंजन जगत की आज की ताज़ा और खास ख़बरें:\n📖 स्टील बॉल रन जोजोस बाज़ार एडवेंचर की नई समीक्षा आई सामने\n📺 चिकित्सा धारावाहिक द पिट के तीसरे सीज़न का नया ट्रेलर जारी\n🎬 शाहरुख खान की एक्शन फ़िल्म किंग चौबीस दिसंबर को होगी रिलीज़\n📌 रोज़ाना ऐसी ही मनोरंजक ख़बरों के लिए हमें फ़ॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "‘Steel Ball Run: JoJo’s Bizarre Adventure’ Stages 2 & 3 review: Jesus takes the reins in a Western most unholy",
+      "link": "https://www.thehindu.com/entertainment/movies/steel-ball-run-jojos-bizarre-adventure-stages-2-amp-3-review-jesus-takes-the-reins-in-a-western-most-unholy/article71848772.ece"
+    },
+    {
+      "title": "‘The Pitt’ Season 3 trailer: Noah Wyle returns to chaotic ER shift after sabbatical in medical drama",
+      "link": "https://www.thehindu.com/entertainment/movies/the-pitt-season-3-trailer-noah-wyle-returns-to-chaotic-er-shift-after-sabbatical-in-medical-drama/article71847912.ece"
+    },
+    {
+      "title": "‘King’: What to expect from Shah Rukh Khan’s stylistic actioner?",
+      "link": "https://www.thehindu.com/entertainment/movies/king-what-to-expect-from-shah-rukh-khans-stylistic-actioner/article71844907.ece"
+    }
+  ]
+}
