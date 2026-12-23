@@ -1,0 +1,58 @@
+{
+  "number": 337,
+  "format": "news",
+  "category": "science",
+  "category_hi": "विज्ञान और अंतरिक्ष",
+  "category_en": "Science & Space",
+  "title": "विज्ञान और अंतरिक्ष की ताज़ा ख़बरें",
+  "title_en": "Latest Science and Space News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की विज्ञान और अंतरिक्ष ख़बरें सुनिए।",
+      "en": "Greetings, welcome to Chai Bot news. Listen to today's science and space news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "गुजरात के कच्छ से लेकर अंडमान तक के गोताखोर कोरल सर्वे में शामिल हुए हैं। वे अल नीनो के दौरान कोरल की स्थिति की जांच कर रहे हैं।",
+      "en": "Divers from Kutch in Gujarat to Andaman have joined the coral survey. They are checking the condition of corals during El Nino.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "भारतीय कोशिका और आणविक जीवविज्ञान केंद्र ने अफ्रीकी कैटफ़िश के जीवित रहने के रहस्यों का पता लगाया है। यह मछली कठिन परिस्थितियों में भी जीवित रह सकती है।",
+      "en": "The Centre for Cellular and Molecular Biology has unlocked the survival secrets of the African catfish. This fish can survive in difficult conditions.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "सन दो हज़ार छब्बीस की क्रिसमस पूर्व संध्या पर सुपरमून दिखाई देगा। इस सुंदर खगोलीय घटना को देखने के लिए भारतीय समय के अनुसार सबसे अच्छा समय तय किया गया है.",
+      "en": "A supermoon will appear on Christmas Eve in two thousand twenty-six. The best time according to Indian Standard Time has been set to watch this astronomical event.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कल की विज्ञान और अंतरिक्ष से जुड़ी नई ख़बरों के लिए हमसे जुड़े रहें।",
+      "en": "Stay connected with us for tomorrow's new science and space news.",
+      "face": "love"
+    }
+  ],
+  "caption": "विज्ञान और अंतरिक्ष ☕🤖\n\n☕ कच्छ से लेकर अंडमान तक के गोताखोरों ने कोरल सर्वे में हिस्सा लिया है\n🐟 भारतीय वैज्ञानिकों ने अफ्रीकी कैटफ़िश के जीवित रहने के रहस्यों को उजागर किया है\n🌕 सन दो हज़ार छब्बीस की क्रिसमस पूर्व संध्या पर सुपरमून दिखाई देगा\n✨ कल की विज्ञान और अंतरिक्ष ख़बरों के लिए हमें फ़ॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sciencenews #space #विज्ञान #isro",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Divers from Kutch to Andamans join survey of corals during El Niño",
+      "link": "https://www.thehindu.com/sci-tech/energy-and-environment/divers-from-kutch-to-andamans-join-survey-of-corals-during-el-nino/article71846240.ece"
+    },
+    {
+      "title": "CCMB unlocks African catfish’s survival secrets",
+      "link": "https://www.thehindu.com/sci-tech/science/ccmb-unlocks-african-catfishs-survival-secrets/article71844936.ece"
+    },
+    {
+      "title": "Christmas eve ‘supermoon’ 2026: Best IST times to watch",
+      "link": "https://www.thehindu.com/sci-tech/science/supermoon-december-24-2026-time-in-ist/article71840485.ece"
+    }
+  ]
+}
