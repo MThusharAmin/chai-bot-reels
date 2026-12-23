@@ -1,0 +1,58 @@
+{
+  "number": 341,
+  "format": "news",
+  "category": "tech",
+  "category_hi": "तकनीक और गैजेट्स",
+  "category_en": "Tech & Gadgets",
+  "title": "तकनीक और गैजेट्स की खास खबरें",
+  "title_en": "Special news on tech and gadgets",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की खबरों में आपका स्वागत है। आज की तकनीक और गैजेट्स से जुड़ी खबरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's news related to technology and gadgets.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "एक रिपोर्ट के अनुसार कैशफाई पर बिकने वाले पुराने स्मार्टफोन्स में से बयालीस प्रतिशत से अधिक फोन पांच साल पुराने थे।",
+      "en": "According to a report, more than forty-two percent of old smartphones sold on Cashify were five years old.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "विशेषज्ञों का कहना है कि कृत्रिम बुद्धिमत्ता के कारण पारंपरिक सॉफ्टवेयर इंजीनियरिंग की मांग में कमी आई है।",
+      "en": "Experts say that demand for traditional software engineering has declined due to artificial intelligence.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कृत्रिम बुद्धिमत्ता से जुड़ी चिंताओं के बीच गूगल के एक और इंजीनियर ने अपने पद से इस्तीफा दे दिया है।",
+      "en": "Amid concerns related to artificial intelligence, another Google engineer has resigned from his post.",
+      "face": "shocked"
+    },
+    {
+      "who": "bot",
+      "text": "कल की खबरों के लिए हमारे साथ जुड़े रहें और चाय का आनंद लें।",
+      "en": "Stay connected with us for tomorrow's news and enjoy your tea.",
+      "face": "happy"
+    }
+  ],
+  "caption": "तकनीक और गैजेट्स ☕🤖\n\n☕ कैशफाई की रिपोर्ट के अनुसार पुराने स्मार्टफोन्स की बिक्री में पांच साल पुराने फोन भी शामिल रहे\n💻 कृत्रिम बुद्धिमत्ता के प्रसार से पारंपरिक सॉफ्टवेयर नौकरियों की मांग में कमी दर्ज की गई\n🤖 कृत्रिम बुद्धिमत्ता से जुड़ी चिंताओं के चलते गूगल के एक और इंजीनियर ने इस्तीफा दिया\n✨ तकनीक जगत की ऐसी ही खबरों के लिए हमें फॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #technews #gadgets #तकनीक #smartphone",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Over 42% of refurbished smartphone sales on Cashify were five-year old devices",
+      "link": "https://www.thehindu.com/sci-tech/technology/over-42-of-refurbished-smartphone-sales-on-cashify-were-five-year-old-devices/article71847726.ece"
+    },
+    {
+      "title": "JNTUA V-C urges SITAMS graduates to adapt to rapidly changing technologies",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/jntua-v-c-urges-sitams-graduates-to-adapt-to-rapidly-changing-technologies/article71848785.ece"
+    },
+    {
+      "title": "Second Google engineer resigns publicly amid AI concerns",
+      "link": "https://www.thehindu.com/sci-tech/technology/second-google-engineer-resigns-publicly-amid-ai-concerns/article71833962.ece"
+    }
+  ]
+}
