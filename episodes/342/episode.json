@@ -1,0 +1,58 @@
+{
+  "number": 342,
+  "format": "news",
+  "category": "science",
+  "category_hi": "विज्ञान और अंतरिक्ष",
+  "category_en": "Science & Space",
+  "title": "विज्ञान और अंतरिक्ष की मुख्य खबरें",
+  "title_en": "Main Science and Space News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की विज्ञान ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's science news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "वैज्ञानिकों ने इंडो बर्मी पैंगोलिन की नई प्रजाति की खोज की है। यह अध्ययन आनुवंशिक विश्लेषण पर आधारित है।",
+      "en": "Scientists have discovered a new species of Indo-Burmese pangolin. This study is based on genetic analysis.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कृत्रिम बुद्धिमत्ता अनुसंधान पत्रों की सामान्य कमियों को पहचान सकती है। इससे मानव समीक्षकों को अधिक समय मिल सकेगा।",
+      "en": "Artificial intelligence can spot routine flaws in research papers. This will give human reviewers more time.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "गणितज्ञ अक्षय वेंकटेश ने कृत्रिम बुद्धिमत्ता और गणित पर चर्चा की। उन्होंने गणित के भविष्य पर अपने विचार रखे।",
+      "en": "Mathematician Akshay Venkatesh discussed artificial intelligence and mathematics. He shared his views on the future of math.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा ख़बरों के लिए हमसे जुड़े रहें। धन्यवाद।",
+      "en": "Stay connected with us for tomorrow's fresh news. Thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "विज्ञान और अंतरिक्ष ☕🤖\n\nवैज्ञानिकों ने इंडो बर्मी पैंगोलिन की नई प्रजाति की खोज की है\nकृत्रिम बुद्धिमत्ता अनुसंधान पत्रों की सामान्य कमियों को पहचानने में मदद करती है\nगणितज्ञ अक्षय वेंकटेश ने कृत्रिम बुद्धिमत्ता और गणित पर चर्चा की\nदैनिक समाचार के लिए हमें फ़ॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sciencenews #space #विज्ञान #isro",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "ZSI scientists discover new species of Indo-Burmese pangolin",
+      "link": "https://www.thehindu.com/sci-tech/science/zsi-scientists-discover-new-species-of-indo-burmese-pangolin/article69085347.ece"
+    },
+    {
+      "title": "AI spots flaws peer-reviewers miss, yet only humans can size up studies",
+      "link": "https://www.thehindu.com/sci-tech/science/ai-spots-flaws-peer-reviewers-miss-yet-only-humans-can-size-up-studies/article71834992.ece"
+    },
+    {
+      "title": "Fields Medalist Akshay Venkatesh on the history and future of mathematics and AI",
+      "link": "https://www.thehindu.com/videos/fields-medalist-akshay-venkatesh-on-the-history-and-future-of-mathematics-and-ai/article71843783.ece"
+    }
+  ]
+}
