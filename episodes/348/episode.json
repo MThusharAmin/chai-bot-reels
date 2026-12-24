@@ -1,0 +1,58 @@
+{
+  "number": 348,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "आज की प्रमुख फ़िल्म समीक्षाएं और रिलीज़",
+  "title_en": "Today's Major Film Reviews and Releases",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज के मनोरंजन जगत के मुख्य समाचार सुनिए।",
+      "en": "Hello, welcome to Chai Bot's news. Listen to today's top entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "सिद्धार्थ आनंद द्वारा निर्देशित फ़िल्म 'किंग' में शाहरुख़ ख़ान और सुहाना ख़ान साथ दिखाई दिए हैं। यह तीन घंटे से अधिक लंबी एक एक्शन फ़िल्म है।",
+      "en": "Shah Rukh Khan and Suhana Khan appear together in the film 'King', directed by Siddharth Anand. It is an action film spanning over three hours.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "निर्देशक तरुण मूर्ति की नई फ़िल्म 'अतिमनोहरम' में अभिनेता मोहनलाल ने प्रभावी अभिनय पेश किया है। हालांकि समीक्षकों के अनुसार फ़िल्म की कहानी काफी कमजोर है।",
+      "en": "Actor Mohanlal delivers an effective performance in director Tharun Moorthy's new film 'Athimanoharam'. However, according to critics, the film's story is quite weak.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "अभिनेता इमरान ख़ान की नई रोमांटिक कॉमेडी फ़िल्म 'अधूरे हम अधूरे तुम' नेटफ़्लिक्स पर प्रदर्शित हुई है। इस फ़िल्म के ज़रिए उन्होंने लंबे समय बाद वापसी की है।",
+      "en": "Actor Imran Khan's new romantic comedy film 'Adhure Hum Adhure Tum' has been released on Netflix. Through this film, he has made a comeback after a long time.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "सिनेमा की ऐसी ही दैनिक ख़बरों के लिए हमारे साथ जुड़े रहिए। धन्यवाद।",
+      "en": "Stay tuned with us for more daily cinema news like this. Thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 फ़िल्म 'किंग' में शाहरुख़ ख़ान और सुहाना ख़ान साथ आए नज़र।\n🎭 निर्देशक तरुण मूर्ति की फ़िल्म 'अतिमनोहरम' में दिखा मोहनलाल का अभिनय।\n📺 नेटफ़्लिक्स पर रिलीज़ हुई इमरान ख़ान की फ़िल्म 'अधूरे हम अधूरे तुम'।\nदैनिक मनोरंजन समाचारों के लिए हमें अवश्य फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "‘King’ movie review: Shah Rukh Khan dazzles in a bloated action juggernaut",
+      "link": "https://www.thehindu.com/entertainment/movies/king-movie-shah-rukh-khan-deepika-padukone-anil-kapoor-suhana-khan-abhishek-bachchan-siddharth-anand/article71852724.ece"
+    },
+    {
+      "title": "‘Athimanoharam’ movie review: Mohanlal shines in a lacklustre film that banks too much on his acting prowess",
+      "link": "https://www.thehindu.com/entertainment/movies/athimanoharam-movie-review-mohanlal-tharun-moorthy-meera-jasmine-ashiq-usman-jakes-bejoy/article71852646.ece"
+    },
+    {
+      "title": "‘Adhure Hum Adhure Tum’ movie review: Not the Imran Khan comeback we have been waiting for",
+      "link": "https://www.thehindu.com/entertainment/movies/adhure-hum-adhure-tum-movie-review-imran-khan-bhumi-pednekar-netflix-gurfateh-pirzada/article71848623.ece"
+    }
+  ]
+}
