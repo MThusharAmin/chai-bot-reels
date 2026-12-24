@@ -1,0 +1,58 @@
+{
+  "number": 344,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "आज के मुख्य मनोरंजन समाचार",
+  "title_en": "Today's Top Entertainment News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट के समाचार बुलेटिन में आपका स्वागत है। आइए आज की प्रमुख मनोरंजन ख़बरों पर नज़र डालते हैं।",
+      "en": "Hello, welcome to Chai Bot's news bulletin. Let us take a look at today's top entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "तेलुगु फ़िल्म आकासमलो ओका तारा में दलकीर सलमान और सात्विका वीरवल्ली नज़र आए हैं। पवन सादिनेनी द्वारा निर्देशित यह फ़िल्म उम्मीद और बालिकाओं के सपनों पर आधारित है।",
+      "en": "Dulquer Salmaan and Satvika Veeravalli feature in the Telugu film Aakasamlo Oka Tara. Directed by Pavan Sadineni, this film is based on hope and the dreams of the girl child.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "फ़िल्मकार करी बार्कर की नई हॉरर कॉमेडी फ़िल्म एनीथिंग बट घोस्ट्स का पहला ट्रेलर जारी हुआ है। यह कहानी फ़र्ज़ी भूत पकड़ने वालों की है जो असली अलौकिक संकट में फंस जाते हैं।",
+      "en": "The first trailer for filmmaker Curry Barker's new horror comedy Anything But Ghosts has been released. The story follows fake ghost hunters who encounter a real supernatural crisis.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "अभिनेता विजय कुमार ने अपनी हालिया रिलीज़ फ़िल्म अरिवु पर अपने विचार साझा किए हैं। इसके साथ ही उन्होंने बताया कि वह जल्द ही एक मनोरंजक फ़िल्म का निर्देशन करने वाले हैं।",
+      "en": "Actor Vijay Kumar shared his thoughts on his recent release Arivu. Along with this, he revealed that he plans to direct an entertaining film soon.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "मनोरंजन जगत की ख़बरों में आज के लिए इतना ही। कल की ताज़ा ख़बरों के लिए हमारे साथ जुड़े रहिए।",
+      "en": "That is all for today from the world of entertainment. Stay connected with us for tomorrow's fresh news.",
+      "face": "happy"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 दलकीर सलमान और सात्विका वीरवल्ली अभिनीत तेलुगु फ़िल्म आकासमलो ओका तारा बालिकाओं के सपनों पर केंद्रित है।\n👻 फ़िल्मकार करी बार्कर की नई हॉरर कॉमेडी एनीथिंग बट घोस्ट्स का पहला ट्रेलर जारी किया गया।\n🎥 अभिनेता विजय कुमार ने अपनी फ़िल्म अरिवु पर बात की और आगे निर्देशन करने की योजना साझा की।\n📲 रोज़ाना ताज़ा ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "‘Aakasamlo Oka Tara’ movie review: Dulquer Salmaan, Satvika Veeravalli shine in a Telugu film about hope",
+      "link": "https://www.thehindu.com/entertainment/movies/aakasamlo-oka-tara-movie-review-dulquer-salmaan-satvika-veeravalli-shine-in-a-telugu-film-about-hope/article71721323.ece"
+    },
+    {
+      "title": "‘Anything But Ghosts’ trailer: Curry Barker follows ‘Obsession’ with horror comedy about fake ghost hunters",
+      "link": "https://www.thehindu.com/entertainment/movies/anything-but-ghosts-trailer-curry-barker-follows-obsession-with-horror-comedy-about-fake-ghost-hunters/article71851857.ece"
+    },
+    {
+      "title": "‘Uriyadi’ Vijay Kumar on choosing angry young man stories: ‘I am biologically wired this way’",
+      "link": "https://www.thehindu.com/entertainment/movies/uriyadi-vijay-kumar-interview-arivu-tamil-movie-sathyasiva-kayal-anandhi-d56-dhanush/article71790675.ece"
+    }
+  ]
+}
