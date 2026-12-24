@@ -1,0 +1,58 @@
+{
+  "number": 345,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "विजय हजारे ट्रॉफी और घरेलू क्रिकेट के मुख्य समाचार",
+  "title_en": "Vijay Hazare Trophy and domestic cricket news",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की खेल ख़बरें सुनिए।",
+      "en": "Greetings, welcome to Chai Bot news. Listen to today's sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "विजय हजारे ट्रॉफी में यशस्वी जयसवाल ने नाबाद शतक बनाया। उनके शानदार प्रदर्शन से मुंबई ने हैदराबाद को हरा दिया।",
+      "en": "In the Vijay Hazare Trophy, Yashasvi Jaiswal scored an unbeaten century. With his brilliant performance, Mumbai defeated Hyderabad.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "एक अन्य मुकाबले में पंजाब ने बेहतरीन खेल दिखाया। पंजाब की टीम ने पुरुषों का अंडर तेईस खिताब अपने नाम कर लिया।",
+      "en": "In another match, Punjab displayed great play. The Punjab team won the men's under-23 title.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "उत्तराखंड के खिलाफ मैच में सजना ने शानदार गेंदबाजी की। उन्होंने नौ ओवर में बिना कोई रन दिए तीन विकेट लिए।",
+      "en": "Sajana bowled brilliantly in the match against Uttarakhand. She took three wickets in nine overs without conceding any runs.",
+      "face": "shocked"
+    },
+    {
+      "who": "bot",
+      "text": "आज की चाय के साथ ख़बरें समाप्त हुईं। कल की ताज़ा ख़बरों के लिए हमारे पेज को ज़रूर फ़ॉलो करें।",
+      "en": "Today's news with tea has ended. Be sure to follow our page for tomorrow's fresh news.",
+      "face": "love"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n☕ विजय हजारे ट्रॉफी में यशस्वी जयसवाल के नाबाद शतक से मुंबई ने हैदराबाद को हराया\n🏆 पंजाब की टीम ने पुरुषों का अंडर तेईस खिताब जीता\n🏏 उत्तराखंड के खिलाफ मैच में सजना ने शानदार गेंदबाजी करते हुए तीन विकेट लिए\n✨ खेल जगत की ऐसी ही खबरों के लिए हमें फ़ॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Vijay Hazare Trophy: Jaiswal’s unbeaten ton powers Mumbai past Hyderabad",
+      "link": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-jaiswals-unbeaten-ton-powers-mumbai-past-hyderabad/article71853362.ece"
+    },
+    {
+      "title": "Punjab wins men’s under-23 title",
+      "link": "https://www.thehindu.com/sport/cricket/punjab-wins-mens-under-23-title/article71849362.ece"
+    },
+    {
+      "title": "Sajana’s incredible spell of 9-9-0-3 rocks Uttarakhand",
+      "link": "https://www.thehindu.com/sport/cricket/sajanas-incredible-spell-of-9-9-0-3-rocks-uttarakhand/article71849208.ece"
+    }
+  ]
+}
