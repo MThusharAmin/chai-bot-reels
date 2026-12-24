@@ -1,0 +1,58 @@
+{
+  "number": 346,
+  "format": "news",
+  "category": "tech",
+  "category_hi": "तकनीक और गैजेट्स",
+  "category_en": "Tech & Gadgets",
+  "title": "आज की प्रमुख तकनीकी खबरें",
+  "title_en": "Today's Top Tech Headlines",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की खबरों में आपका स्वागत है। आज की तकनीक और गैजेट्स से जुड़ी बड़ी खबरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot's news. Listen to today's top stories from tech and gadgets.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "नथिंग अट्ठाईस दिसंबर को भारत में पच्चीस हज़ार रुपये से कम का फोन फोर सी लॉन्च करेगी। बढ़ती लागत के बीच कंपनी ने मध्यम श्रेणी के फोन पर ध्यान दिया है।",
+      "en": "Nothing will launch the Phone 4c in India on December twenty-eighth for under twenty-five thousand rupees. Amid rising costs, the company focused on mid-range phones.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "ऐप्पल ने अपने नए आईपैड मिनी में पहली बार ओलेड डिस्प्ले शामिल किया है। समीक्षा के अनुसार यह अब तक का सबसे बेहतरीन आईपैड मिनी है।",
+      "en": "Apple has brought an OLED display to its new iPad mini for the first time. According to reviews, it is the best iPad mini yet.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "मेमोरी चिप की बढ़ती कीमतों के बावजूद भारत में फोल्डेबल स्मार्टफोन का प्रदर्शन बेहतर रहा है। व्यापक स्मार्टफोन बाजार में चुनौतियों के बीच यह वर्ग मजबूत बना रहा।",
+      "en": "Despite rising memory chip prices, foldable smartphones performed relatively well in India. Amid challenges in the broader smartphone market, this segment remained strong.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "तकनीक की दुनिया की ताज़ा खबरों के लिए हमसे जुड़े रहें। आपका दिन शुभ हो।",
+      "en": "Stay connected with us for the latest news from the tech world. Have a great day.",
+      "face": "happy"
+    }
+  ],
+  "caption": "तकनीक और गैजेट्स ☕🤖\n\n📱 नथिंग अट्ठाईस दिसंबर को भारत में पच्चीस हज़ार रुपये से कम बजट में नया फोन फोर सी पेश करेगी।\n💻 ऐप्पल ने अपने नए आईपैड मिनी में पहली बार ओलेड डिस्प्ले शामिल किया है।\n✨ पुर्जों की बढ़ती लागत के बीच भी भारत में फोल्डेबल स्मार्टफोन बाजार मजबूत बना रहा।\nदैनिक तकनीकी समाचारों के लिए हमें फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #technews #gadgets #तकनीक #smartphone",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Nothing to launch Phone 4c for under ₹25K buyers in India on Dec 28",
+      "link": "https://www.thehindu.com/sci-tech/technology/gadgets/nothing-to-launch-phone-4c-for-under-25k-buyers-in-india-on-dec-28/article71852139.ece"
+    },
+    {
+      "title": "iPad mini 2026 Review: The best iPad mini yet, and perhaps an ideal reading device",
+      "link": "https://www.thehindu.com/sci-tech/technology/ipad-mini-2026-review-the-best-ipad-mini-yet-and-perhaps-an-ideal-reading-device/article71851374.ece"
+    },
+    {
+      "title": "How major smartphone brands weathered 2026 amid memory chip crunch",
+      "link": "https://www.thehindu.com/sci-tech/technology/how-major-smartphone-brands-weathered-2026-amid-memory-chip-crunch/article71851791.ece"
+    }
+  ]
+}
