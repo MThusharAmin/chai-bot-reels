@@ -1,0 +1,58 @@
+{
+  "number": 343,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "संस्कृति और कला की अच्छी ख़बरें",
+  "title_en": "Good news on culture and arts",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की अच्छी और अनोखी ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's good and unusual news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "तिरुवनंतपुरम का तटीय क्षेत्र क्रिसमस के अवसर पर जगमगा उठा है। यहाँ समुदाय के लोग समुद्र तटों पर बड़े पैमाने पर प्रकाश व्यवस्था कर रहे हैं जो जनवरी के शुरुआती दिनों तक रहेगी।",
+      "en": "Thiruvananthapuram's coastal area has lit up for Christmas. Here communities are illuminating beaches with arrangements that will last until early January.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "चेन्नई के आंग्ल-भारतीय समुदाय ने वार्षिक क्रिसमस बॉल की अपनी परंपरा को जीवंत रखा है। सभी पीढ़ियों के लोग संगीत और नृत्य के इस पारंपरिक आयोजन में एक साथ एकत्र होते हैं।",
+      "en": "Chennai's Anglo-Indian community has kept alive its tradition of the annual Christmas ball. People of all generations gather together in this traditional event of music and dance.",
+      "face": "love"
+    },
+    {
+      "who": "bot",
+      "text": "कोलकाता अंतरराष्ट्रीय फिल्म समारोह का समापन हो गया है। इस समारोह में नागालैंड की फ़िल्म आंग ने सर्वश्रेष्ठ अंतरराष्ट्रीय फ़िल्म का पुरस्कार प्राप्त किया है।",
+      "en": "The Kolkata International Film Festival has concluded. In this festival, the Nagaland film Angh has received the best international film award.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "आज की ख़बरें समाप्त हुईं। कल की नई और ताज़ा ख़बरों के लिए हमारे साथ बने रहिए।",
+      "en": "Today's news is concluded. Stay with us for tomorrow's new and fresh news.",
+      "face": "happy"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\nतिरुवनंतपुरम के तट पर क्रिसमस का अनूठा उत्सव मनाया जा रहा है।\nचेन्नई में आंग्ल-भारतीय समुदाय ने पारंपरिक क्रिसमस बॉल का आयोजन किया।\nकोलकाता अंतरराष्ट्रीय फिल्म समारोह में नागालैंड की फ़िल्म आंग को पुरस्कार मिला।\nप्रतिदिन की ताज़ा ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "How Thiruvananthapuram’s coast lights up for Christmas",
+      "link": "https://www.thehindu.com/society/christmas-celebrations-thiruvananthapuram-coast-light-shows/article71844568.ece"
+    },
+    {
+      "title": "Chennai’s Anglo-Indians keep the Christmas Ball alive",
+      "link": "https://www.thehindu.com/society/history-and-culture/chennai-anglo-indian-christmas-ball-tradition/article71840771.ece"
+    },
+    {
+      "title": "KIFF 2026 concludes; Nagaland film ‘Angh’ bags best international film award",
+      "link": "https://www.thehindu.com/entertainment/movies/kiff-2026-concludes-nagaland-film-angh-bags-best-international-film-award/article71851815.ece"
+    }
+  ]
+}
