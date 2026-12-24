@@ -1,0 +1,58 @@
+{
+  "number": 347,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "चाय के साथ सुनिए आज की अनोखी और अच्छी ख़बरें",
+  "title_en": "Listen to today's good and unusual news with chai",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की अच्छी और अनोखी ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's good and unusual news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कोच्चि के जोसफ के ए क्रिसमस के लिए अपने हाथों से कागज के लालटेन और तारे बनाते हैं। वह ऐसे सामान बनाने वाले गिने चुने कारीगरों में से एक हैं।",
+      "en": "Joseph KA from Kochi makes paper lanterns and stars for Christmas with his own hands. He is one of the few remaining makers of such items.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "तिरुवनंतपुरम की कला और शिल्प शिक्षिका जिषिमोल जे आर ने अनोखा काम किया है। उन्होंने सबसे कम समय में विभिन्न प्रकार के अनाजों से आभूषण बनाने का रिकॉर्ड बनाया है।",
+      "en": "Jishimol JR, an art and craft teacher from Thiruvananthapuram, has done something unique. She created a record for making jewellery with different types of grains in the shortest time.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "भारतीय डाक विभाग ने बेंगलुरु के एक सौ बारह साल पुराने क्लेरेंस हाई स्कूल का इतिहास सहेजा है। इसके लिए विभाग ने एक विशेष स्मारक डाक टिकट जारी किया है।",
+      "en": "India Post has preserved the history of the one hundred and twelve year old Clarence High School in Bengaluru. For this, the department has issued a commemorative postage stamp.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल फिर मिलेंगे नई ख़बरों के साथ। कृपया कल के बुलेटिन के लिए हमें फॉलो करना न भूलें।",
+      "en": "Will meet again tomorrow with new news. Please do not forget to follow us for tomorrow's bulletin.",
+      "face": "love"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n☕ कोच्चि के जोसफ अपने हाथों से क्रिसमस के लिए कागज के लालटेन और तारे बनाते हैं\n🌾 तिरुवनंतपुरम की जिषिमोल ने कम समय में अनाजों से आभूषण बनाकर रिकॉर्ड बनाया है\n🏫 भारतीय डाक ने एक सौ बारह साल पुराने क्लेरेंस हाई स्कूल पर स्मारक डाक टिकट जारी किया है\n✨ कल की ताज़ा ख़बरों के लिए हमें फॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Joseph KA from Kochi makes paper lanterns and stars for Christmas",
+      "link": "https://www.thehindu.com/news/cities/Kochi/joseph-ka-from-kochi-makes-paper-lanterns-and-stars-for-christmas/article71847964.ece"
+    },
+    {
+      "title": "Jishimol JR from Thiruvananthapuram on the jewellery she crafts with seeds and grains",
+      "link": "https://www.thehindu.com/news/cities/Thiruvananthapuram/jishimol-jr-artist-craft-jewellery-grains-seeds/article71849856.ece"
+    },
+    {
+      "title": "Bengaluru’s Clarence High School now in India Post’s records",
+      "link": "https://www.thehindu.com/news/cities/bangalore/bengalurus-clarence-high-school-now-in-india-posts-records/article71848676.ece"
+    }
+  ]
+}
