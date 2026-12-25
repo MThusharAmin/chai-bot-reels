@@ -1,0 +1,58 @@
+{
+  "number": 353,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "श्रेयंका और इशान किशन का शानदार प्रदर्शन",
+  "title_en": "Shreyanka and Ishan Kishan show stellar performance",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की खेल ख़बरें सुनिए।",
+      "en": "Greetings, welcome to Chai Bot news. Listen to today's sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "क्रिकेटर श्रेयंका ने सूची ए क्रिकेट के एक ओवर में इकतीस रन बनाए। उन्होंने इस मुकाबले में एक नया कीर्तिमान स्थापित किया है।",
+      "en": "Cricketer Shreyanka scored thirty-one runs in an over in List-A cricket. She has set a new record in this match.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "भारत और श्रीलंका के बीच हुए मुकाबले में इशान किशन ने चौवन गेंदों पर बयासी रन बनाए। उनके इस शानदार खेल से भारतीय टीम ने श्रृंखला अपने नाम कर ली।",
+      "en": "In the match between India and Sri Lanka, Ishan Kishan scored eighty-two runs in fifty-four balls. With this stellar game, the Indian team secured the series.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "भारतीय महिला क्रिकेट टीम दक्षिण अफ्रीका के खिलाफ श्रृंखला खेलेगी। यह आगामी चैंपियंस ट्रॉफी से पहले उनका अंतिम टी बीस मुकाबला होगा।",
+      "en": "The Indian women's cricket team will play a series against South Africa. This will be their final T20 assignment before the upcoming Champions Trophy.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा खेल ख़बरों के लिए हमारे साथ जुड़े रहिए। आपका दिन शुभ हो।",
+      "en": "Stay connected with us for tomorrow's fresh sports news. Have a good day.",
+      "face": "love"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n🏏 श्रेयंका ने सूची ए क्रिकेट के एक ओवर में बनाए इकतीस रन\n🇮🇳 इशान किशन के बयासी रनों की मदद से भारत ने जीती श्रृंखला\n🏆 दक्षिण अफ्रीका के खिलाफ श्रृंखला से पहले तैयारी कर रही है भारतीय महिला टीम\nरोज़ाना खेल जगत की ताज़ा ख़बरों के लिए हमें फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Shreyanka smashes a record 31 runs in an over in List-A cricket",
+      "link": "https://www.thehindu.com/sport/cricket/shreyanka-smashes-a-record-31-runs-in-an-over-in-list-a-cricket/article71857216.ece"
+    },
+    {
+      "title": "India vs. Sri Lanka second T20I: Kishan special sets up another series win for Men in Blue",
+      "link": "https://www.thehindu.com/sport/cricket/india-sri-lanka-second-mens-t20i-cuttack-december-24-2026/article71853807.ece"
+    },
+    {
+      "title": "IND-W vs SA-W T20I series: India looks to fine-tune combinations, carry winning momentum",
+      "link": "https://www.thehindu.com/sport/cricket/india-women-vs-south-africa-women-first-t20-international-in-benoni/article71855901.ece"
+    }
+  ]
+}
