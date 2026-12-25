@@ -1,0 +1,48 @@
+{
+  "number": 349,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "भारतीय क्रिकेट टीम की शानदार जीत और रिकॉर्ड",
+  "title_en": "Indian cricket team stellar win and records",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की खेल ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "विजय हजारे ट्रॉफी में बंगाल ने केरल को हरा दिया है। कप्तान अभिषेक पोरेल ने अपने पदार्पण मैच में एक सौ बयासी रन बनाए।",
+      "en": "In the Vijay Hazare Trophy, Bengal defeated Kerala. Captain Abhishek Porel scored 182 runs in his debut match as captain.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "न्यूज़ीलैंड के खिलाड़ी टॉम लाथम ने सौ टेस्ट मैच खेलने की उपलब्धि हासिल की है। उन्होंने अपने करियर की शुरुआत सन दो हज़ार चौदह में भारत के खिलाफ की थी।",
+      "en": "New Zealand player Tom Latham achieved the milestone of playing one hundred Test matches. He started his career against India in two thousand fourteen.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "आज की चाय और ख़बरें समाप्त हुईं। कल की ताज़ा खेल ख़बरों के लिए हमारे साथ बने रहिए।",
+      "en": "Today's tea and news are over. Stay with us for tomorrow's fresh sports news.",
+      "face": "love"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n🔹 विजय हजारे ट्रॉफी में बंगाल ने केरल को हरा दिया है।\n🔹 न्यूज़ीलैंड के खिलाड़ी टॉम लाथम ने सौ टेस्ट मैच खेलने की उपलब्धि हासिल की है।\nरोज़ की ताज़ा ख़बरों के लिए फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Vijay Hazare Trophy: Porel to the fore as Bengal routs Kerala",
+      "link": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-porel-to-the-fore-as-bengal-routs-kerala/article71853768.ece"
+    },
+    {
+      "title": "AUS vs NZ third Test: ‘Proud’ Tom Latham joins elite few New Zealanders to play 100 Tests",
+      "link": "https://www.thehindu.com/sport/cricket/australia-vs-new-zealand-third-test-tom-latham-100th-test/article71855501.ece"
+    }
+  ]
+}
