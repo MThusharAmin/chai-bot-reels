@@ -1,0 +1,58 @@
+{
+  "number": 352,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "आज के मुख्य मनोरंजन समाचार",
+  "title_en": "Today's Top Entertainment News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज के मनोरंजन समाचार सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "निर्देशक राम कुमार की फ़िल्म इरंडु वानम में ममिता बैजू और विष्णु विशाल मुख्य भूमिका में हैं। इस प्रेम कथा में दोनों कलाकारों के अभिनय को सराहा गया है।",
+      "en": "Mamitha Baiju and Vishnu Vishal star in director Ram Kumar's film Irandu Vaanam. Both actors' performances have been praised in this love story.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "पंडित विश्व मोहन भट्ट और पटला सतीश शेट्टी को अल्वाज विरासत पुरस्कार के लिए चुना गया है। यह सम्मान भारतीय कला और परंपरा के संवर्धन हेतु दिया जाता है।",
+      "en": "Pandit Vishwa Mohan Bhatt and Patla Satish Shetty have been chosen for the Alva's Virasat Award. This honor is given for the preservation of Indian art and tradition.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "फैशन डिज़ाइनर मसाबा गुप्ता ने एक विशेष मंच पर अपने नए संग्रह का प्रदर्शन किया। इस कार्यक्रम में अभिनेत्री अनन्या पांडे और नीना गुप्ता ने भी भाग लिया।",
+      "en": "Fashion designer Masaba Gupta showcased her new collection on a special platform. Actresses Ananya Panday and Neena Gupta also participated in this event.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "आज के मनोरंजन बुलेटिन में इतना ही, ताज़ा ख़बरों के लिए हमारे साथ बने रहें, धन्यवाद।",
+      "en": "That is all for today's entertainment bulletin, stay connected with us for fresh news, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 ममिता बैजू और विष्णु विशाल की नई प्रेम कथा फ़िल्म इरंडु वानम की चर्चा।\n🏆 पंडित विश्व मोहन भट्ट और पटला सतीश शेट्टी को मिला प्रतिष्ठित अल्वाज विरासत पुरस्कार।\n✨ डिज़ाइनर मसाबा गुप्ता के फैशन शो में शामिल हुईं अनन्या पांडे और नीना गुप्ता।\nरोज़ाना ताज़ा समाचारों के लिए हमें फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "‘Irandu Vaanam’ movie review: Mamitha Baiju delivers a terrific performance in Ram Kumar’s melodious love story",
+      "link": "https://www.thehindu.com/entertainment/movies/irandu-vaanam-movie-review-mamitha-baiju-vishnu-vishal-ram-kumar-dhibu-ninan-thomas/article71856278.ece"
+    },
+    {
+      "title": "Pandit Vishwa Mohan Bhatt, Patla Satish Shetty chosen for Alva’s Virasat Award 2027",
+      "link": "https://www.thehindu.com/news/cities/Mangalore/pandit-vishwa-mohan-bhatt-patla-satish-shetty-chosen-for-alvas-virasat-award-2027/article71856142.ece"
+    },
+    {
+      "title": "Masaba Gupta’s three-act solo showcase celebrates tropical cheer, heritage craft and evolving design",
+      "link": "https://www.thehindu.com/life-and-style/fashion/masaba-guptas-three-act-solo-showcase-celebrates-tropical-cheer-heritage-craft-and-evolving-design/article71853014.ece"
+    }
+  ]
+}
