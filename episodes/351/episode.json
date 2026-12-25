@@ -1,0 +1,58 @@
+{
+  "number": 351,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "कला, सजावट और खानपान की अनोखी ख़बरें",
+  "title_en": "Unusual News in Art, Decor, and Food",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़ास पेशकश में आपका स्वागत है। आज की अच्छी और अनोखी ख़बरें सुनिए।",
+      "en": "Hello and welcome to Chai Bot's special edition. Listen to today's good and unusual news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "सेरेंडिपिटी कला महोत्सव में फोटोग्राफर करण कपूर ने दो सौ तस्वीरों के ज़रिए गोवा को दर्शाया है। इसमें उनके बचपन की यादें और दो दशकों के अनुभव शामिल हैं।",
+      "en": "At the Serendipity Arts Festival, photographer Karan Kapoor showcased Goa through two hundred photographs. It includes his childhood memories and experiences spanning two decades.",
+      "face": "love"
+    },
+    {
+      "who": "bot",
+      "text": "वर्ष दो हज़ार छब्बीस में घरों की आंतरिक सजावट में कोटा पत्थर और भारतीय शिल्पकला का रुझान बढ़ा है। लोग अब पारिवारिक विरासत दर्शाने वाली चीज़ों को पसंद कर रहे हैं।",
+      "en": "In the year twenty twenty-six, home interiors saw a growing trend towards Kota stone and Indian craftsmanship. People now prefer items that reflect family heritage.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "खानपान के क्षेत्र में इस साल बेने डोसा और पूर्वोत्तर के व्यंजनों को नई पहचान मिली। इसके अलावा खाद्य सुरक्षा और प्रीबायोटिक सोडे की लोकप्रियता में भी इज़ाफ़ा हुआ।",
+      "en": "In the food sector this year, benne dosas and North Eastern cuisine gained fresh prominence. In addition, food safety and prebiotic sodas also saw a rise in popularity.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "ताज़ा और सकारात्मक ख़बरों के लिए हमारे साथ जुड़े रहिए, धन्यवाद।",
+      "en": "Stay connected with us for fresh and positive news, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n📸 फोटोग्राफर करण कपूर ने कला महोत्सव में दो सौ तस्वीरों के माध्यम से गोवा की पुरानी यादों को प्रदर्शित किया।\n🏡 घरों की आंतरिक साज-सज्जा में कोटा पत्थर और पारंपरिक भारतीय शिल्पकला का प्रचलन तेज़ी से बढ़ा है।\n🍽️ इस वर्ष खानपान के नए रुझानों में बेने डोसा, पूर्वोत्तर के व्यंजन और प्रीबायोटिक पेय प्रमुख रहे।\nदेश और दुनिया की ऐसी ही सकारात्मक ख़बरों के लिए हमें फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Shashi Kapoor’s son Karan revisits a lost Goa through 200 photographs",
+      "link": "https://www.thehindu.com/entertainment/art/shashi-kapoors-son-karan-revisits-a-lost-goa-through-200-photographs/article71823578.ece"
+    },
+    {
+      "title": "From Italian marble to Kota stone: How home interiors changed in 2026",
+      "link": "https://www.thehindu.com/life-and-style/homes-and-gardens/from-italian-marble-to-kota-stone-how-home-interiors-changed-in-2026/article71848404.ece"
+    },
+    {
+      "title": "2026 in food: A look back at the biggest restaurant and dining trends of the year",
+      "link": "https://www.thehindu.com/food/features/2026-in-food-a-look-back-at-the-biggest-restaurant-and-dining-trends-of-the-year/article71786273.ece"
+    }
+  ]
+}
