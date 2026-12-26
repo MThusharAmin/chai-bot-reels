@@ -1,0 +1,58 @@
+{
+  "number": 357,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "खेल और विकास की मुख्य ख़बरें",
+  "title_en": "Main news of sports and development",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की अच्छी और अनोखी ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's good and unusual news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "राष्ट्रीय गो कार्ट प्रतियोगिता में एस आर के आर ई सी की टीम ने चार पुरस्कार जीते हैं। यह सफलता उनकी मेहनत का परिणाम है।",
+      "en": "The SRKREC team has won four awards at the national Go-Kart Championship. This success is the result of their hard work.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "राज्य सीनियर बेसबॉल चैंपियनशिप में रंगा रेड्डी जिले ने स्वर्ण पदक हासिल किया है। इस प्रतियोगिता में टीम का प्रदर्शन शानदार रहा।",
+      "en": "Ranga Reddy district has won the gold medal at the State Senior Baseball Championship. The team's performance in this competition was wonderful.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "विशाखापत्तनम में उसीकोंडा की इमारतें सत्ताईस दिसंबर से आम जनता के लिए खोली जाएंगी। लोग इन इमारतों को देख सकेंगे।",
+      "en": "Rushikonda buildings in Visakhapatnam will be open to the general public from December twenty-seven. People will be able to see these buildings.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा ख़बरों के लिए हमारे साथ जुड़े रहिए। अपनी चाय का आनंद लेते रहें।",
+      "en": "Stay connected with us for tomorrow's fresh news. Keep enjoying your tea.",
+      "face": "love"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n☕ राष्ट्रीय गो कार्ट प्रतियोगिता में एस आर के आर ई सी की टीम ने जीते चार पुरस्कार\n🏆 राज्य सीनियर बेसबॉल चैंपियनशिप में रंगा रेड्डी जिले ने जीता स्वर्ण पदक\n🏛️ विशाखापत्तनम में सत्ताईस दिसंबर से आम जनता के लिए खुलेंगी उसीकोंडा की इमारतें\n✨ कल की ताज़ा ख़बरों के लिए हमें फ़ॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "SRKREC team bags four awards at national Go-Kart Championship",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/srkrec-team-bags-four-awards-at-national-go-kart-championship/article71859850.ece"
+    },
+    {
+      "title": "Ranga Reddy district wins gold at State Senior Baseball Championship",
+      "link": "https://www.thehindu.com/news/national/telangana/ranga-reddy-district-wins-gold-at-state-senior-baseball-championship/article71859373.ece"
+    },
+    {
+      "title": "Rushikonda buildings to open to public from December 27",
+      "link": "https://www.thehindu.com/news/cities/Visakhapatnam/rushikonda-buildings-to-open-to-public-from-december-27/article71859793.ece"
+    }
+  ]
+}
