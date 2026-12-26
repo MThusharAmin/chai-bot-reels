@@ -1,0 +1,58 @@
+{
+  "number": 354,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "बेंगलुरु और कोच्चि में क्रिसमस की धूम",
+  "title_en": "Christmas celebrations in Bengaluru and Kochi",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की अच्छी और अनोखी ख़बरें सुनिए।",
+      "en": "Namaste, welcome to Chai Bot news. Listen to today's good and unusual news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "बेंगलुरु के पुराने निवासी पुरानी यादें ताजा कर रहे हैं। वे कैरल और केक के साथ बीते समय के क्रिसमस को याद कर रहे हैं।",
+      "en": "Old residents of Bengaluru are refreshing old memories. They are remembering past Christmases with carols and cake.",
+      "face": "love"
+    },
+    {
+      "who": "bot",
+      "text": "विशाखापत्तनम में एक आंग्ल भारतीय परिवार के रसोईघर में खास रौनक है। वहाँ भोजन और परिवार के साथ क्रिसमस की परंपराएँ जीवंत हो उठी हैं।",
+      "en": "There is special festive cheer in an Anglo-Indian family kitchen in Visakhapatnam. Christmas traditions have come alive there with food and family.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कोच्चि में बिशप हाउस के परिसर में एक बहुत बड़ा क्रिसमस तारा लगाया गया है। इस तारे की कुल ऊँचाई पचास फीट है।",
+      "en": "A very large Christmas star has been installed at the Bishop House premises in Kochi. The total height of this star is fifty feet.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल फिर मिलेंगे नई ख़बरों के साथ। कृपया कल की खबरों के लिए हमें फॉलो करना न भूलें।",
+      "en": "We will meet again tomorrow with new news. Please do not forget to follow us for tomorrow's news.",
+      "face": "happy"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n☕ बेंगलुरु के पुराने निवासी अपने पुराने दिनों के क्रिसमस की सुनहरी यादें ताजा कर रहे हैं।\n🎄 विशाखापत्तनम के एक परिवार के रसोईघर में क्रिसमस की परंपराओं और व्यंजनों की रौनक छाई हुई है।\n⭐ कोच्चि के बिशप हाउस में पचास फीट ऊँचा विशाल क्रिसमस तारा आकर्षण का केंद्र बना है।\n✨ ऐसी ही रोचक खबरों के लिए हमें रोजाना फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Old Bangaloreans recall vintage Christmas memories of carols, cake and cheer",
+      "link": "https://www.thehindu.com/news/cities/bangalore/old-bangaloreans-recall-vintage-christmas-memories-of-carols-cake-and-cheer/article71829761.ece"
+    },
+    {
+      "title": "Christmas traditions: Inside a Visakhapatnam Anglo-Indian family’s festive kitchen",
+      "link": "https://www.thehindu.com/society/history-and-culture/christmas-traditions-inside-a-visakhapatnam-anglo-indian-familys-festive-kitchen/article71851669.ece"
+    },
+    {
+      "title": "Bishop’s House’s 50-foot-tall Christmas star",
+      "link": "https://www.thehindu.com/life-and-style/bishops-houses-50-foot-tall-christmas-star/article71848526.ece"
+    }
+  ]
+}
