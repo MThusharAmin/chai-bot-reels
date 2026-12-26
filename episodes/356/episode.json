@@ -1,0 +1,58 @@
+{
+  "number": 356,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "खेल जगत की प्रमुख और ताज़ा ख़बरें",
+  "title_en": "Major and fresh sports news updates",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की खेल ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "हजारे ट्रॉफी में तमिलनाडु के कप्तान साई सुदर्शन अंतिम दो लीग मैचों से बाहर हो गए हैं। वह पुनतवास के लिए बंगलुरु स्थित केंद्र वापस जा रहे हैं।",
+      "en": "Tamil Nadu captain Sai Sudharsan is ruled out of the last two league games in the Hazare Trophy. He is heading back to the center in Bengaluru for rehab.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "महिला लिस्ट ए क्रिकेट में श्रेयांका पाटिल ने एक ओवर में इकतीस रन बनाकर विश्व रिकॉर्ड बनाया है। उन्होंने उनसठ गेंदों पर एक सौ चौबीस रनों की पारी खेली।",
+      "en": "Shreyanka Patil set a world record in women's List A cricket by hitting 31 runs in an over. She played an innings of 124 runs off 59 balls.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "ऑस्ट्रेलिया और न्यूजीलैंड के बीच तीसरे टेस्ट मैच में पैट कमिंस और जोश हेज़लवुड की वापसी हुई है। न्यूजीलैंड की टीम ऑस्ट्रेलिया में श्रृंखला जीतने का प्रयास कर रही है।",
+      "en": "Pat Cummins and Josh Hazlewood have returned for the third Test between Australia and New Zealand. New Zealand is trying to win a series in Australia.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल की खेल ख़बरों के लिए हमारे साथ जुड़े रहिए और चाय का आनंद लेते रहिए।",
+      "en": "Stay connected with us for tomorrow's sports news and keep enjoying chai.",
+      "face": "love"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n☕ हज़ारे ट्रॉफी से तमिलनाडु के कप्तान साई सुदर्शन बाहर हुए\n🏏 श्रेयांका पाटिल ने महिला लिस्ट ए क्रिकेट में बनाया विश्व रिकॉर्ड\n🇦🇺 ऑस्ट्रेलिया और न्यूज़ीलैंड के तीसरे टेस्ट मैच में कमिंस और हेज़लवुड की वापसी\nकल की ताज़ा खेल ख़बरों के लिए हमें फॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Hazare Trophy: Sai Sudharsan ruled out of last two league games",
+      "link": "https://www.thehindu.com/sport/cricket/hazare-trophy-sai-sudharsan-ruled-out-of-last-two-league-games/article71859829.ece"
+    },
+    {
+      "title": "Shreyanka Patil hits 31 runs in an over, sets world record in women’s List A cricket",
+      "link": "https://www.thehindu.com/sport/cricket/shreyanka-patil-hits-31-runs-in-an-over-sets-world-record-in-womens-list-a-cricket/article71858475.ece"
+    },
+    {
+      "title": "AUS vs NZ third Test: Cummins, Hazlewood return for ‘hungry’ Australia against New Zealand",
+      "link": "https://www.thehindu.com/sport/cricket/australia-vs-new-zealand-third-test-in-melbourne-preview/article71855487.ece"
+    }
+  ]
+}
