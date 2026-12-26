@@ -1,0 +1,58 @@
+{
+  "number": 355,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "आज के मुख्य मनोरंजन समाचार",
+  "title_en": "Today's Top Entertainment News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट के मंच पर आपका स्वागत है। आज के प्रमुख मनोरंजन समाचार सुनिए।",
+      "en": "Hello, welcome to Chai Bot. Listen to today's top entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "'हैरी पॉटर ऐंड द फ़िलॉसफ़र्स स्टोन' के नए रूपांतरण का प्रदर्शन हुआ है। इसमें मुख्य कलाकारों ने सराहनीय अभिनय किया है और जादू की दुनिया को दिखाया गया है।",
+      "en": "The new adaptation of Harry Potter and the Philosopher’s Stone has premiered. The leads delivered delightful performances showcasing the magical world.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "निर्देशक रा वेंकट की तमिल फ़िल्म 'थगप्पन' रिलीज़ हो गई है। अभिनेता जीवा अभिनीत इस पारिवारिक फ़िल्म में एक्शन और हास्य के दृश्य प्रस्तुत किए गए हैं।",
+      "en": "Director Ra Venkat's Tamil film Thagappan has been released. Starring actor Jiiva, this family drama features action and comedy sequences.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "युवा कर्नाटक गायिका भव्या हरि ने संगीत अकादमी के दिसंबर समारोह में प्रस्तुति दी। उन्होंने अपनी समृद्ध गायन शैली और परंपरा की विविधता का सुंदर प्रदर्शन किया।",
+      "en": "Young Carnatic vocalist Bhavya Hari performed at The Music Academy’s December festival. She displayed a rich musical repertoire with tradition and variety.",
+      "face": "love"
+    },
+    {
+      "who": "bot",
+      "text": "ताज़ा मनोरंजन समाचारों के लिए हमारे साथ जुड़े रहिए। कल फिर मिलेंगे, धन्यवाद।",
+      "en": "Stay connected with us for the latest entertainment news. See you tomorrow, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 'हैरी पॉटर ऐंड द फ़िलॉसफ़र्स स्टोन' के नए रूपांतरण का प्रदर्शन हुआ।\n🎭 अभिनेता जीवा की नई पारिवारिक तमिल फ़िल्म 'थगप्पन' रिलीज़ हुई।\n🎶 गायिका भव्या हरि ने संगीत अकादमी के दिसंबर समारोह में प्रस्तुति दी।\nरोज़ाना के ताज़ा समाचारों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "‘Harry Potter and the Philosopher’s Stone’ premiere review: A charming but somewhat needless adaptation",
+      "link": "https://www.thehindu.com/entertainment/movies/harry-potterand-the-philosophers-stonepremiere-review-a-charming-but-somewhat-needless-adaptation/article71858668.ece"
+    },
+    {
+      "title": "‘Thagappan’ movie review: Jiiva takes the sentimental route in this old-school family drama",
+      "link": "https://www.thehindu.com/entertainment/movies/thagappan-tamil-movie-review-jiiva-jeeva-rajisha-vijayan-ra-venkat-marshall-robinson/article71852220.ece"
+    },
+    {
+      "title": "Young Carnatic vocalist Bhavya Hari displays her flair for tradition and variety",
+      "link": "https://www.thehindu.com/entertainment/music/bhavya-hari-music-academy-carnatic-concert-review/article71848510.ece"
+    }
+  ]
+}
