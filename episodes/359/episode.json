@@ -1,0 +1,58 @@
+{
+  "number": 359,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "विजय हजारे ट्रॉफी और महिला क्रिकेट के मुख्य समाचार",
+  "title_en": "Vijay Hazare Trophy and Women Cricket News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की खेल ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "विजय हजारे ट्रॉफी में हैदराबाद ने सुपर ओवर में रोमांचक मुकाबला जीता। गुजरात ने शानदार प्रदर्शन करते हुए मुंबई को पहली हार का सामना कराया।",
+      "en": "In Vijay Hazare Trophy, Hyderabad won a thrilling match in the Super Over. Gujarat handed Mumbai its first loss with a great performance.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "बड़ौदा ने तमिलनाडु की विजय रथ यात्रा को रोकते हुए शानदार जीत दर्ज की। उत्तराखंड की टीम ने भी अपने मुकाबले में बेहतरीन प्रदर्शन किया।",
+      "en": "Baroda registered a brilliant win stopping Tamil Nadu's unbeaten run. Uttarakhand team also performed great in their match.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "महिला टी बीस सीरीज़ के पहले मुकाबले में भारतीय टीम ने पांच विकेट से जीत हासिल की। शफ़ाली ने बेहतरीन पारी खेलकर टीम को विजयी बनाया।",
+      "en": "In the first match of the women T twenty series, the Indian team secured a five-wicket win. Shafali played a brilliant innings to lead the team to victory.",
+      "face": "love"
+    },
+    {
+      "who": "bot",
+      "text": "आज की चाय के साथ ख़बरें समाप्त हुई। कल की ताज़ा ख़बरों के लिए हमें फ़ॉलो करें।",
+      "en": "News ends with today's tea. Follow us for tomorrow's fresh news.",
+      "face": "happy"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n🏏 विजय हजारे ट्रॉफी में हैदराबाद और बड़ौदा की शानदार जीत\n🏆 महिला टी बीस मुकाबले में भारतीय टीम की पाँच विकेट से विजय\n☕ कल की ताज़ा खेल ख़बरों के लिए हमें फ़ॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Vijay Hazare Trophy: Hyderabad clinches a thriller in Super Over",
+      "link": "https://www.thehindu.com/sport/cricket/hyderabad-clinches-a-thriller-in-super-over/article71862276.ece"
+    },
+    {
+      "title": "Vijay Hazare Trophy: Shivalik leads the charge as Baroda ends TN’s unbeaten run",
+      "link": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-shivalik-leads-the-charge-as-baroda-ends-tns-unbeaten-run/article71861939.ece"
+    },
+    {
+      "title": "SAW vs INDW 1st T20I: Shafali powers India to five-wicket win in series opener",
+      "link": "https://www.thehindu.com/sport/cricket/saw-vs-indw-1st-t20i-shafali-powers-india-to-five-wicket-win-in-series-opener/article71860236.ece"
+    }
+  ]
+}
