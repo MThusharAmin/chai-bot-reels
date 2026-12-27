@@ -1,0 +1,58 @@
+{
+  "number": 360,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "आज की सकारात्मक और प्रेरक ख़बरें",
+  "title_en": "Today's Positive and Inspiring News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की चौपाल पर आपका स्वागत है। आज की अच्छी और सकारात्मक ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot's stall. Listen to today's good and positive news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "पद्म श्री पुरस्कार से सम्मानित थलप्पिल प्रदीप ने एक महत्वपूर्ण बात कही है। उनका कहना है कि विज्ञान एक विभाजित दुनिया को एकजुट करता है।",
+      "en": "Padma Shri awardee Thalappil Pradeep has shared an important message. He says that science unites a divided world.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "वाइज़ैग उत्सव दो हज़ार सत्ताईस के आयोजन की तैयारियाँ शुरू हो चुकी हैं। इस बड़े उत्सव के लिए सभी ज़रूरी इंतज़ाम पूरे ज़ोर-शोर से किए जा रहे हैं।",
+      "en": "Preparations for Vizag Utsav-2027 have begun. All necessary arrangements for this major festival are in full swing.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "तुम्मला के अनुसार धान की सात पसंदीदा किस्मों ने किसानों को भारी लाभ दिया है। इससे किसानों को तीन हज़ार एक सौ तिरासी करोड़ रुपये की अतिरिक्त आमदनी प्राप्त हुई है।",
+      "en": "According to Tummala, seven preferred paddy varieties have benefited farmers greatly. This has fetched farmers an additional income of three thousand one hundred and eighty-three crore rupees.",
+      "face": "love"
+    },
+    {
+      "who": "bot",
+      "text": "देश और दुनिया की ऐसी ही अच्छी ख़बरों के लिए हमसे जुड़े रहिए। कल फिर मिलेंगे, धन्यवाद।",
+      "en": "Stay connected with us for more such good news from across the nation and the world. See you tomorrow, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n🔬 पद्म श्री पुरस्कार विजेता थलप्पिल प्रदीप ने कहा कि विज्ञान विभाजित दुनिया को जोड़ता है।\n🎉 वाइज़ैग उत्सव दो हज़ार सत्ताईस की तैयारियाँ ज़ोर-शोर से जारी हैं।\n🌾 धान की सात पसंदीदा किस्मों से किसानों को तीन हज़ार एक सौ तिरासी करोड़ रुपये की अतिरिक्त आय हुई।\nरोज़ाना ताज़ा ख़बरें जानने के लिए हमारे पेज को फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Science unites a divided world, says Padma Shri awardee Thalappil Pradeep",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/science-unites-a-divided-world-says-padma-shri-awardee-thalappil-pradeep/article71862598.ece"
+    },
+    {
+      "title": "Arrangements for Vizag Utsav-2027 in full swing",
+      "link": "https://www.thehindu.com/news/cities/Visakhapatnam/arrangements-for-vizag-utsav-2027-in-full-swing/article71862692.ece"
+    },
+    {
+      "title": "7 preferred paddy varieties fetch farmers ₹3,183 crore additional income: Tummala",
+      "link": "https://www.thehindu.com/news/national/telangana/7-preferred-paddy-varieties-fetch-farmers-3183-crore-additional-income-tummala/article71862721.ece"
+    }
+  ]
+}
