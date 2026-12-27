@@ -1,0 +1,58 @@
+{
+  "number": 358,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "आज के मुख्य मनोरंजन समाचार",
+  "title_en": "Today's Top Entertainment News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट के बुलेटिन में आपका स्वागत है। आज के मनोरंजन समाचार सुनिए।",
+      "en": "Hello, welcome to Chai Bot's bulletin. Listen to today's entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "अभिनेता सलमान खान की अगली फ़िल्म का शीर्षक मॉन्स्टर रखा गया है। नयनतारा के अभिनय वाली यह फ़िल्म सत्ताईस मई सन दो हज़ार सत्ताईस को आएगी।",
+      "en": "Actor Salman Khan's next film has been titled Monster. Starring Nayanthara, this film will release on May 27, 2027.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "तेलुगु सिनेमा में सामंथा और श्रुति हासन जैसी अभिनेत्रियों के बेहतरीन अभिनय को सराहा गया है। इन महिला कलाकारों ने पर्दे पर शानदार प्रदर्शन किया है।",
+      "en": "The standout performances of actors like Samantha and Shruti Haasan were praised in Telugu cinema. These female artists delivered impressive performances on screen.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "गायिका वसुधा रवि ने सन दो हज़ार छब्बीस के मार्गषी महोत्सव में संगीत प्रस्तुत किया। इस प्रस्तुति में उनके साथ वायलिन, मृदंगम और कंजीरा वादक शामिल थे।",
+      "en": "Vocalist Vasudha Ravi performed music at the Margazhi Mahotsavam 2026. She was accompanied by violin, mridangam, and kanjira players.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल के ताज़ा समाचारों के लिए हमसे जुड़े रहिए। आपका दिन शुभ हो।",
+      "en": "Stay tuned with us for tomorrow's latest news. Have a great day.",
+      "face": "happy"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 सलमान खान और नयनतारा की नई फ़िल्म मॉन्स्टर सत्ताईस मई दो हज़ार सत्ताईस को रिलीज़ होगी।\n🌟 तेलुगु सिनेमा में सामंथा और श्रुति हासन जैसी अभिनेत्रियों के शानदार अभिनय की सराहना हुई।\n🎶 गायिका वसुधा रवि ने मार्गषी महोत्सव में अपनी संगीत प्रस्तुति दी।\nताज़ा ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "‘Monster’: Salman Khan’s next with Vamshi Paidipally gets a title and first look; release date out",
+      "link": "https://www.thehindu.com/entertainment/movies/monster-first-look-salman-khan-vamshi-paidipally-nayanthara-vishal-mishra-dil-raju/article71861601.ece"
+    },
+    {
+      "title": "From Samantha to Shruti Haasan: Best performances by women in Telugu cinema",
+      "link": "https://www.thehindu.com/entertainment/movies/from-samantha-to-shruti-haasan-best-performances-by-women-in-telugu-cinema/article71840232.ece"
+    },
+    {
+      "title": "Unusual choices and engaging raga elaborations marked Vasudha Ravi’s concert",
+      "link": "https://www.thehindu.com/entertainment/music/vasudha-ravi-mudhra-concert-review-dhenuka-raga-elaboration/article71848689.ece"
+    }
+  ]
+}
