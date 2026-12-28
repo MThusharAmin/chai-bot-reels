@@ -1,0 +1,58 @@
+{
+  "number": 362,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "भारतीय टीम ने श्रृंखला जीती",
+  "title_en": "Indian team wins series",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की खेल ख़बरें सुनिए।",
+      "en": "Namaste, welcome to Chai Bot news. Listen to today's sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "भारतीय टीम ने तीसरे टी बीस मुकाबले में शानदार प्रदर्शन किया। विश्व विजेता टीम ने श्रीलंका को हराकर श्रृंखला अपने नाम की।",
+      "en": "The Indian team performed brilliantly in the third T twenty match. The World champion team defeated Sri Lanka to win the series.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "भारत के अंडर उन्नीस कप्तान ने एशिया कप के फाइनल पर बात की। उन्होंने बड़ौदा के खिलाफ अपना दूसरा शतक लगाने का अनुभव साझा किया।",
+      "en": "The India under-nineteen captain talked about the Asia Cup final. He shared his experience of scoring his second century against Baroda.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "क्रिकेट टेस्ट मैच में न्यूजीलैंड की टीम संघर्ष कर रही है। स्टंप्स के समय मेहमान टीम ने तीन विकेट पर एक सौ नौ रन बनाए।",
+      "en": "The New Zealand team is struggling in the cricket test match. At stumps, the visiting team scored one hundred nine runs for three wickets.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा खेल ख़बरों के लिए हमारे साथ बने रहिए। धन्यवाद।",
+      "en": "Stay tuned with us for tomorrow's fresh sports news. Thank you.",
+      "face": "love"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n☕ भारत ने श्रीलंका के खिलाफ श्रृंखला जीती और शानदार प्रदर्शन किया\n🏏 भारत के अंडर उन्नीस कप्तान ने एशिया कप के अनुभव को याद किया\n🇳🇿 टेस्ट मैच में न्यूजीलैंड की टीम ने तीन विकेट पर एक सौ नौ रन बनाए\n✨ कल की ताज़ा खेल ख़बरों के लिए हमें फॉलो कीजिए\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "India vs Sri Lanka third T20I: Men in Blue cap memorable 2026 with a clean sweep",
+      "link": "https://www.thehindu.com/sport/cricket/india-sweep-t20i-series-3-0-after-17-run-win-in-final-match-against-sri-lanka/article71862840.ece"
+    },
+    {
+      "title": "Raichandani not willing to rest on his laurels",
+      "link": "https://www.thehindu.com/sport/cricket/raichandani-not-willing-to-rest-on-his-laurels/article71866371.ece"
+    },
+    {
+      "title": "New Zealand 109-3 with third Test against Australia on knife edge",
+      "link": "https://www.thehindu.com/sport/cricket/new-zealand-109-3-with-third-test-against-australia-on-knife-edge/article71862851.ece"
+    }
+  ]
+}
