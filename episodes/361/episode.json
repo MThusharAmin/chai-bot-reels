@@ -1,0 +1,58 @@
+{
+  "number": 361,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "मनोरंजन जगत की ताज़ा हलचल",
+  "title_en": "Latest Updates from Entertainment World",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़ास ख़बरों में आपका स्वागत है। आज के मनोरंजन समाचार सुनिए।",
+      "en": "Hello, welcome to news by Chai Bot. Listen to today's entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कन्नड़ फ़िल्म उद्योग सन दो हज़ार सत्ताईस में कहानी लेखन और दर्शकों की बदलती पसंद पर ध्यान केंद्रित करना चाहता है। उद्योग अपनी पुरानी कमियों को दूर करने की योजना बना रहा है।",
+      "en": "The Kannada film industry aims to focus on story writing and changing audience preferences in 2027. The industry is planning to address its past shortcomings.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "एनिमे श्रृंखला द अपोथेकेरी डायरीज़ के तीसरे सीज़न को अपनी बेहतरीन कहानी और संगीत के लिए अत्यधिक प्रशंसा मिल रही है। यह कार्यक्रम अपने दौर के सबसे लोकप्रिय कार्यक्रमों में शामिल हो गया है।",
+      "en": "The third season of the anime series The Apothecary Diaries is receiving immense praise for its excellent writing and music. It has become one of the most celebrated shows of its generation.",
+      "face": "love"
+    },
+    {
+      "who": "bot",
+      "text": "कर्नाटक संगीत गायक अश्वथ नारायणन के एक कार्यक्रम में प्रसिद्ध वादक उमायलपुरम के शिवरामन ने मृदंगम बजाया। इसके साथ ही द म्यूज़िक एकेडमी में उनके प्रदर्शन के पचहत्तर वर्ष पूरे हो गए हैं।",
+      "en": "In a concert by Carnatic vocalist Ashwath Narayanan, maestro Umayalpuram K. Sivaraman played the mridangam. With this, he completed seventy-five years of performing at The Music Academy.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा ख़बरों के लिए हमारे साथ जुड़े रहिए, धन्यवाद।",
+      "en": "Stay tuned with us for tomorrow's fresh news, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 कन्नड़ फ़िल्म उद्योग नए साल में कहानी लेखन और दर्शकों की पसंद पर देगा ज़ोर।\n✨ एनिमे श्रृंखला 'द अपोथेकेरी डायरीज़' के तीसरे सीज़न को मिली शानदार समीक्षाएं।\n🎵 मृदंगम वादक उमायलपुरम के शिवरामन ने 'द म्यूज़िक एकेडमी' में पूरे किए पचहत्तर साल।\n\nप्रतिदिन की ताज़ा ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Kannada cinema in 2026: Sandalwood needs a creative reset",
+      "link": "https://www.thehindu.com/entertainment/movies/kannada-cinema-in-2026-yash-sandalwood-needs-a-creative-reset-premada-oorali-anna-from-mexico-sudeep/article71861813.ece"
+    },
+    {
+      "title": "‘The Apothecary Diaries’ Season 3 Cour 1 review: In fine fettle, and still a cut above the court",
+      "link": "https://www.thehindu.com/entertainment/movies/the-apothecary-diaries-season-3-cour-1-review-in-fine-fettle-and-still-a-cut-above-the-court/article71861701.ece"
+    },
+    {
+      "title": "Many interesting moments at Carnatic vocalist Ashwath Narayanan’s concert",
+      "link": "https://www.thehindu.com/entertainment/music/many-interesting-moments-at-carnatic-vocalist-ashwath-narayanans-concert/article71862602.ece"
+    }
+  ]
+}
