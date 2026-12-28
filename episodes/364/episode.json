@@ -1,0 +1,58 @@
+{
+  "number": 364,
+  "format": "news",
+  "category": "science",
+  "category_hi": "विज्ञान और अंतरिक्ष",
+  "category_en": "Science & Space",
+  "title": "विज्ञान और अंतरिक्ष की बड़ी ख़बरें",
+  "title_en": "Big science and space news",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की विज्ञान और अंतरिक्ष ख़बरें सुनिए।",
+      "en": "Greetings, welcome to Chai Bot news. Listen to today's science and space news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "भारतीय अंतरिक्ष अनुसंधान संगठन ने ऑर्बिटल मॉड्यूल के लिए पर्यावरण परीक्षण किए हैं। इन परीक्षणों से सभी प्रणालियों के एकीकृत कामकाज की पुष्टि होती है।",
+      "en": "ISRO has conducted environmental tests for the Orbital Module confirming integrated functioning.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "चीन का बृहस्पति के चंद्रमा का अंतरिक्ष अभियान गहरे अंतरिक्ष इंजीनियरिंग को चुनौती देता है। लंबी यात्रा और संचार में देरी अंतरिक्ष यान प्रणालियों को और अधिक जटिल बनाते हैं।",
+      "en": "China's mission to Jupiter's moon challenges deep space engineering with long delays.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "शोधकर्ताओं ने जम्मू में दांतों के जीवाश्मों के आधार पर दरियाई घोड़े के छोटे रिश्तेदार की खोज की है। इस प्रजाति का नाम लिलिपुटिया गुज्जरोरम रखा गया है।",
+      "en": "Researchers found a small hippo relative in Jammu based on teeth fossils.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "चाय की चुस्की के साथ कल फिर मिलेंगे। ऐसी ही और ख़बरों के लिए हमारे पन्ने को फ़ॉलो करें।",
+      "en": "We will meet again tomorrow with tea. Follow our page for more news.",
+      "face": "love"
+    }
+  ],
+  "caption": "विज्ञान और अंतरिक्ष ☕🤖\n\n☕ भारतीय अंतरिक्ष अनुसंधान संगठन ने ऑर्बिटल मॉड्यूल के लिए पर्यावरण परीक्षण पूरे किए\n🪐 बृहस्पति के चंद्रमा के लिए अंतरिक्ष अभियान गहरे अंतरिक्ष इंजीनियरिंग को चुनौती दे रहा है\n🦷 जम्मू में मिले जीवाश्मों से दरियाई घोड़े के एक छोटे रिश्तेदार की पहचान हुई है\n✨ रोज़ाना ऐसी ही विज्ञान और अंतरिक्ष की ख़बरें पाने के लिए फ़ॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sciencenews #space #विज्ञान #isro",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Gaganyaan mission: ISRO conducts environ tests for Orbital Module",
+      "link": "https://www.thehindu.com/sci-tech/science/gaganyaan-mission-isro-conducts-environ-tests-for-orbital-module/article71865354.ece"
+    },
+    {
+      "title": "How China’s voyage to Jupiter’s moon will push deep-space engineering to its edge",
+      "link": "https://www.thehindu.com/sci-tech/science/china-voyage-tianwen-4-jupiter-moon-callisto-push-deep-space-edge/article71861501.ece"
+    },
+    {
+      "title": "Jammu teeth fossils point to a pocket-sized relative of hippos",
+      "link": "https://www.thehindu.com/sci-tech/energy-and-environment/jammu-teeth-fossils-point-to-a-pocket-sized-relative-of-hippos/article71861487.ece"
+    }
+  ]
+}

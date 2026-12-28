@@ -3853,5 +3853,16 @@
       "https://www.thehindu.com/sci-tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/article71863863.ece",
       "https://www.thehindu.com/news/international/amazon-google-infosys-get-most-h-1b-visa-approvals-in-fy-2026-report/article71861311.ece"
     ]
+  },
+  {
+    "number": 364,
+    "format": "news",
+    "category": "science",
+    "title": "विज्ञान और अंतरिक्ष की बड़ी ख़बरें",
+    "links": [
+      "https://www.thehindu.com/sci-tech/science/gaganyaan-mission-isro-conducts-environ-tests-for-orbital-module/article71865354.ece",
+      "https://www.thehindu.com/sci-tech/science/china-voyage-tianwen-4-jupiter-moon-callisto-push-deep-space-edge/article71861501.ece",
+      "https://www.thehindu.com/sci-tech/energy-and-environment/jammu-teeth-fossils-point-to-a-pocket-sized-relative-of-hippos/article71861487.ece"
+    ]
   }
 ]
