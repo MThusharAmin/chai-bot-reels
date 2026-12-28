@@ -1,0 +1,58 @@
+{
+  "number": 363,
+  "format": "news",
+  "category": "tech",
+  "category_hi": "तकनीक और गैजेट्स",
+  "category_en": "Tech & Gadgets",
+  "title": "नई तकनीक और गैजेट्स की मुख्य ख़बरें",
+  "title_en": "Top news on new technology and gadgets",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की तकनीक और गैजेट्स की ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's tech and gadgets news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "नथिंग ने भारत में फोन चार सी लॉन्च कर दिया है। यह नया फोन कम कीमत में कंपनी का डिज़ाइन पेश करता है।",
+      "en": "Nothing has launched Phone 4c in India. This new phone offers the company's design at a lower price.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "गूगल ने क्रिप्टोग्राफी जोखिमों को रोकने के लिए जेमिनी सुरक्षा उपाय जोड़े हैं। इससे साइबर सुरक्षा कार्य में मदद मिलेगी।",
+      "en": "Google has added Gemini security measures to curb cryptography risks. This will help in cybersecurity work.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "एक रिपोर्ट के अनुसार अमेज़न, गूगल और इंफोसिस को वित्त वर्ष सन दो हज़ार छब्बीस में सबसे अधिक वीज़ा मिले हैं।",
+      "en": "According to a report, Amazon, Google and Infosys received the most visas in fiscal year 2026.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा तकनीक और गैजेट्स की ख़बरों के लिए हमारे साथ बने रहें।",
+      "en": "Stay tuned with us for tomorrow's fresh tech and gadgets news.",
+      "face": "love"
+    }
+  ],
+  "caption": "तकनीक और गैजेट्स ☕🤖\n\n☕ भारत में नथिंग फोन चार सी लॉन्च हुआ है\n🛡️ गूगल ने जेमिनी में नई सुरक्षा सुविधाएँ जोड़ी हैं\n📄 अमेज़न, गूगल और इंफोसिस को सबसे अधिक वीज़ा मिले हैं\nरोज़ाना ताज़ा ख़बरों के लिए हमें फॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #technews #gadgets #तकनीक #smartphone",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Nothing Phone 4c launched for under ₹25K buyers in India",
+      "link": "https://www.thehindu.com/sci-tech/technology/gadgets/nothing-phone-4c-launched-for-under-25k-buyers-in-india/article71864270.ece"
+    },
+    {
+      "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+      "link": "https://www.thehindu.com/sci-tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/article71863863.ece"
+    },
+    {
+      "title": "Amazon, Google, Infosys get most H-1B visa approvals in FY 2026: report",
+      "link": "https://www.thehindu.com/news/international/amazon-google-infosys-get-most-h-1b-visa-approvals-in-fy-2026-report/article71861311.ece"
+    }
+  ]
+}
