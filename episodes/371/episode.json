@@ -1,0 +1,48 @@
+{
+  "number": 371,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "मनोरंजन जगत की ताज़ा ख़बरें",
+  "title_en": "Latest Entertainment World News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की मनोरंजन ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "अर्चना वासुदेव की वृत्तचित्र फ़िल्म क्लोज़ इनफ़ उनके पिता पी वी वासुदेव के जीवन पर आधारित है। यह फ़िल्म उनके दैनिक जीवन और संघर्ष को दिखाती है।",
+      "en": "Archana Vasudev's documentary film Close Enough is based on the life of her father PV Vasudev. This film shows his daily life and struggle.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "बेंगलुरु में रितु नामक एक प्रयोगात्मक संगीत प्रस्तुति का आयोजन किया गया। इसमें पाँच संगीतकारों ने हिंदुस्तानी शास्त्रीय संगीत के माध्यम से विभिन्न ऋतुओं को प्रस्तुत किया।",
+      "en": "An experimental musical production named Rithu was organized in Bengaluru. In this, five musicians presented different seasons through Hindustani classical music.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल की नई ख़बरों के लिए हमारे साथ बने रहिए। धन्यवाद।",
+      "en": "Stay tuned with us for tomorrow's new news. Thank you.",
+      "face": "love"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🔹 अर्चना वासुदेव की वृत्तचित्र फ़िल्म क्लोज़ इनफ़ उनके पिता पी वी वासुदेव के जीवन पर आधारित है।\n🔹 बेंगलुरु में रितु नामक एक प्रयोगात्मक संगीत प्रस्तुति का आयोजन किया गया।\nरोज़ की ताज़ा ख़बरों के लिए फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "‘Close Enough’: A father’s portrayal through a daughter’s lens",
+      "link": "https://www.thehindu.com/entertainment/movies/close-enough-documentary-a-fathers-portrayal-daughters-lens-blindness-archana-vasudev/article71867827.ece"
+    },
+    {
+      "title": "Bengaluru’s Rithu is where seasons find their voice in ragas",
+      "link": "https://www.thehindu.com/entertainment/music/bengalurus-rithu-is-where-seasons-find-their-voice-in-ragas/article71865625.ece"
+    }
+  ]
+}
