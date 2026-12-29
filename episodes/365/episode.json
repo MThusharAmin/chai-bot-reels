@@ -1,0 +1,58 @@
+{
+  "number": 365,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "कोयंबटूर पुस्तक मेला और नई जीवन शैलियाँ",
+  "title_en": "Coimbatore Book Festival and New Lifestyles",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की अच्छी और अनोखी ख़बरें सुनिए।",
+      "en": "Greetings, welcome to Chai Bot news. Listen to today's good and unusual news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कोयंबटूर पुस्तक मेले का आयोजन किया गया है। यहाँ पाठकों के लिए नए प्रकाशन और विशेष बातचीत उपलब्ध हैं।",
+      "en": "The Coimbatore Book Festival has been organized. New publications and special conversations are available here for readers.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "यात्रा के दौरान नए कौशल सीखना एक नया चलन बन गया है। यात्री खरीदारी के स्थान पर मिट्टी के बर्तन और खेती के हुनर सीख रहे हैं।",
+      "en": "Learning new skills while traveling has become a new trend. Travelers are learning pottery and farming skills instead of shopping.",
+      "face": "love"
+    },
+    {
+      "who": "bot",
+      "text": "तमिलनाडु के किसानों ने अरहर की दाल को लाल मिट्टी में लपेटने की पुरानी परंपरा फिर से शुरू की है। इससे दाल का स्वाद और पोषण बढ़ता है।",
+      "en": "Farmers in Tamil Nadu have restarted the old tradition of coating toor dal in red mud. This increases the taste and nutrition of the dal.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा ख़बरों के लिए हमारे साथ जुड़े रहिए।",
+      "en": "Stay connected with us for tomorrow's fresh news.",
+      "face": "happy"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n📚 कोयंबटूर पुस्तक मेले में पाठकों के लिए नई किताबें और विशेष चर्चाएँ आयोजित की गईं।\n🎨 यात्रा के दौरान नए कौशल सीखना नया चलन है, जहाँ लोग पारंपरिक हुनर सीख रहे हैं।\n🌾 तमिलनाडु के किसानों ने दाल को लाल मिट्टी में लपेटने की पुरानी परंपरा फिर से अपनाई है।\nकल की ताज़ा ख़बरों के लिए हमें फ़ॉलॉ करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Looking back at the Coimbatore Book Festival",
+      "link": "https://www.thehindu.com/life-and-style/looking-back-at-the-coimbatore-book-festival/article69826618.ece"
+    },
+    {
+      "title": "Skillcations: Why learning a new skill is the biggest travel trend for 2027",
+      "link": "https://www.thehindu.com/life-and-style/travel/skillcations-why-learning-a-new-skill-is-the-biggest-travel-trend-for-2027/article71840390.ece"
+    },
+    {
+      "title": "Why Tamil Nadu’s farmers are rolling their toor dal in red mud again",
+      "link": "https://www.thehindu.com/food/features/tamil-farmers-toor-dal-red-mud-mann-kattiya-thuvaram-paruppu-traditional-food/article71863948.ece"
+    }
+  ]
+}
