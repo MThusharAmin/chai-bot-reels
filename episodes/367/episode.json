@@ -1,0 +1,58 @@
+{
+  "number": 367,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "आज के मुख्य खेल समाचार",
+  "title_en": "Today's Top Sports News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की चौपाल पर आपका स्वागत है। आइए, सुनते हैं आज के मुख्य खेल समाचार।",
+      "en": "Hello, welcome to Chai Bot's stall. Let us listen to today's top sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "स्मृति मंधाना ने एक सौ सैंतीस रन की पारी खेलकर महिला एकदिवसीय रैंकिंग के शीर्ष पर अपनी बढ़त मजबूत की। भारत ने ब्लोमफ़ोन्टेन में तीन शून्य से शृंखला जीती।",
+      "en": "Smriti Mandhana strengthened her lead at the top of the women's ODI rankings with an innings of 137 runs. India won the series 3-0 in Bloemfontein.",
+      "face": "love"
+    },
+    {
+      "who": "bot",
+      "text": "भारतीय टीम ने श्रीलंका के ख़िलाफ़ तीन शून्य से शृंखला जीत ली है। सलामी बल्लेबाज़ सूर्यवंशी और अभिषेक के साथ गेंदबाज़ अक्षर पटेल का प्रदर्शन बेहतरीन रहा।",
+      "en": "The Indian team won the series against Sri Lanka 3-0. Along with openers Sooryavanshi and Abhishek, bowler Axar Patel performed exceptionally well.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "दक्षिण अफ़्रीका के बल्लेबाज़ बेडिंगहम ने इंग्लैंड के ख़िलाफ़ दूसरे टेस्ट में एक सौ बयासी रन बनाए। दक्षिण अफ़्रीका ने दूसरी पारी में तीन सौ पचासी रन की कुल बढ़त बना ली है।",
+      "en": "South African batsman Bedingham scored 182 runs against England in the second Test. South Africa has built an overall lead of 385 runs in the second innings.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "ताज़ा खेल ख़बरों के लिए हमसे जुड़े रहें। कल फिर मिलेंगे, धन्यवाद।",
+      "en": "Stay connected with us for the latest sports news. See you again tomorrow, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n🏏 स्मृति मंधाना ने एक सौ सैंतीस रन बनाकर एकदिवसीय रैंकिंग के शीर्ष पर अपनी बढ़त बढ़ाई।\n🏆 भारतीय टीम ने श्रीलंका के ख़िलाफ़ तीन शून्य से शृंखला अपने नाम की।\n🏏 दक्षिण अफ़्रीका के बेडिंगहम ने इंग्लैंड के ख़िलाफ़ दूसरे टेस्ट में एक सौ बयासी रन बनाए।\nदैनिक समाचारों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Mandhana extends lead at top of ODI rankings, Shafali climbs in T20Is",
+      "link": "https://www.thehindu.com/sport/cricket/mandhana-extends-lead-at-top-of-odi-rankings-shafali-climbs-in-t20is/article71868295.ece"
+    },
+    {
+      "title": "Team India showcases its firepower in whitewash",
+      "link": "https://www.thehindu.com/sport/cricket/team-india-showcases-its-firepower-in-whitewash/article71866048.ece"
+    },
+    {
+      "title": "Bedingham hits 182 as South Africa dominate 2nd Test against England",
+      "link": "https://www.thehindu.com/sport/cricket/bedingham-hits-182-as-south-africa-dominate-2nd-test-against-england/article71866388.ece"
+    }
+  ]
+}
