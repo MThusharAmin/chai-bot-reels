@@ -1,0 +1,58 @@
+{
+  "number": 366,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "आज के मुख्य मनोरंजन समाचार",
+  "title_en": "Today's Top Entertainment News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की चौपाल पर आपका स्वागत है। आज के मुख्य मनोरंजन समाचार सुनिए।",
+      "en": "Hello, welcome to Chai Bot's stall. Listen to today's top entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "होंबले फ़िल्म्स ने अभिनेता गणेश के साथ एक नई कन्नड़ फ़िल्म की घोषणा की है। इस फ़िल्म का निर्देशन संतोष आनंदराम कर रहे हैं।",
+      "en": "Hombale Films has announced a new Kannada film starring Ganesh. The film is being directed by Santhosh Ananddram.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "फ़िल्म गेतार हीरो ऑस्कर दो हज़ार सत्ताईस की प्राथमिक सूची में शामिल हुई है। अभिनेता शशांक अरोड़ा ने इस फ़िल्म से जुड़े अपने विचार साझा किए।",
+      "en": "The film 'Getar Hero' has been shortlisted for the Oscars 2027. Actor Shashank Arora shared his thoughts regarding the film.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "निर्देशक डेविड फिंचर की नई फ़िल्म द फ़र्दर मिस-एडवेंचर्स ऑफ़ क्लिफ़ बूथ प्रदर्शित हुई है। इस फ़िल्म में ब्रैड पिट मुख्य भूमिका में हैं।",
+      "en": "Director David Fincher's new film 'The Further Mis-Adventures of Cliff Booth' has been released. Brad Pitt stars in the lead role.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "ताज़ा ख़बरों के लिए हमारे साथ जुड़े रहिए। कल फिर मिलेंगे, धन्यवाद।",
+      "en": "Stay tuned with us for the latest news. See you again tomorrow, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 होंबले फ़िल्म्स ने अभिनेता गणेश और निर्देशक संतोष आनंदराम के साथ नई कन्नड़ फ़िल्म की घोषणा की।\n🏆 फ़िल्म 'गेतार हीरो' ऑस्कर 2027 की सूची में शामिल, अभिनेता शशांक अरोड़ा ने अनुभव साझा किए।\n🌟 डेविड फिंचर द्वारा निर्देशित नई फ़िल्म में ब्रैड पिट मुख्य भूमिका में नज़र आए।\nरोज़ाना ताज़ा समाचारों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Hombale Films announces new Kannada film with Ganesh",
+      "link": "https://www.thehindu.com/entertainment/movies/hombale-films-announces-new-kannada-film-with-ganesh/article71865033.ece"
+    },
+    {
+      "title": "Shashank Arora: ‘Cinema is not a means of sustenance for me’",
+      "link": "https://www.thehindu.com/entertainment/movies/shashank-arora-oscars-2027-getar-hero-superboys-of-malegaon-titli-dibakar-banerjee-tees/article71864728.ece"
+    },
+    {
+      "title": "‘The Further Mis-Adventures of Cliff Booth’ movie review: Brad Pitt coasts on a tide of sunshine, stellar sound and sparkling dialogue",
+      "link": "https://www.thehindu.com/entertainment/movies/the-further-mis-adventures-of-cliff-booth-movie-review-brad-pitt-quentin-tarantino-david-fincher-once-upon-a-time-in-hollywood/article71864757.ece"
+    }
+  ]
+}
