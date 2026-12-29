@@ -1,0 +1,58 @@
+{
+  "number": 370,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "नई जीवन शैली और वाहन जगत की ख़बरें",
+  "title_en": "New lifestyle and automobile news",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की अच्छी और अनोखी ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's good and unusual news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कोयंबटूर में एक नया स्वास्थ्य स्पा खोला गया है। इस स्पा का मुख्य ध्यान समग्र कल्याण पर केंद्रित है।",
+      "en": "A new wellness spa has opened in Coimbatore. The main focus of this spa is on holistic well-being.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "आधुनिक वार्डरोब में मोनोग्रामिंग की वापसी हो रही है। यह विशेष रूप से शर्ट में विरासत और व्यक्तित्व का स्पर्श जोड़ता है।",
+      "en": "Monogramming is returning to modern wardrobes. It adds a touch of heritage and personality especially to shirts.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "जर्मन कार निर्माता कंपनी की नई इलेक्ट्रिक एसयूवी भारत में आएगी। यह गाड़ी सन दो हज़ार सत्ताईस में पेश की जाएगी।",
+      "en": "The German car maker's new electric SUV will come to India. This vehicle will be introduced in the year twenty twenty-seven.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल की नई ख़बरों के लिए हमसे जुड़े रहें। चाय का आनंद लें और सुरक्षित रहें।",
+      "en": "Stay connected with us for tomorrow's new news. Enjoy your tea and stay safe.",
+      "face": "love"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n☕ कोयंबटूर में समग्र कल्याण पर आधारित नया स्वास्थ्य स्पा शुरू किया गया है\n👕 आधुनिक वार्डरोब में मोनोग्रामिंग की वापसी से शर्ट को एक नया और पारंपरिक स्पर्श मिल रहा है\n🚗 जर्मन कार निर्माता कंपनी की नई इलेक्ट्रिक एसयूवी सन दो हज़ार सत्ताईस में भारत आएगी\nरोज़ाना ऐसी ही ताज़ा ख़बरों के लिए हमें फ़ॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Holistic well-being: Wellness tourism in spotlight with the arrival of luxury spa in Coimbatore",
+      "link": "https://www.thehindu.com/life-and-style/luxury/holistic-well-being-wellness-tourism-in-spotlight-with-the-arrival-of-luxury-spa-in-the-city/article71799427.ece"
+    },
+    {
+      "title": "Monogramming finds its way back into modern wardrobes",
+      "link": "https://www.thehindu.com/life-and-style/monogramming-finds-its-way-back-into-modern-wardrobes/article70011546.ece"
+    },
+    {
+      "title": "BMW iX3 LWB Comes to India in 2027",
+      "link": "https://www.thehindu.com/life-and-style/motoring/bmw-ix3-lwb-comes-to-india-in-2027/article71867733.ece"
+    }
+  ]
+}
