@@ -1,0 +1,58 @@
+{
+  "number": 369,
+  "format": "news",
+  "category": "science",
+  "category_hi": "विज्ञान और अंतरिक्ष",
+  "category_en": "Science & Space",
+  "title": "विज्ञान और अंतरिक्ष की मुख्य ख़बरें",
+  "title_en": "Main Science and Space News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की विज्ञान और अंतरिक्ष ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's science and space news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "वैज्ञानिकों ने पाया कि एक कीटनाशक कपास के कीटों की आंत के बैक्टीरिया को पोषण देता है। इससे कीट टमाटर और मिर्च को और अधिक खाते हैं।",
+      "en": "Scientists found that an insecticide nourishes gut bacteria in cotton pests, causing them to eat more tomatoes and peppers.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "प्रकाश की प्रकृति भौतिकी की सबसे बड़ी पहेलियों में रही है। अब वैज्ञानिक आधुनिक भौतिकी की सीमा में फोटॉनों के क्वांटम गुणों के साथ खेल रहे हैं।",
+      "en": "The nature of light has been one of physics' biggest puzzles. Now scientists are playing with quantum properties of photons.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कोशिकाओं के बढ़ने और विभाजित होने की प्रक्रिया को कोशिका चक्र कहा जाता है। खमीर कोशिकाएं सख्त जैल में बढ़ने में अधिक समय लेती हैं।",
+      "en": "The process of cell growth and division is called the cell cycle. Yeast cells take longer to grow in stiffer gels.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा ख़बरों के लिए हमारे पृष्ठ को अवश्य फ़ॉलो करें।",
+      "en": "Be sure to follow our page for tomorrow's fresh news.",
+      "face": "love"
+    }
+  ],
+  "caption": "विज्ञान और अंतरिक्ष ☕🤖\n\n☕ विज्ञान और अंतरिक्ष की मुख्य ख़बरें:\n🐛 एक कीटनाशक कीटों को और अधिक खाने के लिए प्रेरित करता है\n✨ वैज्ञानिक फोटॉनों के क्वांटम गुणों का अध्ययन कर रहे हैं\n🧫 खमीर कोशिकाएं सख्त जैल में धीमी गति से बढ़ती हैं\n👇 कल की ताज़ा ख़बरों के लिए फ़ॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sciencenews #space #विज्ञान #isro",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "A common insecticide makes a pest eat even more pepper, tomatoes",
+      "link": "https://www.thehindu.com/sci-tech/science/a-common-insecticide-makes-a-pest-eat-even-more-pepper-tomatoes/article71867287.ece"
+    },
+    {
+      "title": "A rooftop sunbath opens a window into the secret life of light",
+      "link": "https://www.thehindu.com/sci-tech/science/a-rooftop-sunbath-opens-a-window-into-the-secret-life-of-light/article71865133.ece"
+    },
+    {
+      "title": "Like balloons underwater, yeast cells take longer to grow in stiffer gels",
+      "link": "https://www.thehindu.com/sci-tech/science/like-balloons-underwater-yeast-cells-take-longer-to-grow-in-stiffer-gels/article71783280.ece"
+    }
+  ]
+}
