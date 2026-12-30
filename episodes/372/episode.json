@@ -1,0 +1,58 @@
+{
+  "number": 372,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "खेल जगत की मुख्य और ताज़ा ख़बरें",
+  "title_en": "Main and fresh sports news",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की खेल ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "क्रिकेट टेस्ट मैच में बारिश के कारण न्यूज़ीलैंड की ऐतिहासिक सीरीज़ जीत अधूरी रह गई। इस ड्रॉ से न्यूज़ीलैंड विश्व टेस्ट चैंपियनशिप में दूसरे स्थान पर कायम है।",
+      "en": "In the cricket Test match, New Zealand's historic series win remained incomplete due to rain. With this draw, New Zealand remains in second place in the World Test Championship.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "दक्षिण अफ्रीका ने इंग्लैंड के खिलाफ टेस्ट मैच में एक सौ इक्यानवे रन से शानदार जीत दर्ज की। इस जीत के साथ उन्होंने सीरीज़ को बराबर कर लिया है।",
+      "en": "South Africa registered a brilliant win by one hundred ninety-one runs against England in the Test match. With this win, they have leveled the series.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "विजय हजारे ट्रॉफी में विदर्भ ने तीन सौ दस रन का लक्ष्य हासिल कर तमिलनाडु को बाहर कर दिया। इसके अलावा आंध्र प्रदेश की टीम ने भी अगले दौर में प्रवेश किया है।",
+      "en": "In the Vijay Hazare Trophy, Vidarbha chased down the target of three hundred ten runs to eliminate Tamil Nadu. Apart from this, the Andhra Pradesh team has also advanced to the next round.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "आज की ख़बरें समाप्त हुईं। कल की ताज़ा ख़बरों के लिए हमारे साथ बने रहिए।",
+      "en": "Today's news is over. Stay tuned with us for tomorrow's fresh news.",
+      "face": "love"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n☕ बारिश के कारण न्यूज़ीलैंड की ऐतिहासिक सीरीज़ जीत अधूरी रही, जिससे टीम दूसरे स्थान पर है।\n🏏 दक्षिण अफ्रीका ने इंग्लैंड को हराकर टेस्ट सीरीज़ बराबर की।\n🏆 विजय हजारे ट्रॉफी में विदर्भ और आंध्र प्रदेश की टीमों ने शानदार प्रदर्शन कर अगले दौर में जगह बनाई।\n✨ कल की खेल ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "AUS vs NZ third Test: New Zealand denied historic series win against Australia due to rain",
+      "link": "https://www.thehindu.com/sport/cricket/australia-vs-new-zealand-third-test-day-5-updates/article71871293.ece"
+    },
+    {
+      "title": "Nortje and Rabada lead South Africa to 191-run win over England to level test series",
+      "link": "https://www.thehindu.com/sport/cricket/nortje-and-rabada-lead-south-africa-to-191-run-win-over-england-to-level-test-series/article71870095.ece"
+    },
+    {
+      "title": "Hazare Trophy: Vidarbha eliminates TN; Andhra, too, advances",
+      "link": "https://www.thehindu.com/sport/cricket/hazare-trophy-vidarbha-eliminates-tn-andhra-too-advances/article71869531.ece"
+    }
+  ]
+}
