@@ -1,0 +1,58 @@
+{
+  "number": 374,
+  "format": "news",
+  "category": "science",
+  "category_hi": "विज्ञान और अंतरिक्ष",
+  "category_en": "Science & Space",
+  "title": "विज्ञान और अंतरिक्ष की मुख्य ख़बरें",
+  "title_en": "Main Science and Space News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की विज्ञान और अंतरिक्ष ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's science and space news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "सन दो हज़ार छब्बीस में भारत की अंतरिक्ष अर्थव्यवस्था अंतरिक्ष कार्यक्रम के साथ नहीं चल पाई। इसके चार संकेत सामने आए हैं।",
+      "en": "In twenty twenty-six, India's space economy failed to keep pace with the space programme.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "भारत में सांकेतिक भाषा अंततः सुनी गई। इस शब्दकोश में दस हज़ार शब्द शामिल हैं।",
+      "en": "Sign language was heard at last in India. This dictionary includes ten thousand words.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "मानसिक स्वास्थ्य सुधारने के लिए संगीत सुनें और किताबें पढ़ें। एक मनोवैज्ञानिक ने यह दर्शाया है।",
+      "en": "Listen to music and read books to improve mental health. A psychologist has shown this.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "चाय का आनंद लें और कल की ताज़ा ख़बरों के लिए हमें फ़ॉलो करें।",
+      "en": "Enjoy your tea and follow us for tomorrow's fresh news.",
+      "face": "love"
+    }
+  ],
+  "caption": "विज्ञान और अंतरिक्ष ☕🤖\n\nनमस्ते। आज की विज्ञान और अंतरिक्ष की मुख्य बातें इस प्रकार हैं।\nसन दो हज़ार छब्बीस में भारत की अंतरिक्ष अर्थव्यवस्था अंतरिक्ष कार्यक्रम के साथ नहीं चल पाई।\nभारत में सांकेतिक भाषा अंततः सुनी गई और इसमें दस हज़ार शब्द हैं।\nमानसिक स्वास्थ्य सुधारने के लिए संगीत सुनें और किताबें पढ़ें।\nकल की ताज़ा ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sciencenews #space #विज्ञान #isro",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "In 2026, India’s space economy fell out of step with the space programme",
+      "link": "https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece"
+    },
+    {
+      "title": "The sign language, heard at last in India",
+      "link": "https://www.thehindu.com/sci-tech/science/the-sign-language-heard-at-last-in-india/article71852338.ece"
+    },
+    {
+      "title": "Listen to music and read books to improve mental health",
+      "link": "https://www.thehindu.com/sci-tech/science/listen-to-music-and-read-books-to-improve-mental-health/article71791129.ece"
+    }
+  ]
+}
