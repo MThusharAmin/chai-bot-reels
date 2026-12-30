@@ -1,0 +1,58 @@
+{
+  "number": 375,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "चाय बॉट की अच्छी और अनोखी ख़बरें",
+  "title_en": "Chai Bot Good And Unusual News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की अच्छी और अनोखी ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's good and unusual news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "फोर्ट कोच्चि के वेली ग्राउंड का विशाल पेड़ क्रिसमस के अवसर पर दो लाख से अधिक नीली रोशनी से जगमगा उठा है। यह पेड़ क्रिसमस की पहचान बन गया है।",
+      "en": "The giant tree on Veli Ground in Fort Kochi lights up with over two hundred thousand blue lights for Christmas. It has become synonymous with Christmas.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "आधुनिक कपड़ों में मोनोग्रामिंग की वापसी हो रही है। विशेषकर शर्ट पर मोनोग्रामिंग से एक अनूठा व्यक्तित्व और विरासत का अनुभव मिलता है।",
+      "en": "Monogramming is returning to modern wardrobes. Especially on shirts, it provides a unique personality and heritage feel.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "रॉयल एनफील्ड हिमालयन सात सौ को लंबी यात्राओं के लिए डिज़ाइन किया गया है। यह नई मोटरसाइकिल रोमांचक यात्रा के क्षेत्र में एक नया अध्याय जोड़ सकती है।",
+      "en": "The Royal Enfield Himalayan 750 is designed for long journeys. This new motorcycle could add a new chapter to adventure motorcycling.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कल फिर मिलेंगे। ऐसी ही दिलचस्प ख़बरों के लिए हमारे चैनल को फॉलो करना न भूलें।",
+      "en": "We will meet again tomorrow. Do not forget to follow our channel for such interesting news.",
+      "face": "love"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\nफोर्ट कोच्चि में क्रिसमस के अवसर पर एक विशाल पेड़ दो लाख से अधिक नीली रोशनी से जगमगा उठा है।\nआधुनिक वार्डरोब में शर्ट पर मोनोग्रामिंग की वापसी हो रही है, जो विरासत और व्यक्तित्व को दर्शाती है।\nरॉयल एनफील्ड हिमालयन सात सौ को लंबी दूरी की आरामदायक यात्राओं के लिए तैयार किया गया है।\nरोज़ाना ऐसी ही अच्छी ख़बरों के लिए हमें फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "When Fort Kochi’s viral Christmas tree glows blue with more than 200,000 lights",
+      "link": "https://www.thehindu.com/life-and-style/when-fort-kochis-viral-christmas-tree-glows-blue-with-more-than-200000-lights/article71868357.ece"
+    },
+    {
+      "title": "Monogramming finds its way back into modern wardrobes",
+      "link": "https://www.thehindu.com/life-and-style/fashion/monogramming-finds-its-way-back-into-modern-wardrobes/article70011546.ece"
+    },
+    {
+      "title": "Royal Enfield Himalayan 750: Bigger, stronger and built to go the distance",
+      "link": "https://www.thehindu.com/life-and-style/motoring/royal-enfield-himalayan-750-bigger-stronger-and-built-to-go-the-distance/article71868089.ece"
+    }
+  ]
+}
