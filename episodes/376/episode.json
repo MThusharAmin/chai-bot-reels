@@ -1,0 +1,58 @@
+{
+  "number": 376,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "आज की बड़ी मनोरंजन ख़बरें",
+  "title_en": "Today Top Entertainment News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट के बुलेटिन में आपका स्वागत है। आज के मनोरंजन जगत के मुख्य समाचार सुनिए।",
+      "en": "Hello, welcome to Chai Bot's bulletin. Listen to today's top entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "अभिनेता अजित कुमार के रेसिंग वृत्तचित्र ग्लैडिएटर्स का नया ट्रेलर जारी कर दिया गया है। निर्देशक विजय की यह फ़िल्म पोंगल के अवसर पर दर्शकों के सामने आएगी।",
+      "en": "The trailer for actor Ajith Kumar's racing documentary Gladiators has been released. Directed by Vijay, this film will reach audiences on Pongal.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "चेन्नई की मैनमार गेम्स द्वारा निर्मित इंटरएक्टिव थ्रिलर इरुवम पच्चीस दिसंबर सन दो हज़ार छब्बीस को रिलीज़ हुई। इस थ्रिलर में अभिनेत्री वर्षा बोल्लम्मा ने मुख्य भूमिका निभाई है।",
+      "en": "The interactive thriller Iruvam, developed by Chennai's ManMar Games, was released on December twenty-fifth, twenty twenty-six. Actress Varsha Bollamma stars in this thriller.",
+      "face": "shocked"
+    },
+    {
+      "who": "bot",
+      "text": "फ़िल्म संपादक रूबेन ने शाहरुख खान की फ़िल्म किंग के ट्रेलर पर चर्चा की है। उन्होंने बताया कि इस फ़िल्म के ट्रेलर में सुहाना खान को मुख्य किरदार में दिखाया गया है।",
+      "en": "Film editor Ruben discussed the trailer for Shah Rukh Khan's film King. He shared that Suhana Khan is featured as the central character in this trailer.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "सिनेमा और मनोरंजन की ऐसी ही ताज़ा ख़बरों के लिए हमसे जुड़े रहिए।",
+      "en": "Stay connected with us for more fresh cinema and entertainment news.",
+      "face": "happy"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 अभिनेता अजित कुमार के रेसिंग वृत्तचित्र ग्लैडिएटर्स का ट्रेलर जारी किया गया।\n🎮 वर्षा बोल्लम्मा की इंटरएक्टिव थ्रिलर इरुवम पच्चीस दिसंबर को रिलीज़ हुई।\n🎞️ संपादक रूबेन ने शाहरुख खान की फ़िल्म किंग के ट्रेलर पर अपने विचार साझा किए।\nप्रतिदिन की ताज़ा मनोरंजन ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "‘Gladiators’ trailer: Ajith Kumar’s documentary on racing joins Pongal race",
+      "link": "https://www.thehindu.com/entertainment/movies/gladiators-trailer-ajith-kumar-racing-documentary-director-vijay-shalini-pongal-release/article71871622.ece"
+    },
+    {
+      "title": "‘Iruvam’: Varsha Bollamma's interactive horror allows users to participate in the thrill",
+      "link": "https://www.thehindu.com/entertainment/movies/iruvam-varsha-bollamma-interactive-horror-manmar-games-manoj-annadurai/article71868542.ece"
+    },
+    {
+      "title": "‘King’ co-editor Ruben on film runtimes, cutting Shah Rukh Khan’s trailer and his directorial plans",
+      "link": "https://www.thehindu.com/entertainment/movies/king-co-editor-ruben-on-film-runtimes-cutting-shah-rukh-khans-trailer-and-his-directorial-plans/article71867764.ece"
+    }
+  ]
+}
