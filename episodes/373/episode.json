@@ -1,0 +1,58 @@
+{
+  "number": 373,
+  "format": "news",
+  "category": "tech",
+  "category_hi": "तकनीक और गैजेट्स",
+  "category_en": "Tech & Gadgets",
+  "title": "तकनीक जगत की आज की मुख्य ख़बरें",
+  "title_en": "Today's Top Tech News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की तकनीक और गैजेट्स की बड़ी ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot's news. Listen to today's top tech and gadgets updates.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "एनवीडिया का कृत्रिम बुद्धिमत्ता कंप्यूटिंग बाज़ार में दबदबा अब कम हो रहा है। ग्राहक अब प्रतिद्वंद्वी कंपनियों से भी चिप लेने लगे हैं।",
+      "en": "Nvidia's dominance in the AI computing market is weakening. Customers are now also sourcing chips from rival companies.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "गूगल के अनुसार चौबीस और पच्चीस दिसंबर को उनके तंत्र में अनधिकृत प्रवेश हुआ था। हमलावर ने जेमिनी चार हाइड्रोजन और जेमिनी चार कार्बन का कोड चुरा लिया।",
+      "en": "According to Google, an unauthorized intrusion occurred on December twenty-fourth and twenty-fifth. An attacker copied code from Gemini 4 Hydrogen and Gemini 4 Carbon.",
+      "face": "shocked"
+    },
+    {
+      "who": "bot",
+      "text": "भारतीय और ब्रिटिश नियामक व्हाट्सएप में कृत्रिम बुद्धिमत्ता पाबंदियों को लेकर मेटा की जाँच कर रहे हैं। यह मामला सहायकों के बीच बाज़ार प्रतिस्पर्धा तय कर सकता है।",
+      "en": "Indian and UK regulators are examining Meta over AI restrictions on WhatsApp. This case could shape market competition among AI assistants.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "तकनीक की ताज़ा जानकारियों के लिए हमसे जुड़े रहिए। कल फिर मिलेंगे, धन्यवाद।",
+      "en": "Stay tuned for the latest tech updates. See you tomorrow, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "तकनीक और गैजेट्स ☕🤖\n\n💻 कृत्रिम बुद्धिमत्ता चिप बाज़ार में एनवीडिया का दबदबा घटा, ग्राहक अन्य कंपनियों की ओर बढ़े।\n🔒 गूगल के जेमिनी चार हाइड्रोजन और कार्बन मॉडल्स के कोड में सेंधमारी की पुष्टि।\n📱 व्हाट्सएप पर एआई पाबंदियों को लेकर भारत और ब्रिटेन के नियामकों ने मेटा पर कदम उठाया।\nदैनिक तकनीक ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #technews #gadgets #तकनीक #smartphone",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+      "link": "https://www.thehindu.com/sci-tech/technology/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/article71871183.ece"
+    },
+    {
+      "title": "Google reports cyber intrusion, says attacker copied code from two Gemini AI models",
+      "link": "https://www.thehindu.com/sci-tech/technology/google-reports-cyber-intrusion-says-attacker-copied-code-from-two-gemini-ai-models/article71870178.ece"
+    },
+    {
+      "title": "Why are Indian and U.K. regulators taking on Meta over WhatsApp’s AI restrictions?",
+      "link": "https://www.thehindu.com/sci-tech/technology/why-are-indian-and-uk-regulators-taking-on-meta-over-whatsapps-ai-restrictions/article71867335.ece"
+    }
+  ]
+}
