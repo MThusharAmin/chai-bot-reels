@@ -1,0 +1,58 @@
+{
+  "number": 381,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "आज के मुख्य खेल समाचार",
+  "title_en": "Today's Top Sports News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की खेल ख़बरों में आप सभी का स्वागत है। आइए आज की ताज़ा खेल ख़बरें सुनते हैं।",
+      "en": "Hello and welcome to Chai Bot's sports news. Let us listen to today's top sports stories.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "दक्षिण अफ़्रीका ने तीसरे मैच में भारत को सात विकेट से हराकर महिला टी-ट्वेंटी श्रृंखला जीत ली। भारतीय टीम सात विकेट खोकर केवल एक सौ चौंतीस रन बना पाई।",
+      "en": "South Africa defeated India by seven wickets in the third match to clinch the women's T20I series. The Indian team managed to score only 134 runs for seven wickets.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "न्यूज़ीलैंड के दिग्गज खिलाड़ी केन विलियमसन को क्रिकेट सेवाओं के लिए नाइटहुड की उपाधि मिली है। वे अपने देश के लिए टेस्ट में नौ हज़ार पाँच सौ पंद्रह रन बना चुके हैं।",
+      "en": "New Zealand great Kane Williamson has been knighted for his services to cricket. He has scored 9,515 runs in Test cricket for his country.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "ज़िम्बाब्वे का भारत दौरा तीन जनवरी से कोलकाता के ईडन गार्डन्स में शुरू होगा। श्रृंखला के अन्य दो मैच हैदराबाद और मुंबई में खेले जाएँगे।",
+      "en": "Zimbabwe's tour of India will begin on January 3 at Kolkata's Eden Gardens. The remaining two matches of the series will be played in Hyderabad and Mumbai.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "खेल जगत की ऐसी ही ताज़ा जानकारियों के लिए हमारे साथ जुड़े रहिए, धन्यवाद।",
+      "en": "Stay tuned with us for more such fresh updates from the world of sports, thank you.",
+      "face": "love"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n🏏 दक्षिण अफ़्रीका ने भारत को सात विकेट से हराकर महिला टी-ट्वेंटी श्रृंखला जीती।\n🏅 न्यूज़ीलैंड के स्टार बल्लेबाज़ केन विलियमसन को नाइटहुड की उपाधि प्रदान की गई।\n📅 ज़िम्बाब्वे के भारत दौरे का पहला मैच तीन जनवरी को कोलकाता में खेला जाएगा।\nदैनिक खेल समाचारों के लिए हमारे पेज को ज़रूर फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "South Africa crush India by 7 wickets to take women’s T20I series 2-1",
+      "link": "https://www.thehindu.com/sport/cricket/south-africa-crush-india-by-7-wickets-to-take-womens-t20i-series-2-1/article71874115.ece"
+    },
+    {
+      "title": "New Zealand great Kane Williamson knighted for services to cricket",
+      "link": "https://www.thehindu.com/sport/cricket/new-zealand-great-kane-williamson-knighted-for-services-to-cricket/article71875258.ece"
+    },
+    {
+      "title": "Zimbabwe captain Raza excited about landmark India tour",
+      "link": "https://www.thehindu.com/sport/cricket/zimbabwe-captain-raza-excited-about-landmark-india-tour/article71874009.ece"
+    }
+  ]
+}
