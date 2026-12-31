@@ -4049,5 +4049,16 @@
       "https://www.thehindu.com/sport/cricket/new-zealand-great-kane-williamson-knighted-for-services-to-cricket/article71875258.ece",
       "https://www.thehindu.com/sport/cricket/zimbabwe-captain-raza-excited-about-landmark-india-tour/article71874009.ece"
     ]
+  },
+  {
+    "number": 382,
+    "format": "news",
+    "category": "tech",
+    "title": "आज की प्रमुख तकनीक और डिजिटल ख़बरें",
+    "links": [
+      "https://www.thehindu.com/sci-tech/technology/elon-musk-downplays-use-of-anthropics-ai-to-train-grok/article71875153.ece",
+      "https://www.thehindu.com/news/international/after-weeks-of-speculation-nsa-identifies-vulnerablecryptographic-algorithms/article71875218.ece",
+      "https://www.thehindu.com/business/Industry/zoho-reports-data-breach-says-customer-passwords-not-exposed/article71875439.ece"
+    ]
   }
 ]

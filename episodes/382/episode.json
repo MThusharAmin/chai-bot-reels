@@ -1,0 +1,58 @@
+{
+  "number": 382,
+  "format": "news",
+  "category": "tech",
+  "category_hi": "तकनीक और गैजेट्स",
+  "category_en": "Tech & Gadgets",
+  "title": "आज की प्रमुख तकनीक और डिजिटल ख़बरें",
+  "title_en": "Today's Top Tech and Digital News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़ास पेशकश में आपका स्वागत है। आज की तकनीक और इंटरनेट से जुड़ी ख़बरें सुनिए।",
+      "en": "Hello and welcome to Chai Bot's special bulletin. Listen to today's news from tech and the internet.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "एलन मस्क ने कहा है कि ग्रोक को सिखाने में एंथ्रोपिक के कोडिंग उदाहरण महत्वहीन हैं। ग्रोक को लगभग एक सौ तीस ट्रिलियन टोकन से प्रशिक्षित किया गया है।",
+      "en": "Elon Musk said that coding examples from Anthropic are irrelevant for training Grok. Grok was trained using roughly one hundred thirty trillion tokens.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "राष्ट्रीय सुरक्षा एजेंसी ने कुछ कमज़ोर क्रिप्टोग्राफ़िक एल्गोरिदम की पहचान की है। ये एल्गोरिदम इंटरनेट पर उपयोगकर्ताओं के डेटा की सुरक्षा और उपकरणों को प्रमाणित करते हैं।",
+      "en": "The National Security Agency has identified vulnerable cryptographic algorithms. These algorithms protect user data and authenticate devices across the internet.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कंपनी जोहो ने डेटा उल्लंघन की सूचना दी है। कंपनी के अनुसार ग्राहकों के पासवर्ड सुरक्षित हैं और अनुप्रयोगों में मौजूद डेटा अप्रभावित रहा है।",
+      "en": "Company Zoho has reported a data breach. According to the company, customer passwords are secure and data stored in applications remains unaffected.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "तकनीक की दुनिया की ताज़ा ख़बरों के लिए हमें फॉलो ज़रूर करें। धन्यवाद।",
+      "en": "Be sure to follow us for the latest news from the tech world. Thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "तकनीक और गैजेट्स ☕🤖\n\n🤖 एलन मस्क ने ग्रोक के प्रशिक्षण में एंथ्रोपिक के कोड के इस्तेमाल को नगण्य बताया।\n🔐 राष्ट्रीय सुरक्षा एजेंसी ने इंटरनेट सुरक्षा से जुड़े कमज़ोर एल्गोरिदम की पहचान की।\n💻 जोहो ने डेटा उल्लंघन की जानकारी दी और ग्राहकों के पासवर्ड सुरक्षित बताए।\nरोज़ाना ताज़ा तकनीकी ख़बरों के लिए हमें फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #technews #gadgets #तकनीक #smartphone",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Elon Musk downplays use of Anthropic's AI to train Grok",
+      "link": "https://www.thehindu.com/sci-tech/technology/elon-musk-downplays-use-of-anthropics-ai-to-train-grok/article71875153.ece"
+    },
+    {
+      "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+      "link": "https://www.thehindu.com/news/international/after-weeks-of-speculation-nsa-identifies-vulnerablecryptographic-algorithms/article71875218.ece"
+    },
+    {
+      "title": "Zoho reports data breach, says customer passwords not exposed",
+      "link": "https://www.thehindu.com/business/Industry/zoho-reports-data-breach-says-customer-passwords-not-exposed/article71875439.ece"
+    }
+  ]
+}
