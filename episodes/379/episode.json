@@ -1,0 +1,58 @@
+{
+  "number": 379,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "वंडालूर चिड़ियाघर, कोच्चि कार्निवल और ध्वनि व्याख्यान",
+  "title_en": "Vandalur Zoo, Kochi Carnival, and Sound Lecture",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार। चाय बॉट की अच्छी और अनोखी ख़बरों में आपका हार्दिक स्वागत है।",
+      "en": "Hello. A warm welcome to Chai Bot's good and unusual news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "तमिलनाडु के वंडालूर स्थित अरिग्नार अन्ना प्राणी उद्यान में बाघ के बच्चे और चिंपैंजी प्रमुख आकर्षण बने हुए हैं। यह चिड़ियाघर वन्यजीव संरक्षण के साथ पर्यटकों के स्वागत की तैयारी कर रहा है।",
+      "en": "Tiger cubs and chimpanzees are major attractions at the Arignar Anna Zoological Park in Vandalur. The zoo is preparing to welcome visitors while keeping wildlife conservation at its core.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कोच्चि में वर्ष दो हज़ार छब्बीस की विदाई के लिए लोग विशाल पाप्पांजी और पॉप-अप कार्निवल बना रहे हैं। यह कार्निवल संस्कृति अब फ़ोर्ट कोच्चि के बाहर भी लोकप्रिय हो रही है।",
+      "en": "People in Kochi are putting up massive Pappanjis and pop-up carnivals to bid farewell to 2026. This carnival culture is now expanding beyond Fort Kochi.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "तिरुवनंतपुरम में तीन जनवरी को पिंट ऑफ़ व्यू व्याख्यान का आयोजन होगा। इसमें ध्वनि विशेषज्ञ श्रीजेश नायर फ़िल्मों में ध्वनि के महत्व और तकनीक पर विचार साझा करेंगे।",
+      "en": "The Pint of View lecture will be held in Thiruvananthapuram on January 3. Sound engineer Sreejesh Nair will share insights on the magic and mechanics of film sound.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "आज के लिए बस इतना ही, कल की ताज़ा ख़बरों के लिए हमारे साथ जुड़े रहिए।",
+      "en": "That is all for today, stay connected with us for tomorrow's latest news.",
+      "face": "happy"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n🐯 वंडालूर के अरिग्नार अन्ना प्राणी उद्यान में बाघ के बच्चे और चिंपैंजी बने पर्यटकों के मुख्य आकर्षण।\n🎉 कोच्चि में नए साल के आगमन और कार्निवल के लिए विशाल पाप्पांजी तैयार किए जा रहे हैं।\n🎙️ तिरुवनंतपुरम में तीन जनवरी को ध्वनि तकनीक पर पिंट ऑफ़ व्यू का विशेष व्याख्यान होगा।\nप्रतिदिन की प्रमुख और रोचक ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Tiger cubs, Chimpanzees and more: Vandalur Zoo beckons",
+      "link": "https://www.thehindu.com/entertainment/tiger-cubs-chimpanzees-and-more-vandalur-zoo-beckons/article71858674.ece"
+    },
+    {
+      "title": "Pappanjis and pop-up carnivals: How Kochi bids goodbye to 2026",
+      "link": "https://www.thehindu.com/life-and-style/pappanjis-and-pop-up-carnivals-how-kochi-bids-goodbye-to-2026/article71873999.ece"
+    },
+    {
+      "title": "Nationwide lecture movement Pint of View to debut in Thiruvananthapuram",
+      "link": "https://www.thehindu.com/news/cities/Thiruvananthapuram/nationwide-lecture-movement-pint-of-view-to-debut-in-thiruvananthapuram/article71871532.ece"
+    }
+  ]
+}
