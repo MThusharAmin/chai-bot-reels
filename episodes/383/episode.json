@@ -1,0 +1,58 @@
+{
+  "number": 383,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "आज की अनोखी और ख़ास ख़बरें",
+  "title_en": "Today's Unique and Special News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़ास चौपाल में आपका स्वागत है। आज की कुछ अनोखी और दिलचस्प ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot's special corner. Listen to today's unique and interesting stories.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "अरुणाचल प्रदेश के आदि समुदाय के लोग तितलियों के लिए गीत गाते हैं। सुपर मेइमेइ प्रकृति मार्ग उनकी संस्कृति की झलक दिखाता है जिसके लिए विशेष अनुमति पत्र चाहिए।",
+      "en": "The Adi community of Arunachal Pradesh sings to butterflies. The Super Meimei nature trails offer a glimpse into their culture, requiring a special passport.",
+      "face": "love"
+    },
+    {
+      "who": "bot",
+      "text": "मेट्रोप्लस दल ने वर्ष दो हज़ार छब्बीस के सबसे यादगार व्यंजनों की समीक्षा की है। इनमें जंगल से प्रेरित पारंपरिक थाली और बाली के प्रामाणिक भोजन शामिल हैं।",
+      "en": "The MetroPlus team looked back at the most memorable meals of 2026. These include forest-inspired thalis and authentic Balinese food.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "तिरुवनंतपुरम में चौदह कलाकारों की एक बहुमाध्यम कला प्रदर्शनी आयोजित की गई है। इसमें मूर्तिकला और चित्रों के माध्यम से आश्रय और पिंजरे के भाव को दर्शाया गया है।",
+      "en": "A multimedia art exhibition featuring fourteen artists is being held in Thiruvananthapuram. It explores shelter and cages through sculpture and paintings.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल की अनोखी और ताज़ा ख़बरों के लिए हमारे साथ जुड़े रहिए, धन्यवाद।",
+      "en": "Stay tuned with us for tomorrow's unique and fresh updates, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n🦋 अरुणाचल प्रदेश का आदि समुदाय तितलियों के लिए गाता है गीत, सुपर मेइमेइ मार्ग पर दिखती है इनकी अनूठी संस्कृति।\n🍽️ मेट्रोप्लस की समीक्षा में जंगल आधारित थाली और पारंपरिक बाली भोजन बने वर्ष दो हज़ार छब्बीस के ख़ास स्वाद।\n🎨 तिरुवनंतपुरम की कला प्रदर्शनी में चौदह कलाकारों ने मूर्तिकला और चित्रों से प्रस्तुत किए आश्रय के विभिन्न रूप।\nरोज़ाना ऐसी ही ताज़ा और रोचक जानकारियों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Gobsmacked in Gobuk | Rohan Chakravarty",
+      "link": "https://www.thehindu.com/life-and-style/rohan-chakravarty-gobsmacked-gobuk-wild-again-2027/article71877830.ece"
+    },
+    {
+      "title": "Notes from the table: The most memorable meals our food writers had in 2026",
+      "link": "https://www.thehindu.com/food/features/notes-from-the-table-the-most-memorable-meals-our-food-writers-had-in-2026/article71864373.ece"
+    },
+    {
+      "title": "A multi-media art exhibition in Thiruvananthapuram, where structures are shelters and cages",
+      "link": "https://www.thehindu.com/entertainment/art/a-art-exhibition-in-thiruvananthapuram-egg-nest-house-country-universe/article71872145.ece"
+    }
+  ]
+}
