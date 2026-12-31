@@ -1,0 +1,58 @@
+{
+  "number": 380,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "मनोरंजन जगत की आज की मुख्य ख़बरें",
+  "title_en": "Today's Top Entertainment News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट के समाचार बुलेटिन में आपका स्वागत है। आज की ताज़ा मनोरंजन ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot's news bulletin. Listen to today's fresh entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "नई हॉलीवुड फ़िल्म जुमानजी ओपन वर्ल्ड की समीक्षा सामने आई है। अभिनेता ड्वेन जॉनसन, जैक ब्लैक, केविन हार्ट और करेन गिलन इसमें मुख्य भूमिका में नज़र आए हैं।",
+      "en": "The review for the new Hollywood film Jumanji: Open World is out. Actors Dwayne Johnson, Jack Black, Kevin Hart, and Karen Gillan appear in lead roles.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "तमिल संगीतकार घिबरान नौ जनवरी को चेन्नई में अपना पहला संगीत समारोह आयोजित करने जा रहे हैं। उन्होंने अपने भक्ति और फ़िल्मी संगीत के प्रयोगों पर चर्चा की है।",
+      "en": "Tamil composer Ghibran is set to hold his first concert in Chennai on January ninth. He spoke about his devotional and film music experiments.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "प्रसिद्ध धारावाहिक एमिली इन पेरिस का छठा और अंतिम सीज़न रिलीज़ हुआ है। निर्माता डैरेन स्टार की यह कहानी अब अपने अंतिम पड़ाव पर पहुँच चुकी है।",
+      "en": "The sixth and final season of the popular series Emily in Paris has been released. Creator Darren Star's story has now reached its conclusion.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "देश और दुनिया की ऐसी ही रोचक ख़बरों के लिए हमारे साथ जुड़े रहिए। कल फिर मिलेंगे, धन्यवाद।",
+      "en": "Stay tuned with us for more interesting news from across the globe. See you tomorrow, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 हॉलीवुड फ़िल्म 'जुमानजी: ओपन वर्ल्ड' की नई समीक्षा जारी की गई।\n🎵 संगीतकार घिबरान चेन्नई में नौ जनवरी को अपना पहला कॉन्सर्ट आयोजित करेंगे।\n📺 मशहूर धारावाहिक 'एमिली इन पेरिस' का छठा और अंतिम सीज़न सामने आया।\nरोज़ाना की ताज़ा ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "‘Jumanji: Open World’ movie review: For a final throw of the CGI dice",
+      "link": "https://www.thehindu.com/entertainment/movies/jumanji-open-world-movie-review-for-a-final-throw-of-the-cgi-dice-dwanye-johnson-jack-black-kevin-hart/article71876533.ece"
+    },
+    {
+      "title": "Ghibran interview: On his first concert, devotional music and his spiritual journey",
+      "link": "https://www.thehindu.com/entertainment/music/ghibran-music-composer-interview-divine-live-concert-ghibran-spiritual-series-devotional-music/article71852613.ece"
+    },
+    {
+      "title": "‘Emily in Paris’ Season 6 review: Emily bids a sweet, shallow, stylish adieu",
+      "link": "https://www.thehindu.com/entertainment/movies/emily-in-paris-season-6-review/article71871980.ece"
+    }
+  ]
+}
