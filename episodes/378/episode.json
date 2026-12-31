@@ -1,0 +1,48 @@
+{
+  "number": 378,
+  "format": "news",
+  "category": "tech",
+  "category_hi": "तकनीक और गैजेट्स",
+  "category_en": "Tech & Gadgets",
+  "title": "तकनीक और गैजेट्स की खास ख़बरें",
+  "title_en": "Special News on Tech and Gadgets",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की तकनीक और गैजेट्स से जुड़ी ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's technology and gadgets news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "वीवो वी अस्सी एफ़ ई मॉडल बाजार में आ गया है। यह नया फोन शानदार डिज़ाइन, बेहतरीन डिस्प्ले और मजबूत बैटरी लाइफ के साथ आता है।",
+      "en": "The Vivo V80 FE model has arrived in the market. This new phone comes with a magnificent design, great display, and strong battery life.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "चीन में रोबोट को रोजमर्रा के जीवन में लाने के प्रयास किए जा रहे हैं। बीजिंग में एक विशाल रोबोट मॉल बनाया गया है और चालक रहित वाहन सड़कों पर चल रहे हैं।",
+      "en": "Efforts are being made in China to bring robots into everyday life. A massive robot mall has been built in Beijing and driverless vehicles are running on the streets.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताजा तकनीकी और गैजेट्स की खबरों के लिए हमारे साथ जुड़े रहें और चाय का आनंद लें।",
+      "en": "Stay connected with us for tomorrow's fresh technology and gadgets news and enjoy your tea.",
+      "face": "love"
+    }
+  ],
+  "caption": "तकनीक और गैजेट्स ☕🤖\n\n🔹 वीवो वी अस्सी एफ़ ई मॉडल बाजार में आ गया है।\n🔹 चीन में रोबोट को रोजमर्रा के जीवन में लाने के प्रयास किए जा रहे हैं।\nरोज़ की ताज़ा ख़बरों के लिए फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #technews #gadgets #तकनीक #smartphone",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Vivo V80 FE Review | Prioritises design, display and battery endurance",
+      "link": "https://www.thehindu.com/sci-tech/technology/gadgets/vivo-v80-fe-review-prioritises-design-display-and-battery-endurance/article71872172.ece"
+    },
+    {
+      "title": "China’s push to bring robots into everyday life",
+      "link": "https://www.thehindu.com/sci-tech/technology/chinas-push-to-bring-robots-into-everyday-life/article71873825.ece"
+    }
+  ]
+}
