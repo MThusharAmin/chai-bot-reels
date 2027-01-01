@@ -1,0 +1,58 @@
+{
+  "number": 384,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "आज के मुख्य मनोरंजन समाचार",
+  "title_en": "Today's Top Entertainment News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट के समाचार बुलेटिन में आपका स्वागत है। आइए, आज की प्रमुख मनोरंजन ख़बरों पर नज़र डालते हैं।",
+      "en": "Hello, welcome to Chai Bot's news bulletin. Let us take a look at today's top entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "संदीप रेड्डी वांगा के निर्देशन में बनी फ़िल्म 'स्पिरिट' का प्री-टीज़र जारी हो गया है। प्रभास और तृप्ति डिमरी की मुख्य भूमिका वाली यह फ़िल्म उनतीस अक्टूबर को रिलीज़ होगी।",
+      "en": "The pre-teaser of the film 'Spirit', directed by Sandeep Reddy Vanga, has been released. Starring Prabhas and Triptii Dimri, the film will release on October twenty-ninth.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "वर्ष दो हज़ार छब्बीस की सर्वश्रेष्ठ मलयालम फ़िल्मों की सूची में 'बेथलेहम कुडुम्बा यूनिट' और 'बालन द बॉय' को स्थान मिला है। इस वर्ष कुछ बेहतरीन फ़िल्में दर्शकों के सामने आईं।",
+      "en": "'Bethlehem Kudumba Unit' and 'Balan The Boy' featured in the list of best Malayalam films of twenty twenty-six. A few remarkable films came before audiences this year.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "'कैन दिस लव बी ट्रांसलेटेड?' की रिलीज़ के बाद अभिनेता किम सियोन-हो ने अपने अनुभव साझा किए। उन्होंने सह-कलाकार गो यून-जुंग के साथ अपने तालमेल पर भी चर्चा की।",
+      "en": "Following the release of 'Can This Love Be Translated?', actor Kim Seon-ho shared his experiences. He also spoke about his chemistry with co-star Go Youn-jung.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "सिनेमा और मनोरंजन जगत की ताज़ा जानकारियों के लिए हमसे जुड़े रहिए। कल फिर मिलेंगे, धन्यवाद।",
+      "en": "Stay tuned with us for the latest entertainment and cinema updates. See you tomorrow, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 प्रभास और तृप्ति डिमरी की फ़िल्म 'स्पिरिट' का प्री-टीज़र जारी, उनतीस अक्टूबर को होगी रिलीज़।\n🌟 'बेथलेहम कुडुम्बा यूनिट' और 'बालन द बॉय' साल दो हज़ार छब्बीस की शीर्ष मलयालम फ़िल्मों में शामिल।\n🎭 अभिनेता किम सियोन-हो ने 'कैन दिस लव बी ट्रांसलेटेड?' को लेकर अपने अनुभव साझा किए।\nप्रतिदिन ताज़ा समाचारों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "‘Spirit’ Pre-Teaser: Prabhas and Triptii Dimri are intense lovers in Sandeep Reddy Vanga film",
+      "link": "https://www.thehindu.com/entertainment/movies/spirit-pre-teaser-prabhas-and-triptii-dimri-are-intense-lovers-in-sandeep-reddy-vanga-film/article71879058.ece"
+    },
+    {
+      "title": "Top 5 Malayalam films of 2026: ‘Bethlehem Kudumba Unit,’ ‘Balan The Boy’, and more",
+      "link": "https://www.thehindu.com/entertainment/movies/top-5-best-malayalam-movies-of-2026-bethlehem-kudumba-unit-balan-the-boy/article71867981.ece"
+    },
+    {
+      "title": "Kim Seon-ho interview: On ‘Can This Love Be Translated?’ and all things romance",
+      "link": "https://www.thehindu.com/entertainment/movies/kim-seon-ho-interview-can-this-love-be-translated-go-youn-jung-yoo-young-eun-netflix-kdrama/article70564852.ece"
+    }
+  ]
+}
