@@ -1,0 +1,58 @@
+{
+  "number": 386,
+  "format": "news",
+  "category": "tech",
+  "category_hi": "तकनीक और गैजेट्स",
+  "category_en": "Tech & Gadgets",
+  "title": "तकनीक और कृत्रिम बुद्धिमत्ता की मुख्य ख़बरें",
+  "title_en": "Main tech and artificial intelligence news",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की तकनीक और गैजेट्स से जुड़ी ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's technology and gadgets news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "इस वर्ष की प्रदर्शनी में कृत्रिम बुद्धिमत्ता का बोलबाला है। निर्माताओं ने इसकी क्षमताओं को प्रदर्शित किया है।",
+      "en": "Artificial intelligence dominates this year's exhibition. Manufacturers have showcased its capabilities.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कंपनी एंथ्रोपिक के मुख्य कार्यकारी अधिकारी डेरियो अमोदेई ने कहा कि उन्होंने अपनी प्रणाली पर हुए एक साइबर हमले को रोक दिया है।",
+      "en": "Anthropic CEO Dario Amodei said that they blocked a cyber attack on their system.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "माइक्रोसॉफ्ट के कृत्रिम बुद्धिमत्ता प्रमुख मुस्तफा सुलेमान ने वर्ष दो हज़ार सत्ताईस में चिकित्सा क्षेत्र में बड़ी सफलता की भविष्यवाणी की है।",
+      "en": "Microsoft AI chief Mustafa Suleyman predicted a major medical breakthrough in 2027.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कल की नई ख़बरों के लिए हमारे साथ बने रहिए। धन्यवाद।",
+      "en": "Stay tuned with us for tomorrow's new news. Thank you.",
+      "face": "love"
+    }
+  ],
+  "caption": "तकनीक और गैजेट्स ☕🤖\n\n☕ इस वर्ष की प्रदर्शनी में कृत्रिम बुद्धिमत्ता का बोलबाला रहा।\n🛡️ एंथ्रोपिक कंपनी ने अपनी प्रणाली पर हुए हमले को विफल कर दिया।\n🔬 माइक्रोसॉफ्ट के अधिकारी ने वर्ष दो हज़ार सत्ताईस में चिकित्सा सफलताओं की भविष्यवाणी की है।\n📲 प्रतिदिन की तकनीकी ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #technews #gadgets #तकनीक #smartphone",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "AI dreams take stage at CES exhibit but fears lurk in background",
+      "link": "https://www.thehindu.com/sci-tech/technology/ai-dreams-take-stage-at-ces-exhibit-but-fears-lurk-in-background/article71878906.ece"
+    },
+    {
+      "title": "Anthropic CEO says hack prevented, days after Google code stolen",
+      "link": "https://www.thehindu.com/sci-tech/technology/anthropic-ceo-says-hack-prevented-days-after-google-code-stolen/article71875152.ece"
+    },
+    {
+      "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
+      "link": "https://www.thehindu.com/sci-tech/technology/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027/article71875171.ece"
+    }
+  ]
+}
