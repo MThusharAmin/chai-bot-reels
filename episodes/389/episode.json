@@ -1,0 +1,58 @@
+{
+  "number": 389,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "आज की मुख्य खेल समाचार",
+  "title_en": "Today's main sports news",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की खेल ख़बरें सुनिए।",
+      "en": "Greetings, welcome to Chai Bot news. Listen to today's sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "प्रणव ने कहा है कि वह आगे अधिक खुलकर खेलेंगे। उनका अगला लक्ष्य कैंडिडेट्स प्रतियोगिता में जगह बनाना है।",
+      "en": "Pranav said he will play more freely in the future. His next goal is to make the Candidates.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "सर्जेंट किंग ने मुख्य स्पर्धा में जीत हासिल की है। यह एक शानदार प्रदर्शन रहा।",
+      "en": "Sergeant King has won the feature event. This was a magnificent performance.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "मूनवेल बेंगलुरु ओक्स में बेहतरीन प्रदर्शन करने के लिए पूरी तरह तैयार है। इस मुकाबले पर सबकी नज़रें टिकी हैं।",
+      "en": "Moonveil is fully prepared to deliver a great performance in the Bangalore Oaks. All eyes are on this match.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा खेल ख़बरों के लिए हमारे पेज को अवश्य फ़ॉलो करें।",
+      "en": "Be sure to follow our page for tomorrow's fresh sports news.",
+      "face": "love"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\nप्रणव का अगला लक्ष्य कैंडिडेट्स प्रतियोगिता में खेलना है\nसर्जेंट किंग ने मुख्य स्पर्धा में जीत दर्ज की है\nमूनवेल बेंगलुरु ओक्स में शानदार प्रदर्शन के लिए तैयार है\nरोज़ाना ताज़ा खेल ख़बरों के लिए हमारे पेज को फ़ॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Will try to play more freely, next goal is to make the Candidates: Pranav",
+      "link": "https://www.thehindu.com/sport/will-try-to-play-more-freely-next-goal-is-to-make-the-candidates-pranav/article71881326.ece"
+    },
+    {
+      "title": "Sergeant King wins feature event",
+      "link": "https://www.thehindu.com/sport/races/sergeant-king-wins-feature-event/article71880530.ece"
+    },
+    {
+      "title": "Moonveil primed to deliver in the Bangalore Oaks",
+      "link": "https://www.thehindu.com/sport/races/moonveil-primed-to-deliver-in-the-bangalore-oaks/article71880174.ece"
+    }
+  ]
+}
