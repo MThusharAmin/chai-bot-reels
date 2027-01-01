@@ -1,0 +1,58 @@
+{
+  "number": 385,
+  "format": "news",
+  "category": "sports",
+  "category_hi": "खेल समाचार",
+  "category_en": "Sports News",
+  "title": "आज की प्रमुख खेल ख़बरें",
+  "title_en": "Today's Top Sports News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की खेल चौपाल में आपका स्वागत है। आइए सुनते हैं आज की प्रमुख खेल ख़बरें।",
+      "en": "Hello, welcome to Chai Bot's sports bulletin. Let us hear today's major sports news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "लॉस एंजेलिस ओलंपिक की पुरुष क्रिकेट स्पर्धा में भारत सहित पांच टीमों को सीधा प्रवेश मिला है। एक सौ अट्ठाईस वर्षों के बाद क्रिकेट टी-बीस प्रारूप में ओलंपिक में लौट रहा है।",
+      "en": "Five teams including India have secured direct qualification for the men's cricket event at the LA Olympics. Cricket is returning to the Olympics in the T20 format after one hundred and twenty-eight years.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "ऑस्ट्रेलियाई तेज़ गेंदबाज़ मिचेल स्टार्क ने विश्व कप के बाद एकदिवसीय क्रिकेट से संन्यास लेने का संकेत दिया है। वह अपना टेस्ट करियर आगे जारी रखने के इच्छुक हैं।",
+      "en": "Australian fast bowler Mitchell Starc has hinted at ODI retirement after the World Cup. He is keen to extend his Test career.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "महिला टी-बीस श्रृंखला के निर्णायक मुक़ाबले में भारतीय टीम को हार का सामना करना पड़ा है। दक्षिण अफ्रीका ने यह तीन मैचों की श्रृंखला दो-एक से जीत ली।",
+      "en": "The Indian women's team faced defeat in the deciding T20 match. South Africa won this three-match series two-one.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "खेल जगत के ताज़ा समाचारों के लिए हमारे साथ बने रहें और हमें फॉलो करना न भूलें।",
+      "en": "Stay tuned for the latest sports news and do not forget to follow us.",
+      "face": "happy"
+    }
+  ],
+  "caption": "खेल समाचार ☕🤖\n\n🏏 भारत और मेज़बान अमेरिका सहित पांच टीमों को लॉस एंजेलिस ओलंपिक के पुरुष क्रिकेट में मिला सीधा प्रवेश।\n⚡ ऑस्ट्रेलियाई तेज़ गेंदबाज़ मिचेल स्टार्क ने विश्व कप के बाद वनडे प्रारूप से संन्यास का संकेत दिया।\n🏆 दक्षिण अफ्रीका ने भारत को महिला टी-बीस श्रृंखला में दो-एक से पराजित किया।\n\nप्रतिदिन की ताज़ा खेल ख़बरों के लिए हमें ज़रूर फॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #sportsnews #cricket #खेल #indiansports",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "India, hosts USA among 5 teams to secure direct qualification in men’s cricket event at LA Olympics",
+      "link": "https://www.thehindu.com/sport/cricket/india-hosts-usa-among-5-teams-to-secure-direct-qualification-in-mens-cricket-event-at-la-olympics/article71877741.ece"
+    },
+    {
+      "title": "Mitchell Starc hints at ODI retirement after World Cup, keen to extend Test career",
+      "link": "https://www.thehindu.com/sport/cricket/mitchell-starc-hints-at-odi-retirement-after-world-cup-keen-to-extend-test-career/article71879264.ece"
+    },
+    {
+      "title": "India need to find rhythm of T20 cricket, play aggressively: Mandhana",
+      "link": "https://www.thehindu.com/sport/cricket/india-need-to-find-rhythm-of-t20-cricket-play-aggressively-mandhana/article71877732.ece"
+    }
+  ]
+}
