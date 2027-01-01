@@ -1,0 +1,58 @@
+{
+  "number": 387,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "आज की अच्छी और अनोखी ख़बरें",
+  "title_en": "Today's Uplifting and Unique News",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़ास पेशकश में आपका स्वागत है। आज की अच्छी और अनोखी ख़बरें सुनिए।",
+      "en": "Hello and welcome to Chai Bot's special bulletin. Listen to today's good and unusual news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "भारत में दो नए सुंदर फूल सामने आए हैं। इनमें इडुक्की का एक गुलाबी फूल और तवांग की एक बैंगनी-नीली खोज शामिल है।",
+      "en": "Two new beautiful blooms have emerged in India. These include a pink flower from Idukki and a purple-blue discovery from Tawang.",
+      "face": "love"
+    },
+    {
+      "who": "bot",
+      "text": "सन दो हज़ार सत्ताईस में स्वस्थ रहने के लिए व्यायाम की स्थायी आदत बनाना ज़रूरी है। विशेषज्ञ प्रशिक्षकों ने इसके लिए कई महत्वपूर्ण सुझाव साझा किए हैं।",
+      "en": "To stay healthy in 2027, building a lasting exercise habit is essential. Expert coaches have shared key tips for this.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "माइंड एंड मैटर संस्था ने युवाओं के मानसिक स्वास्थ्य के लिए अपना अभियान आगे बढ़ाया है। सन दो हज़ार छब्बीस में कर्नाटक, तमिलनाडु और सिक्किम के लगभग निन्यानवे हज़ार लोगों को इसका लाभ मिला।",
+      "en": "The organisation Mind and Matter has expanded its youth mental health initiative. In 2026, it reached nearly ninety-nine thousand people across Karnataka, Tamil Nadu, and Sikkim.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा ख़बरें जानने के लिए हमारे साथ जुड़े रहिए। आपका दिन शुभ हो।",
+      "en": "Stay connected with us for tomorrow's fresh news. Have a wonderful day.",
+      "face": "happy"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n🌸 भारत में इडुक्की और तवांग से दो नए आकर्षक फूलों की खोज सामने आई।\n🏃 सन दो हज़ार सत्ताईस में सेहतमंद रहने के लिए विशेषज्ञों ने व्यायाम की आदत बनाने के उपाय बताए।\n🧠 माइंड एंड मैटर ने तीन राज्यों में लगभग निन्यानवे हज़ार लोगों तक मानसिक स्वास्थ्य कार्यक्रम पहुँचाया।\nहर रोज़ ताज़ा ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "India’s newest blooms: Cyananthus hookeri and Sonerila roxburghii",
+      "link": "https://www.thehindu.com/sci-tech/energy-and-environment/india-new-flowers-cyananthus-hookeri-sonerila-roxburghii-idukki-tawang-wild-again-2027/article71864060.ece"
+    },
+    {
+      "title": "How to build a fitness habit that lasts in 2027",
+      "link": "https://www.thehindu.com/life-and-style/fitness/how-to-build-a-fitness-habit-that-lasts-2027/article71867921.ece"
+    },
+    {
+      "title": "Partnership scales up volunteer network for youth mental health",
+      "link": "https://www.thehindu.com/news/national/karnataka/partnership-scales-up-volunteer-network-for-youth-mental-health/article71881038.ece"
+    }
+  ]
+}
