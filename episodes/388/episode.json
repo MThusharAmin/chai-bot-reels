@@ -1,0 +1,58 @@
+{
+  "number": 388,
+  "format": "news",
+  "category": "entertainment",
+  "category_hi": "मनोरंजन समाचार",
+  "category_en": "Entertainment News",
+  "title": "मनोरंजन जगत की नई फ़िल्में",
+  "title_en": "New films in the entertainment world",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की मनोरंजन ख़बरें सुनिए।",
+      "en": "Hello, welcome to Chai Bot news. Listen to today's entertainment news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "तेलुगु सिनेमा में सन दो हज़ार सत्ताईस में वाराणसी, स्पिरिट और ड्रैगन जैसी बड़ी फ़िल्में रिलीज़ होने वाली हैं। महेश बाबू, प्रभास और जूनियर एनटीआर इन फ़िल्मों में मुख्य भूमिका निभाएंगे।",
+      "en": "Big films like Varanasi, Spirit and Dragon are scheduled to release in Telugu cinema in 2027. Mahesh Babu, Prabhas and Jr NTR will star in these films.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "आर पार्थिबन ने एक नई एकल शॉट और एकल अभिनेता वाली फ़िल्म की घोषणा की है। इस फ़िल्म का पहला लुक भी जारी कर दिया गया है और इसमें रत्नावेलु सिनेमैटोग्राफर हैं।",
+      "en": "R Parthiban has announced a new single-shot and single-actor film. The first look of this film has also been released and Ratnavelu is the cinematographer.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "विजय एंटनी ने अयोधिए के निर्देशक के साथ अपनी अगली फ़िल्म कर्णन फैमिली के लिए हाथ मिलाया है। यह फ़िल्म एक सच्ची घटना पर आधारित है और इसमें कई कलाकार नजर आएंगे।",
+      "en": "Vijay Antony has teamed up with the director of Ayothi for his next film Karnan Family. This film is based on a true story and will feature several actors.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल फिर मिलेंगे। कल की ताज़ा ख़बरों के लिए हमारे साथ बने रहिए।",
+      "en": "See you tomorrow. Stay tuned with us for tomorrow's fresh news.",
+      "face": "love"
+    }
+  ],
+  "caption": "मनोरंजन समाचार ☕🤖\n\n🎬 तेलुगु सिनेमा में सन दो हज़ार सत्ताईस में वाराणसी, स्पिरिट और ड्रैगन जैसी बड़ी फ़िल्में रिलीज़ होंगी।\n🎥 आर पार्थिबन ने अपनी नई एकल शॉट और एकल अभिनेता वाली फ़िल्म की घोषणा कर पहला लुक जारी किया।\n⭐ विजय एंटनी ने निर्देशक के साथ मिलकर अपनी नई फ़िल्म कर्णन फैमिली की घोषणा की।\n👉 रोज़ाना की ताज़ा मनोरंजन ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #entertainmentnews #movies #मनोरंजन #newrelease",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Telugu cinema in 2027: ‘Varanasi’, ‘Spirit’, ‘Dragon’ and other releases to look out for",
+      "link": "https://www.thehindu.com/entertainment/movies/telugu-cinema-in-2027-mahesh-babus-varanasi-prabhas-spirit-jr-ntr-dragon-and-other-releases-to-look-out-for/article71871981.ece"
+    },
+    {
+      "title": "R Parthiban announces single-shot, single-actor film; first-look out",
+      "link": "https://www.thehindu.com/entertainment/movies/audience-um-aavudaiyappanum-r-parthiban-oththa-seruppu-size-7-iravin-nizhal/article71879607.ece"
+    },
+    {
+      "title": "‘Karnan Family’: Vijay Antony teams up with ‘Ayothi’ director for his next",
+      "link": "https://www.thehindu.com/entertainment/movies/karnan-family-vijay-antony-ayothi-director-manthira-moorthy-remya-nambeesan-kvn-productions/article71879529.ece"
+    }
+  ]
+}
