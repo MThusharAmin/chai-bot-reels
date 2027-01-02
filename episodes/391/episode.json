@@ -1,0 +1,58 @@
+{
+  "number": 391,
+  "format": "news",
+  "category": "feelgood",
+  "category_hi": "अच्छी और अनोखी ख़बरें",
+  "category_en": "Good & Unusual News",
+  "title": "लद्दाख सफ़ारी और मॉनसून की कहानी",
+  "title_en": "Ladakh Safari and Tale of Monsoon",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की अच्छी और अनोखी ख़बरों में आपका स्वागत है।",
+      "en": "Hello, welcome to Chai Bot's good and unusual news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "लद्दाख में हिम तेंदुए को देखने के लिए एक नई ऊंचाई वाली सफ़ारी शुरू की गई है। इससे पर्यटकों को इस अनोखे जीव के करीब जाने का अवसर मिलेगा।",
+      "en": "A new high-altitude safari has been launched in Ladakh to view the snow leopard. This will give visitors a chance to get closer to this elusive creature.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "सन दो हज़ार सत्ताईस में विशेषज्ञों ने जीवन की गति धीमी करने और तकनीक के तनाव से बचने की योजना बनाई है। वे अब शांति अपनाने पर ज़ोर दे रहे हैं।",
+      "en": "In 2027, experts have shared plans to slow down and avoid the stress of technology. They are now focusing on embracing a peaceful pause.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "लंढौर के लेखक स्टीफ़न ऑल्टर ने मॉनसून पर एक पुस्तक लिखी है। द फ़्रेगरेंस ऑफ़ रेन नामक यह रचना देश की मौसमी बारिश का सुंदर चित्रण करती है।",
+      "en": "Landour-based writer Stephen Alter has written a book on the monsoon. Titled 'The Fragrance of Rain', the work paints an intimate portrait of India's seasonal rains.",
+      "face": "love"
+    },
+    {
+      "who": "bot",
+      "text": "ऐसी ही सकारात्मक और रोचक ख़बरों के लिए हमसे जुड़े रहें, धन्यवाद।",
+      "en": "Stay connected with us for more uplifting and interesting news, thank you.",
+      "face": "happy"
+    }
+  ],
+  "caption": "अच्छी और अनोखी ख़बरें ☕🤖\n\n❄️ लद्दाख में हिम तेंदुए को करीब से देखने के लिए नई सफ़ारी पहल शुरू की गई है।\n🌿 नए साल में विशेषज्ञों ने तकनीक से दूर रहकर जीवन की गति धीमी करने की सलाह दी।\n🌧️ लेखक स्टीफ़न ऑल्टर ने भारतीय मॉनसून के सौंदर्य पर विशेष पुस्तक पेश की।\nरोज़ाना सकारात्मक ख़बरों के लिए हमें फ़ॉलो करें।\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #goodnews #positivenews #अनोखी_ख़बर #inspiring",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "Ladakh’s snow leopard safaris: Can wildlife tourism protect the ghost of the mountains?",
+      "link": "https://www.thehindu.com/life-and-style/ladakhs-snow-leopard-safaris-can-wildlife-tourism-protect-the-ghost-of-the-mountains/article71784278.ece"
+    },
+    {
+      "title": "New Year 2027: Experts across fields share their plans to slow down, take a pause, and embrace the joy of missing out.",
+      "link": "https://www.thehindu.com/life-and-style/new-year-2027-experts-across-fields-share-their-plans-to-slow-down-take-a-pause-and-embrace-the-joy-of-missing-out/article71844039.ece"
+    },
+    {
+      "title": "The Hindu Lit for Life: Stephen Alter on why he stayed home waiting for the monsoon to arrive",
+      "link": "https://www.thehindu.com/life-and-style/the-hindu-lit-for-life-stephen-alter-on-why-he-stayed-home-waiting-for-the-monsoon-to-arrive/article71849148.ece"
+    }
+  ]
+}
