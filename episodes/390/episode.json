@@ -1,0 +1,58 @@
+{
+  "number": 390,
+  "format": "news",
+  "category": "tech",
+  "category_hi": "तकनीक और गैजेट्स",
+  "category_en": "Tech & Gadgets",
+  "title": "तकनीक और सुरक्षा से जुड़ी आज की बड़ी ख़बरें",
+  "title_en": "Today's top tech and security news",
+  "reaction": "happy",
+  "lines": [
+    {
+      "who": "bot",
+      "text": "नमस्कार, चाय बॉट की ख़बरों में आपका स्वागत है। आज की तकनीक और गैजेट्स से जुड़ी ख़बरें सुनिए।",
+      "en": "Greetings, welcome to Chai Bot news. Listen to today's tech and gadgets news.",
+      "face": "happy"
+    },
+    {
+      "who": "bot",
+      "text": "न्यू यॉर्क में कृत्रिम बुद्धिमत्ता सुरक्षा कानून लागू हो गया है। इसके तहत डेवलपर्स को बेहतर सुरक्षा के लिए रिपोर्ट करना होगा।",
+      "en": "New York's artificial intelligence safety law has come into effect, requiring developers to report for better security.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "नए सिम बाइंडिंग नियम लागू हो चुके हैं। इसका असर व्हाट्सऐप और टेलीग्राम जैसी मैसेजिंग सेवाओं पर पड़ेगा।",
+      "en": "New SIM-binding rules have come into effect, impacting messaging services like WhatsApp and Telegram.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "सिम बाइंडिंग के इन नियमों पर इस वर्ष काफी चर्चा हुई है। व्हाट्सऐप जैसी कंपनियों ने इस बदलाव का विरोध किया था।",
+      "en": "These SIM-binding rules have been widely discussed this year, with companies like WhatsApp resisting the change.",
+      "face": "neutral"
+    },
+    {
+      "who": "bot",
+      "text": "कल की ताज़ा तकनीक और गैजेट्स की ख़बरों के लिए हमारे साथ बने रहिए।",
+      "en": "Stay tuned with us for tomorrow's fresh tech and gadgets news.",
+      "face": "happy"
+    }
+  ],
+  "caption": "तकनीक और गैजेट्स ☕🤖\n\n☕ न्यू यॉर्क में नया कृत्रिम बुद्धिमत्ता सुरक्षा कानून लागू कर दिया गया है\n📱 नए सिम बाइंडिंग नियम अब प्रभाव में आ चुके हैं\n💬 व्हाट्सऐप जैसी मैसेजिंग कंपनियों ने इन नियमों का विरोध किया था\nकल की तकनीकी ख़बरों के लिए हमें फॉलो करें\n\nस्रोत: द हिंदू (The Hindu)\n\n#chaibot3000 #hindinews #हिंदी_समाचार #news #technews #gadgets #तकनीक #smartphone",
+  "hashtags": [],
+  "sources": [
+    {
+      "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+      "link": "https://www.thehindu.com/sci-tech/technology/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours/article71882555.ece"
+    },
+    {
+      "title": "Watch: New SIM-binding rules come into effect: What changes for WhatsApp and Telegram",
+      "link": "https://www.thehindu.com/videos/watch-new-sim-binding-rules-come-into-effect-what-changes-for-whatsapp-and-telegram/article71880810.ece"
+    },
+    {
+      "title": "‘SIM-binding’ rules: How does it impact WhatsApp, other messaging apps",
+      "link": "https://www.thehindu.com/sci-tech/technology/whatsapp-down-january-1-sim-binding-rules-explained-how-does-it-affect-users/article71786312.ece"
+    }
+  ]
+}
